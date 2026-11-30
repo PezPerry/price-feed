@@ -6735,6 +6735,12 @@
       "isin": null
     },
     {
+      "key": "AUME:CAD",
+      "name": "Auriginal Mining Corp",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "AUNA:USD",
       "name": "Auna SA Ordinary Shares - Cls A",
       "currency": "USD",
@@ -15537,6 +15543,12 @@
       "isin": null
     },
     {
+      "key": "CYM:CAD",
+      "name": "Cymat Technologies Ltd",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "CYN:GBP",
       "name": "City Natural Resources Growth and Income PLC",
       "currency": "GBP",
@@ -15923,6 +15935,12 @@
     {
       "key": "DD:USD",
       "name": "DuPont de Nemours Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "DDC:USD",
+      "name": "DDC Enterprise Ltd",
       "currency": "USD",
       "isin": null
     },
@@ -20509,6 +20527,12 @@
       "name": "Fidelity Emerging Markets Ltd",
       "currency": "GBP",
       "isin": "GG00B4L0PD47"
+    },
+    {
+      "key": "FEMY:USD",
+      "name": "Femasys Inc",
+      "currency": "USD",
+      "isin": null
     },
     {
       "key": "FENC:USD",
@@ -35361,12 +35385,6 @@
       "isin": "IL0010958762"
     },
     {
-      "key": "MWG:USD",
-      "name": "Multi Ways Holdings Ltd",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "MWH:USD",
       "name": "SOLV Energy Inc",
       "currency": "USD",
@@ -35801,6 +35819,12 @@
     {
       "key": "NBVA:CAD",
       "name": "Nubeva Technologies Ltd",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
+      "key": "NBY:CAD",
+      "name": "Niobay Metals Inc",
       "currency": "CAD",
       "isin": null
     },
@@ -51453,12 +51477,6 @@
       "isin": null
     },
     {
-      "key": "TMDE:USD",
-      "name": "TMD Energy Ltd",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "TMDX:USD",
       "name": "TransMedics Group Inc",
       "currency": "USD",
@@ -53556,6 +53574,12 @@
       "key": "USCB:USD",
       "name": "USCB Financial Holdings Inc",
       "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "USCU:CAD",
+      "name": "US Copper Corp",
+      "currency": "CAD",
       "isin": null
     },
     {
