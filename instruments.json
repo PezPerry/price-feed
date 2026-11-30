@@ -3729,6 +3729,12 @@
       "isin": null
     },
     {
+      "key": "AJAX:GBP",
+      "name": "Ajax Resources PLC",
+      "currency": "GBP",
+      "isin": "GB00BLNBD412"
+    },
+    {
       "key": "AJAXA:EUR",
       "name": "AFC Ajax NV",
       "currency": "EUR",
@@ -4759,6 +4765,12 @@
       "name": "Dassault Aviation SA",
       "currency": "EUR",
       "isin": "FR0014004L86"
+    },
+    {
+      "key": "AMP:GBP",
+      "name": "Ampeak Energy Ltd",
+      "currency": "GBP",
+      "isin": "SG9999011118"
     },
     {
       "key": "AMP:USD",
@@ -20859,6 +20871,12 @@
       "isin": "DE0005785802"
     },
     {
+      "key": "FMET:GBP",
+      "name": "Fulcrum Metals PLC",
+      "currency": "GBP",
+      "isin": "GB00BPCPPZ79"
+    },
+    {
       "key": "FMM:EUR",
       "name": "Fiera Milano SpA",
       "currency": "EUR",
@@ -28878,6 +28896,12 @@
       "key": "KAP:USD",
       "name": "KazAtomProm",
       "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "KAPA:CAD",
+      "name": "Kapa Gold Inc",
+      "currency": "CAD",
       "isin": null
     },
     {
