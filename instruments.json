@@ -14097,6 +14097,12 @@
       "isin": null
     },
     {
+      "key": "CPH2:GBP",
+      "name": "Clean Power Hydrogen PLC",
+      "currency": "GBP",
+      "isin": "GB00BP371R64"
+    },
+    {
       "key": "CPHC:USD",
       "name": "Canterbury Park Holding Corp",
       "currency": "USD",
@@ -14557,6 +14563,12 @@
       "name": "Cross Timbers Royalty Trust",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "CRTA:GBP",
+      "name": "Cirata PLC",
+      "currency": "GBP",
+      "isin": "JE00B6Y3DV84"
     },
     {
       "key": "CRTM:GBP",
@@ -27421,6 +27433,12 @@
       "name": "Inhibrx Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "INC:GBP",
+      "name": "Incanthera PLC",
+      "currency": "GBP",
+      "isin": "GB00BGL7YW15"
     },
     {
       "key": "INCH:GBP",
