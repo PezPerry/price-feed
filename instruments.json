@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "instruments": [
     {
       "key": "0A2Z:USD",
@@ -3219,6 +3219,12 @@
       "isin": "FR001400J770"
     },
     {
+      "key": "AFP:GBP",
+      "name": "African Pioneer PLC",
+      "currency": "GBP",
+      "isin": "IM00B8C0HK22"
+    },
+    {
       "key": "AFRI:USD",
       "name": "Forafric Global PLC",
       "currency": "USD",
@@ -3498,6 +3504,12 @@
       "key": "AHLAD:EUR",
       "name": "Alibaba Group Holding Ltd",
       "currency": "EUR",
+      "isin": null
+    },
+    {
+      "key": "AHMA:USD",
+      "name": "Ambitions Enterprise Management Co LLC",
+      "currency": "USD",
       "isin": null
     },
     {
@@ -5623,6 +5635,12 @@
       "name": "Aramis Group SAS",
       "currency": "EUR",
       "isin": "FR0014003U94"
+    },
+    {
+      "key": "ARAY:USD",
+      "name": "Accuray Inc",
+      "currency": "USD",
+      "isin": null
     },
     {
       "key": "ARBB:GBP",
@@ -8839,6 +8857,12 @@
       "name": "Bittium Oyj",
       "currency": "EUR",
       "isin": "FI0009007264"
+    },
+    {
+      "key": "BIVI:USD",
+      "name": "BioVie",
+      "currency": "USD",
+      "isin": null
     },
     {
       "key": "BIXI:USD",
@@ -12621,6 +12645,12 @@
       "isin": "GG00BGJYPP46"
     },
     {
+      "key": "CHS:CAD",
+      "name": "Comprehensive Healthcare Systems Inc",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "CHT:USD",
       "name": "Chunghwa Telecom Co Ltd",
       "currency": "USD",
@@ -14433,6 +14463,12 @@
       "isin": "FR0000130692"
     },
     {
+      "key": "CRIS:USD",
+      "name": "Curis Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "CRK:USD",
       "name": "Comstock Resources Inc",
       "currency": "USD",
@@ -15412,7 +15448,7 @@
     },
     {
       "key": "CWT:USD",
-      "name": "California Water Service Group",
+      "name": "Watermark Utilities",
       "currency": "USD",
       "isin": null
     },
@@ -19931,12 +19967,6 @@
     {
       "key": "EXTR:USD",
       "name": "Extreme Networks Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "EXYN:USD",
-      "name": "Exyn Technologies Inc",
       "currency": "USD",
       "isin": null
     },
@@ -25851,6 +25881,12 @@
       "isin": null
     },
     {
+      "key": "HPAI:USD",
+      "name": "Helport AI Ltd",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "HPE:USD",
       "name": "Hewlett Packard Enterprise Company",
       "currency": "USD",
@@ -31701,6 +31737,12 @@
       "isin": "CH0013841017"
     },
     {
+      "key": "LOOP:USD",
+      "name": "Loop Industries Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "LOPE:USD",
       "name": "Grand Canyon Education Inc",
       "currency": "USD",
@@ -32745,6 +32787,12 @@
       "isin": "IT0000062957"
     },
     {
+      "key": "MBO:CAD",
+      "name": "Mobio Technologies Inc",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "MBOT:USD",
       "name": "Microbot Medical Inc",
       "currency": "USD",
@@ -33697,12 +33745,6 @@
       "name": "Mildef Group AB",
       "currency": "SEK",
       "isin": "SE0016074249"
-    },
-    {
-      "key": "MIM:CAD",
-      "name": "Mimedia Holdings Inc",
-      "currency": "CAD",
-      "isin": null
     },
     {
       "key": "MIND:USD",
@@ -35541,12 +35583,6 @@
       "isin": null
     },
     {
-      "key": "NAR:CAD",
-      "name": "North Arrow Minerals Inc.",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "NARA:USD",
       "name": "Narragansett Bancorp Inc",
       "currency": "USD",
@@ -35740,7 +35776,7 @@
     },
     {
       "key": "NCA:USD",
-      "name": "Nuveen California Municipal Value Fund Inc",
+      "name": "Nuveen California Municipal Income Fund",
       "currency": "USD",
       "isin": null
     },
@@ -36145,6 +36181,12 @@
       "name": "Nexa Resources SA",
       "currency": "USD",
       "isin": "LU1701428291"
+    },
+    {
+      "key": "NEXE:CAD",
+      "name": "Nexe Innovations Inc",
+      "currency": "CAD",
+      "isin": null
     },
     {
       "key": "NEXG:CAD",
@@ -41553,6 +41595,12 @@
       "isin": null
     },
     {
+      "key": "PPM:CAD",
+      "name": "Pacific Imperial Mines Inc",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "PPP:CAD",
       "name": "Prospector Metals Corp",
       "currency": "CAD",
@@ -42030,12 +42078,6 @@
       "key": "PSI:CAD",
       "name": "Pason Systems Inc.",
       "currency": "CAD",
-      "isin": null
-    },
-    {
-      "key": "PSIG:USD",
-      "name": "PS International Group Ltd",
-      "currency": "USD",
       "isin": null
     },
     {
@@ -42919,6 +42961,12 @@
       "name": "Research Alliance Corp IV",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "RACE:USD",
+      "name": "Ferrari NV",
+      "currency": "USD",
+      "isin": "NL0011585146"
     },
     {
       "key": "RADX:USD",
@@ -47721,6 +47769,12 @@
       "isin": null
     },
     {
+      "key": "SMY:CAD",
+      "name": "Search Minerals Inc.",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "SN:USD",
       "name": "SharkNinja Inc",
       "currency": "USD",
@@ -48325,6 +48379,12 @@
       "name": "Saipem SpA",
       "currency": "EUR",
       "isin": "IT0005495657"
+    },
+    {
+      "key": "SPN:CAD",
+      "name": "Snipp Interactive Inc",
+      "currency": "CAD",
+      "isin": null
     },
     {
       "key": "SPNT:USD",
@@ -48979,6 +49039,12 @@
       "name": "SThree PLC",
       "currency": "GBP",
       "isin": "GB00B0KM9T71"
+    },
+    {
+      "key": "STEM:USD",
+      "name": "Stem Inc",
+      "currency": "USD",
+      "isin": null
     },
     {
       "key": "STEP:USD",
@@ -51777,6 +51843,12 @@
       "isin": "IT0005482333"
     },
     {
+      "key": "TPST:USD",
+      "name": "Tempest Therapeutics Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "TPT:GBP",
       "name": "Topps Tiles PLC",
       "currency": "GBP",
@@ -52044,6 +52116,12 @@
       "key": "TRNS:USD",
       "name": "Transcat Inc",
       "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "TRO:CAD",
+      "name": "Taranis Resources Inc.",
+      "currency": "CAD",
       "isin": null
     },
     {
@@ -53763,12 +53841,6 @@
       "isin": "BE0003839561"
     },
     {
-      "key": "VAND:CAD",
-      "name": "Largo Physical Vanadium Corp",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "VANI:USD",
       "name": "Vivani Medical Inc",
       "currency": "USD",
@@ -55135,6 +55207,12 @@
       "name": "V-ZUG Holding AG",
       "currency": "CHF",
       "isin": "CH0542483745"
+    },
+    {
+      "key": "VZZ:CAD",
+      "name": "VAL Dor Mining Corporation",
+      "currency": "CAD",
+      "isin": null
     },
     {
       "key": "W:CAD",
