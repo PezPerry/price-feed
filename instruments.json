@@ -4251,12 +4251,6 @@
       "isin": null
     },
     {
-      "key": "ALLR:USD",
-      "name": "Allarity Therapeutics Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "ALLT:USD",
       "name": "Allot Ltd",
       "currency": "USD",
@@ -8733,12 +8727,6 @@
       "isin": "FR0013280286"
     },
     {
-      "key": "BINVS:SEK",
-      "name": "BioInvent International AB",
-      "currency": "SEK",
-      "isin": "SE0015244520"
-    },
-    {
       "key": "BIO:USD",
       "name": "Bio-Rad Laboratories Inc",
       "currency": "USD",
@@ -8851,12 +8839,6 @@
       "name": "Bittium Oyj",
       "currency": "EUR",
       "isin": "FI0009007264"
-    },
-    {
-      "key": "BIVI:USD",
-      "name": "BioVie",
-      "currency": "USD",
-      "isin": null
     },
     {
       "key": "BIXI:USD",
@@ -9705,12 +9687,6 @@
       "isin": "NO0010360266"
     },
     {
-      "key": "BOW:USD",
-      "name": "Bowhead Specialty Holdings Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "BOWL:GBP",
       "name": "Hollywood Bowl Group PLC",
       "currency": "GBP",
@@ -10212,12 +10188,6 @@
       "key": "BSIN:USD",
       "name": "Big Sky Industrial Inc",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "BSK:CAD",
-      "name": "Blue Sky Uranium Corp",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -11365,12 +11335,6 @@
       "name": "Caterpillar Inc",
       "currency": "EUR",
       "isin": null
-    },
-    {
-      "key": "CAT31P:EUR",
-      "name": "Caisse Regionale De Credit Agricole Mutuel Toulouse 31",
-      "currency": "EUR",
-      "isin": "FR0000045544"
     },
     {
       "key": "CATBS:SEK",
@@ -12657,12 +12621,6 @@
       "isin": "GG00BGJYPP46"
     },
     {
-      "key": "CHS:CAD",
-      "name": "Comprehensive Healthcare Systems Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "CHT:USD",
       "name": "Chunghwa Telecom Co Ltd",
       "currency": "USD",
@@ -13387,12 +13345,6 @@
       "name": "Costamare Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "CMRS:GBP",
-      "name": "Critical Mineral Resources PLC",
-      "currency": "GBP",
-      "isin": "GB00BMDQ4L78"
     },
     {
       "key": "CMS:USD",
@@ -14143,12 +14095,6 @@
       "name": "Cipher Pharmaceuticals Inc",
       "currency": "CAD",
       "isin": null
-    },
-    {
-      "key": "CPH2:GBP",
-      "name": "Clean Power Hydrogen PLC",
-      "currency": "GBP",
-      "isin": "GB00BP371R64"
     },
     {
       "key": "CPHC:USD",
@@ -17319,12 +17265,6 @@
       "isin": "SE0006625471"
     },
     {
-      "key": "DV:USD",
-      "name": "DoubleVerify Holdings Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "DVA:USD",
       "name": "DaVita Inc",
       "currency": "USD",
@@ -20335,12 +20275,6 @@
       "name": "Full Circle Lithium Corp",
       "currency": "CAD",
       "isin": null
-    },
-    {
-      "key": "FCM:GBP",
-      "name": "First Class Metals PLC",
-      "currency": "GBP",
-      "isin": "GB00BPJGTF16"
     },
     {
       "key": "FCN:USD",
@@ -24633,12 +24567,6 @@
       "isin": null
     },
     {
-      "key": "GZD:CAD",
-      "name": "Grizzly Discoveries Inc.",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "H:CAD",
       "name": "Hydro One Limited",
       "currency": "CAD",
@@ -25026,12 +24954,6 @@
       "key": "HCM:GBP",
       "name": "Hutchmed (China) Ltd",
       "currency": "GBP",
-      "isin": null
-    },
-    {
-      "key": "HCM.H:CAD",
-      "name": "Highcliff Metals Corp",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -26761,12 +26683,6 @@
       "name": "Ibotta Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "IBTBS:SEK",
-      "name": "Infant Bacterial Therapeutics AB",
-      "currency": "SEK",
-      "isin": "SE0008015259"
     },
     {
       "key": "ICADP:EUR",
@@ -28797,12 +28713,6 @@
       "isin": "GB0032398678"
     },
     {
-      "key": "JDW:GBP",
-      "name": "Wetherspoon (JD) PLC",
-      "currency": "GBP",
-      "isin": "GB0001638955"
-    },
-    {
       "key": "JEDT:GBP",
       "name": "JPMorgan European Discovery Trust PLC",
       "currency": "GBP",
@@ -29325,12 +29235,6 @@
       "isin": null
     },
     {
-      "key": "KAPA:CAD",
-      "name": "Kapa Gold Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "KARD:USD",
       "name": "Kardigan Inc",
       "currency": "USD",
@@ -29503,12 +29407,6 @@
       "name": "Cadence Minerals PLC",
       "currency": "GBP",
       "isin": "GB00BJP0B151"
-    },
-    {
-      "key": "KDOZ:CAD",
-      "name": "Kidoz Inc",
-      "currency": "CAD",
-      "isin": null
     },
     {
       "key": "KDP:USD",
@@ -31611,12 +31509,6 @@
       "isin": null
     },
     {
-      "key": "LMS:GBP",
-      "name": "LMS Capital PLC",
-      "currency": "GBP",
-      "isin": "GB00B12MHD28"
-    },
-    {
       "key": "LMT:USD",
       "name": "Lockheed Martin Corp",
       "currency": "USD",
@@ -32833,12 +32725,6 @@
       "name": "Mediobanca Banca di Credito Finanziario SpA",
       "currency": "EUR",
       "isin": "IT0000062957"
-    },
-    {
-      "key": "MBO:CAD",
-      "name": "Mobio Technologies Inc",
-      "currency": "CAD",
-      "isin": null
     },
     {
       "key": "MBOT:USD",
@@ -42249,12 +42135,6 @@
       "isin": null
     },
     {
-      "key": "PTEC:CAD",
-      "name": "Principal Technolgies Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "PTEC:GBP",
       "name": "Playtech PLC",
       "currency": "GBP",
@@ -48429,12 +48309,6 @@
       "isin": "IT0005495657"
     },
     {
-      "key": "SPN:CAD",
-      "name": "Snipp Interactive Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "SPNT:USD",
       "name": "SiriusPoint Ltd",
       "currency": "USD",
@@ -52155,12 +52029,6 @@
       "isin": null
     },
     {
-      "key": "TRO:CAD",
-      "name": "Taranis Resources Inc.",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "TROAXS:SEK",
       "name": "Troax Group AB",
       "currency": "SEK",
@@ -55251,12 +55119,6 @@
       "isin": "CH0542483745"
     },
     {
-      "key": "VZZ:CAD",
-      "name": "VAL Dor Mining Corporation",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "W:CAD",
       "name": "Spartan Metals Corp",
       "currency": "CAD",
@@ -55595,12 +55457,6 @@
     {
       "key": "WETH:USD",
       "name": "Wetouch Technology Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "WETO:USD",
-      "name": "Wetour Robotics Ltd",
       "currency": "USD",
       "isin": null
     },
@@ -57255,12 +57111,6 @@
       "isin": null
     },
     {
-      "key": "ZAC:CAD",
-      "name": "Zacatecas Silver Corp",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "ZAGV:EUR",
       "name": "Zumtobel Group AG",
       "currency": "EUR",
@@ -57665,12 +57515,6 @@
     {
       "key": "ZYME:USD",
       "name": "Zymeworks Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "ZYN:USD",
-      "name": "PTL Ltd",
       "currency": "USD",
       "isin": null
     },
