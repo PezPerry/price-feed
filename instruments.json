@@ -33195,6 +33195,12 @@
       "isin": "CH0386200239"
     },
     {
+      "key": "MEGL:USD",
+      "name": "Magic Empire Global Ltd",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "MEGP:GBP",
       "name": "Me Group International PLC",
       "currency": "GBP",
@@ -35583,6 +35589,12 @@
       "isin": null
     },
     {
+      "key": "NAR:CAD",
+      "name": "North Arrow Minerals Inc.",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "NARA:USD",
       "name": "Narragansett Bancorp Inc",
       "currency": "USD",
@@ -37597,6 +37609,12 @@
       "name": "Navigator Co SA/The",
       "currency": "EUR",
       "isin": "PTPTI0AM0006"
+    },
+    {
+      "key": "NVLH:CAD",
+      "name": "Nevada Lithium Resources Inc",
+      "currency": "CAD",
+      "isin": null
     },
     {
       "key": "NVMD:EUR",
@@ -45297,6 +45315,12 @@
       "isin": "NO0010572589"
     },
     {
+      "key": "SAGE:CAD",
+      "name": "Sage Potash Corp",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "SAGT:USD",
       "name": "Sagtec Global Ltd",
       "currency": "USD",
@@ -45889,6 +45913,12 @@
       "name": "Scancell Holdings PLC",
       "currency": "GBP",
       "isin": "GB00B63D3314"
+    },
+    {
+      "key": "SCLX:USD",
+      "name": "Scilex Holding Co",
+      "currency": "USD",
+      "isin": null
     },
     {
       "key": "SCM:USD",
@@ -55056,6 +55086,12 @@
       "key": "VTSI:USD",
       "name": "VirTra Inc",
       "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "VTT:CAD",
+      "name": "Vendetta Mining Corp",
+      "currency": "CAD",
       "isin": null
     },
     {
