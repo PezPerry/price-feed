@@ -747,6 +747,12 @@
       "isin": "BE0974288202"
     },
     {
+      "key": "0RDT:EUR",
+      "name": "Ferrari NV",
+      "currency": "EUR",
+      "isin": "NL0011585146"
+    },
+    {
       "key": "0REH:NOK",
       "name": "Frontline PLC",
       "currency": "NOK",
@@ -28689,6 +28695,12 @@
       "isin": "GB0032398678"
     },
     {
+      "key": "JDW:GBP",
+      "name": "Wetherspoon (JD) PLC",
+      "currency": "GBP",
+      "isin": "GB0001638955"
+    },
+    {
       "key": "JEDT:GBP",
       "name": "JPMorgan European Discovery Trust PLC",
       "currency": "GBP",
@@ -31485,6 +31497,12 @@
       "isin": null
     },
     {
+      "key": "LMS:GBP",
+      "name": "LMS Capital PLC",
+      "currency": "GBP",
+      "isin": "GB00B12MHD28"
+    },
+    {
       "key": "LMT:USD",
       "name": "Lockheed Martin Corp",
       "currency": "USD",
@@ -33643,6 +33661,12 @@
       "name": "Mikron Holding AG",
       "currency": "CHF",
       "isin": "CH0003390066"
+    },
+    {
+      "key": "MILA:GBP",
+      "name": "Mila Resources PLC",
+      "currency": "GBP",
+      "isin": "GB00BD4FCK53"
     },
     {
       "key": "MILDES:SEK",
@@ -48181,6 +48205,12 @@
       "name": "Space Exploration Technologies Corp",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "SPDE:GBP",
+      "name": "Spode Group PLC",
+      "currency": "GBP",
+      "isin": "GB0006957293"
     },
     {
       "key": "SPE:USD",
