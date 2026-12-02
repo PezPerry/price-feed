@@ -1701,12 +1701,6 @@
       "isin": null
     },
     {
-      "key": "6Z1D:EUR",
-      "name": "Airbnb Inc",
-      "currency": "EUR",
-      "isin": null
-    },
-    {
       "key": "7DBD:EUR",
       "name": "Diamondback Energy Inc",
       "currency": "EUR",
@@ -3783,12 +3777,6 @@
       "isin": null
     },
     {
-      "key": "AJAX:GBP",
-      "name": "Ajax Resources PLC",
-      "currency": "GBP",
-      "isin": "GB00BLNBD412"
-    },
-    {
       "key": "AJAXA:EUR",
       "name": "AFC Ajax NV",
       "currency": "EUR",
@@ -4092,12 +4080,6 @@
       "key": "ALGR:CAD",
       "name": "Algo Grande Copper Corp",
       "currency": "CAD",
-      "isin": null
-    },
-    {
-      "key": "ALGS:USD",
-      "name": "Aligos Therapeutics Inc",
-      "currency": "USD",
       "isin": null
     },
     {
@@ -4567,12 +4549,6 @@
       "name": "Alvotech",
       "currency": "USD",
       "isin": "LU2458332611"
-    },
-    {
-      "key": "ALVOS:SEK",
-      "name": "Alvotech SA",
-      "currency": "SEK",
-      "isin": "SE0025011463"
     },
     {
       "key": "ALW:GBP",
@@ -7545,12 +7521,6 @@
       "isin": null
     },
     {
-      "key": "BANK:GBP",
-      "name": "Fiinu PLC",
-      "currency": "GBP",
-      "isin": "GB0033881904"
-    },
-    {
       "key": "BANM:EUR",
       "name": "BasicNet SpA",
       "currency": "EUR",
@@ -9489,12 +9459,6 @@
       "isin": null
     },
     {
-      "key": "BODI:USD",
-      "name": "The Beachbody Company Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "BOF:USD",
       "name": "BranchOut Food Inc",
       "currency": "USD",
@@ -9625,18 +9589,6 @@
       "name": "Boot Barn Holdings Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "BOOZTC:DKK",
-      "name": "Boozt AB",
-      "currency": "DKK",
-      "isin": "SE0009888738"
-    },
-    {
-      "key": "BOOZTS:SEK",
-      "name": "Boozt AB",
-      "currency": "SEK",
-      "isin": "SE0009888738"
     },
     {
       "key": "BOR:GBP",
@@ -10446,12 +10398,6 @@
       "key": "BTX:USD",
       "name": "BlackRock Technology and Private Equity Term Trust Common Shares",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "BU:CAD",
-      "name": "Burcon Nutrascience Corporation",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -16339,12 +16285,6 @@
       "name": "Diales PLC",
       "currency": "GBP",
       "isin": "GB00B0L9C092"
-    },
-    {
-      "key": "DIAM:CAD",
-      "name": "Star Diamond Corporation",
-      "currency": "CAD",
-      "isin": null
     },
     {
       "key": "DIAM:EUR",
@@ -23475,12 +23415,6 @@
       "isin": null
     },
     {
-      "key": "GMABC:DKK",
-      "name": "Genmab A/S",
-      "currency": "DKK",
-      "isin": "DK0010272202"
-    },
-    {
       "key": "GME:USD",
       "name": "GameStop Corp",
       "currency": "USD",
@@ -26547,12 +26481,6 @@
       "isin": null
     },
     {
-      "key": "HZO:USD",
-      "name": "MarineMax Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "IA:USD",
       "name": "Innovative Aerosystems Inc",
       "currency": "USD",
@@ -28729,12 +28657,6 @@
       "name": "Jacquet Metals SACA",
       "currency": "EUR",
       "isin": "FR0000033904"
-    },
-    {
-      "key": "JCTC:USD",
-      "name": "Jewett-Cameron Trading Co",
-      "currency": "USD",
-      "isin": null
     },
     {
       "key": "JD:USD",
@@ -31749,12 +31671,6 @@
       "isin": null
     },
     {
-      "key": "LORD:GBP",
-      "name": "Lords Group Trading PLC",
-      "currency": "GBP",
-      "isin": "GB00BM9CLS53"
-    },
-    {
       "key": "LOT:USD",
       "name": "Lotus Technology Inc",
       "currency": "USD",
@@ -31908,12 +31824,6 @@
       "key": "LRE:GBP",
       "name": "Lancashire Holdings Ltd",
       "currency": "GBP",
-      "isin": null
-    },
-    {
-      "key": "LRE:USD",
-      "name": "Lead Real Estate Co Ltd",
-      "currency": "USD",
       "isin": null
     },
     {
@@ -32313,12 +32223,6 @@
       "isin": null
     },
     {
-      "key": "LXM:CAD",
-      "name": "LUX Metals Corp",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "LXRX:USD",
       "name": "Lexicon Pharmaceuticals Inc",
       "currency": "USD",
@@ -32701,12 +32605,6 @@
       "name": "Maruwa Co. Ltd Jpy50",
       "currency": "JPY",
       "isin": "JP3879250003"
-    },
-    {
-      "key": "MAX:CAD",
-      "name": "MAX Resource Corp",
-      "currency": "CAD",
-      "isin": null
     },
     {
       "key": "MAX:USD",
@@ -35889,12 +35787,6 @@
       "isin": null
     },
     {
-      "key": "NCPL:USD",
-      "name": "Netcapital Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "NCTY:USD",
       "name": "The9 Ltd",
       "currency": "USD",
@@ -36399,12 +36291,6 @@
       "isin": null
     },
     {
-      "key": "NIBEBS:SEK",
-      "name": "Nibe Industrier AB",
-      "currency": "SEK",
-      "isin": "SE0015988019"
-    },
-    {
       "key": "NIC:USD",
       "name": "Nicolet Bankshares Inc",
       "currency": "USD",
@@ -36485,12 +36371,6 @@
     {
       "key": "NIU:USD",
       "name": "Niu Technologies",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "NIVF:USD",
-      "name": "NewGenIvf Group Ltd",
       "currency": "USD",
       "isin": null
     },
@@ -36981,22 +36861,10 @@
       "isin": null
     },
     {
-      "key": "NOVD:EUR",
-      "name": "Novo Nordisk A/S",
-      "currency": "EUR",
-      "isin": "DK0062498333"
-    },
-    {
       "key": "NOVNZ:CHF",
       "name": "Novartis AG",
       "currency": "CHF",
       "isin": "CH0012005267"
-    },
-    {
-      "key": "NOVOBC:DKK",
-      "name": "Novo Nordisk A/S",
-      "currency": "DKK",
-      "isin": "DK0062498333"
     },
     {
       "key": "NOVT:USD",
@@ -45123,12 +44991,6 @@
       "isin": null
     },
     {
-      "key": "RZL:CAD",
-      "name": "Rzolv Technologies Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "RZLT:USD",
       "name": "Rezolute",
       "currency": "USD",
@@ -48390,12 +48252,6 @@
       "key": "SPIR:USD",
       "name": "Spire Global Inc",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "SPMC:CAD",
-      "name": "South Pacific Metals Corp",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -51675,12 +51531,6 @@
       "isin": null
     },
     {
-      "key": "TOM:CAD",
-      "name": "Trinity Silver Corp",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "TOM2A:EUR",
       "name": "TomTom NV",
       "currency": "EUR",
@@ -52104,12 +51954,6 @@
       "key": "TRMD:USD",
       "name": "Torm PLC",
       "currency": "USD",
-      "isin": "GB00BZ3CNK81"
-    },
-    {
-      "key": "TRMDAC:DKK",
-      "name": "TORM PLC",
-      "currency": "DKK",
       "isin": "GB00BZ3CNK81"
     },
     {
@@ -53821,12 +53665,6 @@
       "name": "Vaisala Oyj",
       "currency": "EUR",
       "isin": "FI0009900682"
-    },
-    {
-      "key": "VAL:USD",
-      "name": "Valaris Ltd",
-      "currency": "USD",
-      "isin": null
     },
     {
       "key": "VALE:USD",
