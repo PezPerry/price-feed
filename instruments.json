@@ -8031,6 +8031,12 @@
       "isin": null
     },
     {
+      "key": "BCU:CAD",
+      "name": "Bell Copper Corporation",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "BCVNZ:CHF",
       "name": "Banque Cantonale Vaudoise",
       "currency": "CHF",
@@ -9479,6 +9485,12 @@
     {
       "key": "BOC:USD",
       "name": "Boston Omaha Corp",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "BODI:USD",
+      "name": "The Beachbody Company Inc",
       "currency": "USD",
       "isin": null
     },
@@ -14127,6 +14139,12 @@
       "isin": "CH0001624714"
     },
     {
+      "key": "CPI:CAD",
+      "name": "Carlton Precious Inc",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "CPI:GBP",
       "name": "Capita PLC",
       "currency": "GBP",
@@ -16321,6 +16339,12 @@
       "name": "Diales PLC",
       "currency": "GBP",
       "isin": "GB00B0L9C092"
+    },
+    {
+      "key": "DIAM:CAD",
+      "name": "Star Diamond Corporation",
+      "currency": "CAD",
+      "isin": null
     },
     {
       "key": "DIAM:EUR",
@@ -19686,6 +19710,12 @@
       "key": "EVMN:USD",
       "name": "Evommune Inc",
       "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "EVNI:CAD",
+      "name": "EV Nickel Inc",
+      "currency": "CAD",
       "isin": null
     },
     {
@@ -30501,6 +30531,12 @@
       "isin": null
     },
     {
+      "key": "KYNB:USD",
+      "name": "Kyntra Bio Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "KYTX:USD",
       "name": "Kyverna Therapeutics Inc",
       "currency": "USD",
@@ -37764,6 +37800,12 @@
       "key": "NWTD:EUR",
       "name": "Wells Fargo & Co",
       "currency": "EUR",
+      "isin": null
+    },
+    {
+      "key": "NWTG:USD",
+      "name": "Newton Golf Company Inc",
+      "currency": "USD",
       "isin": null
     },
     {
@@ -45105,6 +45147,12 @@
       "isin": null
     },
     {
+      "key": "RZL:CAD",
+      "name": "Rzolv Technologies Inc",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "RZLT:USD",
       "name": "Rezolute",
       "currency": "USD",
@@ -46105,6 +46153,12 @@
       "name": "Schroder AsiaPacific Fund PLC",
       "currency": "GBP",
       "isin": "GB0007918872"
+    },
+    {
+      "key": "SDR:CAD",
+      "name": "Stroud Resources Ltd.",
+      "currency": "CAD",
+      "isin": null
     },
     {
       "key": "SDRL:USD",
@@ -57222,6 +57276,12 @@
       "key": "Z:USD",
       "name": "Zillow Group Inc",
       "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "ZAC:CAD",
+      "name": "Zacatecas Silver Corp",
+      "currency": "CAD",
       "isin": null
     },
     {
