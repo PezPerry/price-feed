@@ -3087,12 +3087,6 @@
       "isin": null
     },
     {
-      "key": "AES:USD",
-      "name": "AES Corp",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "AESI:USD",
       "name": "Atlas Energy Solutions Inc",
       "currency": "USD",
@@ -3229,12 +3223,6 @@
       "name": "Air France-KLM",
       "currency": "EUR",
       "isin": "FR001400J770"
-    },
-    {
-      "key": "AFP:GBP",
-      "name": "African Pioneer PLC",
-      "currency": "GBP",
-      "isin": "IM00B8C0HK22"
     },
     {
       "key": "AFRI:USD",
@@ -4281,12 +4269,6 @@
       "isin": "FI0009013114"
     },
     {
-      "key": "ALMBC:DKK",
-      "name": "Alm Brand A/S",
-      "currency": "DKK",
-      "isin": "DK0015250344"
-    },
-    {
       "key": "ALMDGP:EUR",
       "name": "MGI Digital Graphic Technology",
       "currency": "EUR",
@@ -4663,12 +4645,6 @@
       "name": "Amber International Holding Ltd",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "AMBUBC:DKK",
-      "name": "Ambu A/S",
-      "currency": "DKK",
-      "isin": "DK0060946788"
     },
     {
       "key": "AMC:CAD",
@@ -5487,12 +5463,6 @@
       "isin": null
     },
     {
-      "key": "APOTES:SEK",
-      "name": "Apotea AB",
-      "currency": "SEK",
-      "isin": "SE0023313762"
-    },
-    {
       "key": "APP:USD",
       "name": "Applovin Corp",
       "currency": "USD",
@@ -5803,12 +5773,6 @@
       "name": "Awale Resources Limited",
       "currency": "CAD",
       "isin": null
-    },
-    {
-      "key": "ARIONS:SEK",
-      "name": "Arion Banki HF",
-      "currency": "SEK",
-      "isin": "SE0010413567"
     },
     {
       "key": "ARIS:CAD",
@@ -7407,12 +7371,6 @@
       "isin": null
     },
     {
-      "key": "BACTBS:SEK",
-      "name": "Bactiguard Holding AB",
-      "currency": "SEK",
-      "isin": "SE0005878741"
-    },
-    {
       "key": "BAER:USD",
       "name": "Bridger Aerospace Group Holdings Inc",
       "currency": "USD",
@@ -7651,12 +7609,6 @@
       "name": "Blue Star Gold Corp",
       "currency": "CAD",
       "isin": null
-    },
-    {
-      "key": "BAVAC:DKK",
-      "name": "Bavarian Nordic A/S",
-      "currency": "DKK",
-      "isin": "DK0015998017"
     },
     {
       "key": "BAX:USD",
@@ -8307,18 +8259,6 @@
       "isin": null
     },
     {
-      "key": "BETCOC:DKK",
-      "name": "Better Collective A/S",
-      "currency": "DKK",
-      "isin": "DK0060952240"
-    },
-    {
-      "key": "BETCOS:SEK",
-      "name": "Better Collective A/S",
-      "currency": "SEK",
-      "isin": "DK0060952240"
-    },
-    {
       "key": "BETR:USD",
       "name": "Better Home & Finance Holding Company",
       "currency": "USD",
@@ -8667,12 +8607,6 @@
       "isin": null
     },
     {
-      "key": "BIFC:DKK",
-      "name": "Broendbyernes IF Fodbold A/S",
-      "currency": "DKK",
-      "isin": "DK0010247956"
-    },
-    {
       "key": "BIG:CAD",
       "name": "Hercules Silver Corp",
       "currency": "CAD",
@@ -8797,12 +8731,6 @@
       "name": "BB Biotech AG",
       "currency": "CHF",
       "isin": "CH0038389992"
-    },
-    {
-      "key": "BIOPOC:DKK",
-      "name": "Bioporto A/S",
-      "currency": "DKK",
-      "isin": "DK0011048619"
     },
     {
       "key": "BIOVZ:CHF",
@@ -11241,18 +11169,6 @@
       "isin": null
     },
     {
-      "key": "CARLAC:DKK",
-      "name": "Carlsberg AS",
-      "currency": "DKK",
-      "isin": "DK0010181676"
-    },
-    {
-      "key": "CARLBC:DKK",
-      "name": "Carlsberg AS",
-      "currency": "DKK",
-      "isin": "DK0010181759"
-    },
-    {
       "key": "CARMP:EUR",
       "name": "Carmila SA",
       "currency": "EUR",
@@ -12045,12 +11961,6 @@
       "isin": "IT0003121677"
     },
     {
-      "key": "CEMATC:DKK",
-      "name": "Cemat A/S",
-      "currency": "DKK",
-      "isin": "DK0010271584"
-    },
-    {
       "key": "CEMM:EUR",
       "name": "Cementir Holding NV",
       "currency": "EUR",
@@ -12633,12 +12543,6 @@
       "isin": "GG00BGJYPP46"
     },
     {
-      "key": "CHS:CAD",
-      "name": "Comprehensive Healthcare Systems Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "CHT:USD",
       "name": "Chunghwa Telecom Co Ltd",
       "currency": "USD",
@@ -13201,12 +13105,6 @@
       "name": "CMB Tech NV",
       "currency": "NOK",
       "isin": "BE0003816338"
-    },
-    {
-      "key": "CMC:CAD",
-      "name": "Cielo Waste Solutions Corp",
-      "currency": "CAD",
-      "isin": null
     },
     {
       "key": "CMC:USD",
@@ -13839,12 +13737,6 @@
       "isin": "BE0974256852"
     },
     {
-      "key": "COLUMC:DKK",
-      "name": "Columbus A/S",
-      "currency": "DKK",
-      "isin": "DK0010268366"
-    },
-    {
       "key": "COMM:EUR",
       "name": "Comer Industries SpA",
       "currency": "EUR",
@@ -14421,12 +14313,6 @@
       "isin": null
     },
     {
-      "key": "CRG:CAD",
-      "name": "Crossroads Gold Corp",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "CRGO:USD",
       "name": "Freightos Ltd",
       "currency": "USD",
@@ -14461,12 +14347,6 @@
       "name": "Compagnie Chargeurs Invest",
       "currency": "EUR",
       "isin": "FR0000130692"
-    },
-    {
-      "key": "CRIS:USD",
-      "name": "Curis Inc",
-      "currency": "USD",
-      "isin": null
     },
     {
       "key": "CRK:USD",
@@ -15681,12 +15561,6 @@
       "isin": "IT0000076486"
     },
     {
-      "key": "DANSKC:DKK",
-      "name": "Danske Bank A/S",
-      "currency": "DKK",
-      "isin": "DK0010274414"
-    },
-    {
       "key": "DAO:USD",
       "name": "Youdao Inc",
       "currency": "USD",
@@ -16725,12 +16599,6 @@
       "isin": "NO0003921009"
     },
     {
-      "key": "DNORDC:DKK",
-      "name": "D/S Norden A/S",
-      "currency": "DKK",
-      "isin": "DK0060083210"
-    },
-    {
       "key": "DNOW:USD",
       "name": "NOW Inc",
       "currency": "USD",
@@ -17133,12 +17001,6 @@
       "isin": null
     },
     {
-      "key": "DSGR:USD",
-      "name": "Distribution Solutions Group Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "DSGX:USD",
       "name": "The Descartes Systems Group Inc",
       "currency": "USD",
@@ -17161,12 +17023,6 @@
       "name": "Discovery Mining Ltd",
       "currency": "CAD",
       "isin": null
-    },
-    {
-      "key": "DSVC:DKK",
-      "name": "DSV A/S",
-      "currency": "DKK",
-      "isin": "DK0060079531"
     },
     {
       "key": "DSW:GBP",
@@ -18387,12 +18243,6 @@
       "isin": null
     },
     {
-      "key": "ELOG:USD",
-      "name": "Eastern International Ltd",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "ELOO:NOK",
       "name": "Elopak ASA",
       "currency": "NOK",
@@ -19515,12 +19365,6 @@
       "isin": "IT0003895668"
     },
     {
-      "key": "ETHY:GBP",
-      "name": "Ethtry PLC",
-      "currency": "GBP",
-      "isin": "GB00BM9CKV18"
-    },
-    {
       "key": "ETL:CAD",
       "name": "E3 Lithium Ltd",
       "currency": "CAD",
@@ -20593,12 +20437,6 @@
       "name": "ForFarmers NV",
       "currency": "EUR",
       "isin": "NL0011832811"
-    },
-    {
-      "key": "FFARMC:DKK",
-      "name": "FirstFarms A/S",
-      "currency": "DKK",
-      "isin": "DK0060056166"
     },
     {
       "key": "FFBC:USD",
@@ -22275,12 +22113,6 @@
       "isin": null
     },
     {
-      "key": "FYNBKC:DKK",
-      "name": "Fynske Bank AS",
-      "currency": "DKK",
-      "isin": "DK0060520377"
-    },
-    {
       "key": "G:USD",
       "name": "Genpact Ltd",
       "currency": "USD",
@@ -22639,12 +22471,6 @@
       "name": "Goldplat PLC",
       "currency": "GBP",
       "isin": "GB00B0HCWM45"
-    },
-    {
-      "key": "GDR:GBP",
-      "name": "Genedrive PLC",
-      "currency": "GBP",
-      "isin": "GB00B1VKB244"
     },
     {
       "key": "GDRX:USD",
@@ -23557,12 +23383,6 @@
       "name": "Globex Mining Enterprises Inc",
       "currency": "CAD",
       "isin": null
-    },
-    {
-      "key": "GNC:DKK",
-      "name": "GN Store Nord AS",
-      "currency": "DKK",
-      "isin": "DK0010272632"
     },
     {
       "key": "GNC:GBP",
@@ -27345,12 +27165,6 @@
       "isin": null
     },
     {
-      "key": "IMMUS:SEK",
-      "name": "Mendus AB",
-      "currency": "SEK",
-      "isin": "SE0022239950"
-    },
-    {
       "key": "IMMX:USD",
       "name": "Immix Biopharma Inc",
       "currency": "USD",
@@ -27829,12 +27643,6 @@
       "name": "Investment Company (The) PLC",
       "currency": "GBP",
       "isin": "GB00BV4FKD05"
-    },
-    {
-      "key": "INV:USD",
-      "name": "Innventure Inc",
-      "currency": "USD",
-      "isin": null
     },
     {
       "key": "INVA:USD",
@@ -29197,12 +29005,6 @@
       "name": "Joint Corp (The)",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "JYSKC:DKK",
-      "name": "Jyske Bank A/S",
-      "currency": "DKK",
-      "isin": "DK0010307958"
     },
     {
       "key": "JZCP:GBP",
@@ -32481,18 +32283,6 @@
       "isin": "GB0005518872"
     },
     {
-      "key": "MAERAC:DKK",
-      "name": "AP Moller - Maersk A/S",
-      "currency": "DKK",
-      "isin": "DK0010244425"
-    },
-    {
-      "key": "MAERBC:DKK",
-      "name": "AP Moller - Maersk A/S",
-      "currency": "DKK",
-      "isin": "DK0010244508"
-    },
-    {
       "key": "MAFL:GBP",
       "name": "Mineral & Financial Investment Ltd",
       "currency": "GBP",
@@ -32647,12 +32437,6 @@
       "name": "Mattel Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "MATASC:DKK",
-      "name": "Matas A/S",
-      "currency": "DKK",
-      "isin": "DK0060497295"
     },
     {
       "key": "MATD:GBP",
@@ -33759,12 +33543,6 @@
       "isin": "CH0003390066"
     },
     {
-      "key": "MILA:GBP",
-      "name": "Mila Resources PLC",
-      "currency": "GBP",
-      "isin": "GB00BD4FCK53"
-    },
-    {
       "key": "MILDES:SEK",
       "name": "Mildef Group AB",
       "currency": "SEK",
@@ -33822,12 +33600,6 @@
       "key": "MITT:USD",
       "name": "TPG Mortgage Investment Trust Inc",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "MIVO:CAD",
-      "name": "Miivo AI Inc",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -35061,12 +34833,6 @@
       "isin": null
     },
     {
-      "key": "MTHHC:DKK",
-      "name": "MT Hoejgaard Holding A/S",
-      "currency": "DKK",
-      "isin": "DK0010255975"
-    },
-    {
       "key": "MTL:CAD",
       "name": "Mullen Group Ltd.",
       "currency": "CAD",
@@ -35795,12 +35561,6 @@
     {
       "key": "NBVA:CAD",
       "name": "Nubeva Technologies Ltd",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
-      "key": "NBY:CAD",
-      "name": "Niobay Metals Inc",
       "currency": "CAD",
       "isin": null
     },
@@ -36951,12 +36711,6 @@
       "isin": "NO0012885252"
     },
     {
-      "key": "NORTHC:DKK",
-      "name": "North Media A/S",
-      "currency": "DKK",
-      "isin": "DK0010270347"
-    },
-    {
       "key": "NORTHO:NOK",
       "name": "North Energy ASA",
       "currency": "NOK",
@@ -37615,12 +37369,6 @@
       "name": "Navigator Co SA/The",
       "currency": "EUR",
       "isin": "PTPTI0AM0006"
-    },
-    {
-      "key": "NVLH:CAD",
-      "name": "Nevada Lithium Resources Inc",
-      "currency": "CAD",
-      "isin": null
     },
     {
       "key": "NVMD:EUR",
@@ -39795,12 +39543,6 @@
       "isin": null
     },
     {
-      "key": "PARKEC:DKK",
-      "name": "Parken Sport & Entertainment A/S",
-      "currency": "DKK",
-      "isin": "DK0010237643"
-    },
-    {
       "key": "PARPP:EUR",
       "name": "Groupe Partouche SA",
       "currency": "EUR",
@@ -40007,12 +39749,6 @@
     {
       "key": "PBR.A:USD",
       "name": "Petroleo Brasileiro SA Petro Cl A",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "PBT:USD",
-      "name": "Permian Basin Royalty Trust",
       "currency": "USD",
       "isin": null
     },
@@ -41247,12 +40983,6 @@
       "isin": null
     },
     {
-      "key": "PMP:GBP",
-      "name": "Portmeirion Group PLC",
-      "currency": "GBP",
-      "isin": "GB0006957293"
-    },
-    {
       "key": "PMT:USD",
       "name": "PennymMac Mortgage Investment Trust",
       "currency": "USD",
@@ -42149,12 +41879,6 @@
     {
       "key": "PSN:USD",
       "name": "Parsons Corp",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "PSNL:USD",
-      "name": "Personalis Inc",
       "currency": "USD",
       "isin": null
     },
@@ -45897,12 +45621,6 @@
       "isin": null
     },
     {
-      "key": "SCHOC:DKK",
-      "name": "Schouw & Co A/S",
-      "currency": "DKK",
-      "isin": "DK0010253921"
-    },
-    {
       "key": "SCHPP:EUR",
       "name": "Seche Environnement SACA",
       "currency": "EUR",
@@ -48393,12 +48111,6 @@
       "isin": null
     },
     {
-      "key": "SPGC:DKK",
-      "name": "SP Group A/S",
-      "currency": "DKK",
-      "isin": "DK0061027356"
-    },
-    {
       "key": "SPGD:EUR",
       "name": "Springer Nature AG & Co KGaA",
       "currency": "EUR",
@@ -50379,12 +50091,6 @@
       "isin": null
     },
     {
-      "key": "TCMC:DKK",
-      "name": "TCM Group A/S",
-      "currency": "DKK",
-      "isin": "DK0060915478"
-    },
-    {
       "key": "TCMD:USD",
       "name": "Tactile Systems Technology Inc",
       "currency": "USD",
@@ -51261,12 +50967,6 @@
       "isin": null
     },
     {
-      "key": "TIVC:DKK",
-      "name": "Tivoli A/S",
-      "currency": "DKK",
-      "isin": "DK0060726743"
-    },
-    {
       "key": "TJGC:USD",
       "name": "TJGC Group Ltd",
       "currency": "USD",
@@ -51697,12 +51397,6 @@
       "name": "Tenaz Energy Corp",
       "currency": "CAD",
       "isin": null
-    },
-    {
-      "key": "TOBIIS:SEK",
-      "name": "Tobii AB",
-      "currency": "SEK",
-      "isin": "SE0002591420"
     },
     {
       "key": "TOI:CAD",
@@ -55213,12 +54907,6 @@
       "name": "V2X Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "VWSC:DKK",
-      "name": "Vestas Wind Systems A/S",
-      "currency": "DKK",
-      "isin": "DK0061539921"
     },
     {
       "key": "VX1D:EUR",
