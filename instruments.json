@@ -10221,6 +10221,12 @@
       "isin": null
     },
     {
+      "key": "BSK:CAD",
+      "name": "Blue Sky Uranium Corp",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "BSKPZ:CHF",
       "name": "Basler Kantonalbank",
       "currency": "CHF",
@@ -23061,6 +23067,12 @@
       "isin": null
     },
     {
+      "key": "GGI:CAD",
+      "name": "Garibaldi Resources Corp.",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "GGO:CAD",
       "name": "Galleon Gold Corp",
       "currency": "CAD",
@@ -24387,6 +24399,12 @@
       "isin": null
     },
     {
+      "key": "GT:CAD",
+      "name": "GT Resources Inc",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "GT:USD",
       "name": "Goodyear Tire & Rubber Co (The)",
       "currency": "USD",
@@ -25171,6 +25189,12 @@
       "name": "SpareBank 1 Helgeland",
       "currency": "NOK",
       "isin": "NO0010029804"
+    },
+    {
+      "key": "HELI:CAD",
+      "name": "First Helium Inc",
+      "currency": "CAD",
+      "isin": null
     },
     {
       "key": "HELP:USD",
@@ -33849,6 +33873,12 @@
       "isin": null
     },
     {
+      "key": "MIVO:CAD",
+      "name": "Miivo AI Inc",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "MJS:CAD",
       "name": "Majestic Gold Corp.",
       "currency": "CAD",
@@ -35634,6 +35664,12 @@
       "key": "NAQD:EUR",
       "name": "Nasdaq Inc",
       "currency": "EUR",
+      "isin": null
+    },
+    {
+      "key": "NAR:CAD",
+      "name": "North Arrow Minerals Inc.",
+      "currency": "CAD",
       "isin": null
     },
     {
@@ -50427,6 +50463,12 @@
       "isin": null
     },
     {
+      "key": "TCRT:USD",
+      "name": "Alaunos Therapeutics Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "TCS:CAD",
       "name": "Tecsys Inc J",
       "currency": "CAD",
@@ -54763,6 +54805,12 @@
       "name": "VNV Global AB",
       "currency": "SEK",
       "isin": "SE0014428835"
+    },
+    {
+      "key": "VO:CAD",
+      "name": "Valore Metals Corp",
+      "currency": "CAD",
+      "isin": null
     },
     {
       "key": "VOC:USD",
