@@ -10701,6 +10701,12 @@
       "isin": "SE0009242324"
     },
     {
+      "key": "BYIT:GBP",
+      "name": "Bytes Technology Group PLC",
+      "currency": "GBP",
+      "isin": "GB00BMH18Q19"
+    },
+    {
       "key": "BYL:CAD",
       "name": "Baylin Technologies Inc",
       "currency": "CAD",
@@ -20161,6 +20167,12 @@
       "name": "Full Circle Lithium Corp",
       "currency": "CAD",
       "isin": null
+    },
+    {
+      "key": "FCM:GBP",
+      "name": "First Class Metals PLC",
+      "currency": "GBP",
+      "isin": "GB00BPJGTF16"
     },
     {
       "key": "FCN:USD",
