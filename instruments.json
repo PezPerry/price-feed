@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "instruments": [
     {
       "key": "0A2Z:USD",
@@ -6287,12 +6287,6 @@
     {
       "key": "ASTH:USD",
       "name": "Apollo Medical Holdings Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "ASTI:USD",
-      "name": "Ascent Solar Technologies Inc",
       "currency": "USD",
       "isin": null
     },
@@ -19767,6 +19761,12 @@
       "isin": null
     },
     {
+      "key": "EVRL:USD",
+      "name": "Everli Global Holdings",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "EVSB:EUR",
       "name": "EVS SA",
       "currency": "EUR",
@@ -20465,6 +20465,12 @@
     {
       "key": "FDUS:USD",
       "name": "Fidus Investment Corp",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "FDVS:USD",
+      "name": "Foodverse Holding Ltd",
       "currency": "USD",
       "isin": null
     },
@@ -30567,12 +30573,6 @@
       "isin": null
     },
     {
-      "key": "KYNB:USD",
-      "name": "Kyntra Bio Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "KYTX:USD",
       "name": "Kyverna Therapeutics Inc",
       "currency": "USD",
@@ -30817,6 +30817,12 @@
       "name": "LBG Media PLC",
       "currency": "GBP",
       "isin": "GB00BKPH9R58"
+    },
+    {
+      "key": "LBGJ:USD",
+      "name": "Li Bang International Corp Inc",
+      "currency": "USD",
+      "isin": null
     },
     {
       "key": "LBIRDP:EUR",
@@ -34039,12 +34045,6 @@
       "name": "Midnight Sun Mining Corp",
       "currency": "CAD",
       "isin": null
-    },
-    {
-      "key": "MMA:USD",
-      "name": "Mixed Martial Arts Group Ltd",
-      "currency": "USD",
-      "isin": "AU0000319329"
     },
     {
       "key": "MMBP:EUR",
@@ -37824,12 +37824,6 @@
       "key": "NWTG:USD",
       "name": "Newton Golf Company Inc",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "NWX:CAD",
-      "name": "Newport Exloration Ltd",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -47199,12 +47193,6 @@
       "isin": null
     },
     {
-      "key": "SINT:USD",
-      "name": "SINTX Technologies Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "SINTS:SEK",
       "name": "SinterCast AB",
       "currency": "SEK",
@@ -52719,6 +52707,12 @@
       "isin": "DE000TUAG505"
     },
     {
+      "key": "TULP:USD",
+      "name": "Bloomia Holdings Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "TUN:GBP",
       "name": "Tungsten West PLC",
       "currency": "GBP",
@@ -55875,12 +55869,6 @@
       "isin": "IT0005440893"
     },
     {
-      "key": "WIL:CAD",
-      "name": "Wilton Resources Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "WIL:GBP",
       "name": "Wilmington PLC",
       "currency": "GBP",
@@ -57060,6 +57048,12 @@
       "key": "YARW:USD",
       "name": "Yarrow Bioscience Inc",
       "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "YAY:CAD",
+      "name": "THS Maple Holdings Ltd",
+      "currency": "CAD",
       "isin": null
     },
     {
