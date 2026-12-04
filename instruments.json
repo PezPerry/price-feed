@@ -927,6 +927,12 @@
       "isin": null
     },
     {
+      "key": "1ABTM:EUR",
+      "name": "Abbott Laboratories",
+      "currency": "EUR",
+      "isin": null
+    },
+    {
       "key": "1ACNM:EUR",
       "name": "Accenture PLC",
       "currency": "EUR",
@@ -1029,6 +1035,12 @@
       "isin": null
     },
     {
+      "key": "1AXPM:EUR",
+      "name": "American Express Co",
+      "currency": "EUR",
+      "isin": null
+    },
+    {
       "key": "1BACM:EUR",
       "name": "Bank of America Corp",
       "currency": "EUR",
@@ -1083,6 +1095,12 @@
       "isin": null
     },
     {
+      "key": "1CM:EUR",
+      "name": "Citigroup Inc",
+      "currency": "EUR",
+      "isin": null
+    },
+    {
       "key": "1CNCM:EUR",
       "name": "Centene Corp",
       "currency": "EUR",
@@ -1109,6 +1127,12 @@
     {
       "key": "1CRWDM:EUR",
       "name": "Crowdstrike Holdings Inc",
+      "currency": "EUR",
+      "isin": null
+    },
+    {
+      "key": "1CSCOM:EUR",
+      "name": "Cisco Systems Inc",
       "currency": "EUR",
       "isin": null
     },
@@ -1167,6 +1191,12 @@
       "isin": null
     },
     {
+      "key": "1GOOGM:EUR",
+      "name": "Alphabet Inc",
+      "currency": "EUR",
+      "isin": null
+    },
+    {
       "key": "1GSM:EUR",
       "name": "Goldman Sachs Group Inc/The",
       "currency": "EUR",
@@ -1179,10 +1209,22 @@
       "isin": null
     },
     {
+      "key": "1IBMM:EUR",
+      "name": "International Business Machines Corp",
+      "currency": "EUR",
+      "isin": null
+    },
+    {
       "key": "1INGAM:EUR",
       "name": "ING Groep NV",
       "currency": "EUR",
       "isin": "NL0011821202"
+    },
+    {
+      "key": "1INTCM:EUR",
+      "name": "Intel Corp",
+      "currency": "EUR",
+      "isin": null
     },
     {
       "key": "1IONQM:EUR",
@@ -1199,6 +1241,12 @@
     {
       "key": "1KLACM:EUR",
       "name": "KLA Corp",
+      "currency": "EUR",
+      "isin": null
+    },
+    {
+      "key": "1KOM:EUR",
+      "name": "Coca-Cola Co/The",
       "currency": "EUR",
       "isin": null
     },
@@ -1227,6 +1275,12 @@
       "isin": null
     },
     {
+      "key": "1LLYM:EUR",
+      "name": "Eli Lilly & Co",
+      "currency": "EUR",
+      "isin": null
+    },
+    {
       "key": "1LRCXM:EUR",
       "name": "Lam Research Corp",
       "currency": "EUR",
@@ -1245,8 +1299,26 @@
       "isin": "DE0007100000"
     },
     {
+      "key": "1MCDM:EUR",
+      "name": "McDonald's Corp",
+      "currency": "EUR",
+      "isin": null
+    },
+    {
+      "key": "1MRKXM:EUR",
+      "name": "Merck & Co Inc",
+      "currency": "EUR",
+      "isin": null
+    },
+    {
       "key": "1MRNAM:EUR",
       "name": "Moderna Inc",
+      "currency": "EUR",
+      "isin": null
+    },
+    {
+      "key": "1MSFTM:EUR",
+      "name": "Microsoft Corp",
       "currency": "EUR",
       "isin": null
     },
@@ -1273,6 +1345,12 @@
       "name": "NIKE Inc",
       "currency": "EUR",
       "isin": null
+    },
+    {
+      "key": "1NOVNM:EUR",
+      "name": "Novartis AG",
+      "currency": "EUR",
+      "isin": "CH0012005267"
     },
     {
       "key": "1NOWM:EUR",
@@ -1377,6 +1455,12 @@
       "isin": null
     },
     {
+      "key": "1RTXM:EUR",
+      "name": "RTX Corp",
+      "currency": "EUR",
+      "isin": null
+    },
+    {
       "key": "1SAPM:EUR",
       "name": "SAP SE",
       "currency": "EUR",
@@ -1411,6 +1495,12 @@
       "name": "Space Exploration Technologies Corp",
       "currency": "EUR",
       "isin": null
+    },
+    {
+      "key": "1SPOTM:EUR",
+      "name": "Spotify Technology SA",
+      "currency": "EUR",
+      "isin": "LU1778762911"
     },
     {
       "key": "1STXM:EUR",
@@ -1485,6 +1575,12 @@
       "isin": null
     },
     {
+      "key": "1XOMM:EUR",
+      "name": "ExxonMobil Holdings Corp",
+      "currency": "EUR",
+      "isin": null
+    },
+    {
       "key": "1YDD:EUR",
       "name": "Broadcom Inc",
       "currency": "EUR",
@@ -1551,6 +1647,12 @@
       "isin": null
     },
     {
+      "key": "4ABD:EUR",
+      "name": "AbbVie Inc",
+      "currency": "EUR",
+      "isin": null
+    },
+    {
       "key": "4BB:GBP",
       "name": "4basebio PLC",
       "currency": "GBP",
@@ -1587,14 +1689,44 @@
       "isin": null
     },
     {
+      "key": "5URD:EUR",
+      "name": "RTX Corp",
+      "currency": "EUR",
+      "isin": null
+    },
+    {
+      "key": "639D:EUR",
+      "name": "Spotify Technology SA",
+      "currency": "EUR",
+      "isin": "LU1778762911"
+    },
+    {
       "key": "690DD:EUR",
       "name": "Haier Smart Home Co Ltd",
       "currency": "EUR",
       "isin": "CNE1000031C1"
     },
     {
+      "key": "6MKD:EUR",
+      "name": "Merck & Co Inc",
+      "currency": "EUR",
+      "isin": null
+    },
+    {
+      "key": "6Z1D:EUR",
+      "name": "Airbnb Inc",
+      "currency": "EUR",
+      "isin": null
+    },
+    {
       "key": "7DBD:EUR",
       "name": "Diamondback Energy Inc",
+      "currency": "EUR",
+      "isin": null
+    },
+    {
+      "key": "7DZD:EUR",
+      "name": "ExxonMobil Holdings Corp",
       "currency": "EUR",
       "isin": null
     },
@@ -1609,6 +1741,12 @@
       "name": "80 Mile PLC",
       "currency": "GBP",
       "isin": "GB00BFD3VF20"
+    },
+    {
+      "key": "82WD:EUR",
+      "name": "Hims & Hers Health Inc",
+      "currency": "EUR",
+      "isin": null
     },
     {
       "key": "88E:GBP",
@@ -1947,6 +2085,18 @@
       "isin": "GB00BLF79J41"
     },
     {
+      "key": "ABEAD:EUR",
+      "name": "Alphabet Inc",
+      "currency": "EUR",
+      "isin": null
+    },
+    {
+      "key": "ABECD:EUR",
+      "name": "Alphabet Inc",
+      "currency": "EUR",
+      "isin": null
+    },
+    {
       "key": "ABEO:USD",
       "name": "Abeona Therapeutics Inc",
       "currency": "USD",
@@ -1993,6 +2143,12 @@
       "name": "Anheuser-Busch InBev SA/NV",
       "currency": "EUR",
       "isin": "BE0974293251"
+    },
+    {
+      "key": "ABLD:EUR",
+      "name": "Abbott Laboratories",
+      "currency": "EUR",
+      "isin": null
     },
     {
       "key": "ABLDP:EUR",
@@ -2313,6 +2469,12 @@
       "isin": "BE0003764785"
     },
     {
+      "key": "ACLNZ:CHF",
+      "name": "Accelleron Industries AG",
+      "currency": "CHF",
+      "isin": "CH1169360919"
+    },
+    {
       "key": "ACLS:USD",
       "name": "Axcelis Technologies Inc",
       "currency": "USD",
@@ -2547,6 +2709,12 @@
       "isin": null
     },
     {
+      "key": "ADENZ:CHF",
+      "name": "Adecco Group AG",
+      "currency": "CHF",
+      "isin": "CH0012138605"
+    },
+    {
       "key": "ADI:USD",
       "name": "Analog Devices Inc",
       "currency": "USD",
@@ -2557,6 +2725,12 @@
       "name": "ADI Global Distribution Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "ADJD:EUR",
+      "name": "ADLER Group SA",
+      "currency": "EUR",
+      "isin": "LU1250154413"
     },
     {
       "key": "ADK:CAD",
@@ -2745,6 +2919,12 @@
       "isin": null
     },
     {
+      "key": "AEC1D:EUR",
+      "name": "American Express Co",
+      "currency": "EUR",
+      "isin": null
+    },
+    {
       "key": "AEDASE:EUR",
       "name": "Aedas Homes SA",
       "currency": "EUR",
@@ -2889,6 +3069,12 @@
       "isin": null
     },
     {
+      "key": "AEROZ:CHF",
+      "name": "Montana Aerospace AG",
+      "currency": "CHF",
+      "isin": "CH1110425654"
+    },
+    {
       "key": "AERS:GBP",
       "name": "Aquila European Renewables PLC",
       "currency": "GBP",
@@ -2929,6 +3115,12 @@
       "name": "Aeva Technologies Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "AEVSZ:CHF",
+      "name": "AEVIS VICTORIA SA",
+      "currency": "CHF",
+      "isin": "CH0478634105"
     },
     {
       "key": "AEWU:GBP",
@@ -4053,10 +4245,22 @@
       "isin": "FR0010131409"
     },
     {
+      "key": "ALLNZ:CHF",
+      "name": "Allreal Holding AG",
+      "currency": "CHF",
+      "isin": "CH0008837566"
+    },
+    {
       "key": "ALLO:USD",
       "name": "Allogene Therapeutics Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "ALLOGP:EUR",
+      "name": "Logic Instrument",
+      "currency": "EUR",
+      "isin": "FR0000044943"
     },
     {
       "key": "ALLT:USD",
@@ -4231,6 +4435,12 @@
       "name": "Allison Transmission Holdings Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "ALSNZ:CHF",
+      "name": "ALSO Holding AG",
+      "currency": "CHF",
+      "isin": "CH0024590272"
     },
     {
       "key": "ALSP:GBP",
@@ -4704,6 +4914,12 @@
       "key": "AMRZ:USD",
       "name": "Amrize AG",
       "currency": "USD",
+      "isin": "CH1430134226"
+    },
+    {
+      "key": "AMRZZ:CHF",
+      "name": "Amrize Ltd",
+      "currency": "CHF",
       "isin": "CH1430134226"
     },
     {
@@ -5445,6 +5661,12 @@
       "isin": null
     },
     {
+      "key": "ARBNZ:CHF",
+      "name": "Arbonia AG",
+      "currency": "CHF",
+      "isin": "CH0110240600"
+    },
+    {
       "key": "ARC:GBP",
       "name": "Arcontech Group PLC",
       "currency": "GBP",
@@ -5811,6 +6033,12 @@
       "isin": null
     },
     {
+      "key": "ARYNZ:CHF",
+      "name": "Aryzta AG",
+      "currency": "CHF",
+      "isin": "CH1425684714"
+    },
+    {
       "key": "AS:USD",
       "name": "Amer Sports Inc",
       "currency": "USD",
@@ -5863,6 +6091,12 @@
       "name": "Ascopiave SpA",
       "currency": "EUR",
       "isin": "IT0004093263"
+    },
+    {
+      "key": "ASCNZ:CHF",
+      "name": "Ascom Holding AG",
+      "currency": "CHF",
+      "isin": "CH0011339204"
     },
     {
       "key": "ASE:CAD",
@@ -6603,6 +6837,12 @@
       "isin": "IT0000084043"
     },
     {
+      "key": "AUTNZ:CHF",
+      "name": "Autoneum Holding AG",
+      "currency": "CHF",
+      "isin": "CH0127480363"
+    },
+    {
       "key": "AUTO:GBP",
       "name": "Autotrader Group PLC",
       "currency": "GBP",
@@ -7191,6 +7431,12 @@
       "isin": null
     },
     {
+      "key": "BAERZ:CHF",
+      "name": "Julius Baer Group Ltd",
+      "currency": "CHF",
+      "isin": "CH0102484968"
+    },
+    {
       "key": "BAFN:USD",
       "name": "BayFirst Financial Corp",
       "currency": "USD",
@@ -7281,6 +7527,12 @@
       "isin": "NL0000337319"
     },
     {
+      "key": "BANBZ:CHF",
+      "name": "Bachem Holding AG",
+      "currency": "CHF",
+      "isin": "CH1176493729"
+    },
+    {
       "key": "BANC:USD",
       "name": "Banc of California Inc",
       "currency": "USD",
@@ -7345,6 +7597,12 @@
       "name": "The Original BARK Company",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "BARNZ:CHF",
+      "name": "Barry Callebaut AG",
+      "currency": "CHF",
+      "isin": "CH0009002962"
     },
     {
       "key": "BARU:CAD",
@@ -7521,6 +7779,12 @@
       "isin": null
     },
     {
+      "key": "BBNZ:CHF",
+      "name": "Bellevue Group AG",
+      "currency": "CHF",
+      "isin": "CH0028422100"
+    },
+    {
       "key": "BBOT:USD",
       "name": "BridgeBio Oncology Therapeutics Inc",
       "currency": "USD",
@@ -7591,6 +7855,12 @@
       "name": "Best Buy Co Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "BBZAD:EUR",
+      "name": "BB Biotech AG",
+      "currency": "EUR",
+      "isin": "CH0038389992"
     },
     {
       "key": "BC:USD",
@@ -7671,10 +7941,22 @@
       "isin": null
     },
     {
+      "key": "BCGEZ:CHF",
+      "name": "Banque Cantonale de Geneve",
+      "currency": "CHF",
+      "isin": "CH1485899350"
+    },
+    {
       "key": "BCH:USD",
       "name": "Banco De Chile",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "BCHNZ:CHF",
+      "name": "Burckhardt Compression Holding AG",
+      "currency": "CHF",
+      "isin": "CH0025536027"
     },
     {
       "key": "BCHT:CAD",
@@ -7767,6 +8049,12 @@
       "isin": null
     },
     {
+      "key": "BCVNZ:CHF",
+      "name": "Banque Cantonale Vaudoise",
+      "currency": "CHF",
+      "isin": "CH0531751755"
+    },
+    {
       "key": "BCYC:USD",
       "name": "Bicycle Therapeutics PLC",
       "currency": "USD",
@@ -7857,6 +8145,12 @@
       "isin": null
     },
     {
+      "key": "BEANZ:CHF",
+      "name": "Belimo Holding AG",
+      "currency": "CHF",
+      "isin": "CH1101098163"
+    },
+    {
       "key": "BEAT:USD",
       "name": "HeartBeam,Inc",
       "currency": "USD",
@@ -7929,10 +8223,22 @@
       "isin": null
     },
     {
+      "key": "BEKNZ:CHF",
+      "name": "Berner Kantonalbank AG",
+      "currency": "CHF",
+      "isin": "CH0009691608"
+    },
+    {
       "key": "BELFB:USD",
       "name": "Bel Fuse Inc Cl B",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "BELLZ:CHF",
+      "name": "Bell Food Group AG",
+      "currency": "CHF",
+      "isin": "CH0315966322"
     },
     {
       "key": "BEMO:GBP",
@@ -8499,10 +8805,22 @@
       "isin": "DK0064867972"
     },
     {
+      "key": "BIONZ:CHF",
+      "name": "BB Biotech AG",
+      "currency": "CHF",
+      "isin": "CH0038389992"
+    },
+    {
       "key": "BIOPOC:DKK",
       "name": "Bioporto A/S",
       "currency": "DKK",
       "isin": "DK0011048619"
+    },
+    {
+      "key": "BIOVZ:CHF",
+      "name": "BioVersys AG",
+      "currency": "CHF",
+      "isin": "CH0210362643"
     },
     {
       "key": "BIOX:USD",
@@ -8683,6 +9001,12 @@
       "name": "BKV Corp",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "BKWZ:CHF",
+      "name": "BKW AG",
+      "currency": "CHF",
+      "isin": "CH0130293662"
     },
     {
       "key": "BKY:GBP",
@@ -9357,6 +9681,12 @@
       "isin": "IL0010828171"
     },
     {
+      "key": "BOSNZ:CHF",
+      "name": "Bossard Holding AG",
+      "currency": "CHF",
+      "isin": "CH0238627142"
+    },
+    {
       "key": "BOSSD:EUR",
       "name": "HUGO BOSS AG",
       "currency": "EUR",
@@ -9681,6 +10011,12 @@
       "isin": null
     },
     {
+      "key": "BRKNZ:CHF",
+      "name": "Burkhalter Holding AG",
+      "currency": "CHF",
+      "isin": "CH0212255803"
+    },
+    {
       "key": "BRKR:USD",
       "name": "Bruker Corp",
       "currency": "USD",
@@ -9891,10 +10227,22 @@
       "isin": null
     },
     {
+      "key": "BSKPZ:CHF",
+      "name": "Basler Kantonalbank",
+      "currency": "CHF",
+      "isin": "CH0009236461"
+    },
+    {
       "key": "BSLD:EUR",
       "name": "Basler AG",
       "currency": "EUR",
       "isin": "DE0005102008"
+    },
+    {
+      "key": "BSLNZ:CHF",
+      "name": "Basilea Pharmaceutica Ag Allschwil",
+      "currency": "CHF",
+      "isin": "CH0011432447"
     },
     {
       "key": "BSM:USD",
@@ -10117,6 +10465,12 @@
       "name": "Built Cybernetics PLC",
       "currency": "GBP",
       "isin": "GB0000617950"
+    },
+    {
+      "key": "BUCNZ:CHF",
+      "name": "Bucher Industries AG",
+      "currency": "CHF",
+      "isin": "CH0002432174"
     },
     {
       "key": "BUD:USD",
@@ -10725,6 +11079,12 @@
       "isin": null
     },
     {
+      "key": "CALNZ:CHF",
+      "name": "Calida Holding AG",
+      "currency": "CHF",
+      "isin": "CH0126639464"
+    },
+    {
       "key": "CALTM:EUR",
       "name": "Caltagirone SpA",
       "currency": "EUR",
@@ -11298,6 +11658,12 @@
       "key": "CCC:USD",
       "name": "CCC Intelligent Solutions Holdings Inc",
       "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "CCC3D:EUR",
+      "name": "Coca-Cola Co/The",
+      "currency": "EUR",
       "isin": null
     },
     {
@@ -11919,6 +12285,12 @@
       "isin": null
     },
     {
+      "key": "CFRZ:CHF",
+      "name": "Cie Financiere Richemont SA",
+      "currency": "CHF",
+      "isin": "CH0210483332"
+    },
+    {
       "key": "CFW:CAD",
       "name": "Calfrac Well Services Ltd.",
       "currency": "CAD",
@@ -12369,6 +12741,12 @@
       "isin": "GB0033698720"
     },
     {
+      "key": "CICNZ:CHF",
+      "name": "Cicor Technologies Ltd",
+      "currency": "CHF",
+      "isin": "CH0008702190"
+    },
+    {
       "key": "CIE1D:EUR",
       "name": "Ciena Corp",
       "currency": "EUR",
@@ -12463,6 +12841,12 @@
       "name": "Cirsa Enterprises SA",
       "currency": "EUR",
       "isin": "ES0105884011"
+    },
+    {
+      "key": "CISD:EUR",
+      "name": "Cisco Systems Inc",
+      "currency": "EUR",
+      "isin": null
     },
     {
       "key": "CIVB:USD",
@@ -12699,6 +13083,12 @@
       "isin": "ES0105066007"
     },
     {
+      "key": "CLNZ:CHF",
+      "name": "Clariant AG",
+      "currency": "CHF",
+      "isin": "CH0012142631"
+    },
+    {
       "key": "CLOUDO:NOK",
       "name": "Cloudberry Clean Energy ASA",
       "currency": "NOK",
@@ -12765,6 +13155,12 @@
       "isin": null
     },
     {
+      "key": "CLTNZ:CHF",
+      "name": "Coltene Holding AG",
+      "currency": "CHF",
+      "isin": "CH0025343259"
+    },
+    {
       "key": "CLVT:USD",
       "name": "Clarivate PLC",
       "currency": "USD",
@@ -12811,6 +13207,12 @@
       "name": "Cembre SpA",
       "currency": "EUR",
       "isin": "IT0001128047"
+    },
+    {
+      "key": "CMBNZ:CHF",
+      "name": "Cembra Money Bank AG",
+      "currency": "CHF",
+      "isin": "CH0225173167"
     },
     {
       "key": "CMBT:USD",
@@ -13629,6 +14031,12 @@
       "isin": null
     },
     {
+      "key": "COTNZ:CHF",
+      "name": "Comet Holding AG",
+      "currency": "CHF",
+      "isin": "CH0360826991"
+    },
+    {
       "key": "COTY:USD",
       "name": "Coty Inc",
       "currency": "USD",
@@ -13753,6 +14161,12 @@
       "name": "China Pharma Holdings Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "CPHNZ:CHF",
+      "name": "CPH Group AG",
+      "currency": "CHF",
+      "isin": "CH0001624714"
     },
     {
       "key": "CPI:GBP",
@@ -14769,6 +15183,12 @@
       "isin": null
     },
     {
+      "key": "CURNZ:CHF",
+      "name": "Curatis Holding AG",
+      "currency": "CHF",
+      "isin": "CH1330780979"
+    },
+    {
       "key": "CURR:USD",
       "name": "Currenc Group Inc",
       "currency": "USD",
@@ -15217,6 +15637,12 @@
       "name": "Danaos Corp",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "DAEZ:CHF",
+      "name": "Daetwyler Holding AG",
+      "currency": "CHF",
+      "isin": "CH0030486770"
     },
     {
       "key": "DAIO:USD",
@@ -15687,6 +16113,12 @@
       "isin": null
     },
     {
+      "key": "DESNZ:CHF",
+      "name": "Dottikon Es Holding AG",
+      "currency": "CHF",
+      "isin": "CH0582581713"
+    },
+    {
       "key": "DEX:CAD",
       "name": "Almadex Minerals Ltd",
       "currency": "CAD",
@@ -16053,6 +16485,12 @@
       "isin": null
     },
     {
+      "key": "DKSHZ:CHF",
+      "name": "DKSH Holding AG",
+      "currency": "CHF",
+      "isin": "CH0126673539"
+    },
+    {
       "key": "DKUPLP:EUR",
       "name": "Dekuple",
       "currency": "EUR",
@@ -16371,6 +16809,12 @@
       "isin": "NO0012851874"
     },
     {
+      "key": "DOKAZ:CHF",
+      "name": "dormakaba Holding AG",
+      "currency": "CHF",
+      "isin": "CH1486524122"
+    },
+    {
       "key": "DOL:CAD",
       "name": "Dollarama Inc",
       "currency": "CAD",
@@ -16669,6 +17113,18 @@
       "name": "Discoverie Group PLC",
       "currency": "GBP",
       "isin": "GB0000055888"
+    },
+    {
+      "key": "DSFIRA:EUR",
+      "name": "DSM-Firmenich AG",
+      "currency": "EUR",
+      "isin": "CH1216478797"
+    },
+    {
+      "key": "DSFIRZ:CHF",
+      "name": "DSM-Firmenich AG",
+      "currency": "CHF",
+      "isin": "CH1216478797"
     },
     {
       "key": "DSG:CAD",
@@ -17373,6 +17829,12 @@
       "isin": "IT0003372205"
     },
     {
+      "key": "EDPRU:EUR",
+      "name": "EDP Renewables SA",
+      "currency": "EUR",
+      "isin": "ES0127797019"
+    },
+    {
       "key": "EDPU:EUR",
       "name": "EDP SA",
       "currency": "EUR",
@@ -17473,6 +17935,12 @@
       "name": "EFG-Hermes Holdings SAE",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "EFGNZ:CHF",
+      "name": "EFG International AG",
+      "currency": "CHF",
+      "isin": "CH0022268228"
     },
     {
       "key": "EFN:CAD",
@@ -18141,6 +18609,12 @@
       "isin": "IT0001237053"
     },
     {
+      "key": "EMMNZ:CHF",
+      "name": "Emmi AG",
+      "currency": "CHF",
+      "isin": "CH0012829898"
+    },
+    {
       "key": "EMN:USD",
       "name": "Eastman Chemical Company",
       "currency": "USD",
@@ -18187,6 +18661,12 @@
       "name": "Emerson Electric Co",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "EMSNZ:CHF",
+      "name": "EMS-Chemie Holding AG",
+      "currency": "CHF",
+      "isin": "CH0016440353"
     },
     {
       "key": "EMVC:GBP",
@@ -18579,6 +19059,12 @@
       "isin": "SE0015658117"
     },
     {
+      "key": "EPICZ:CHF",
+      "name": "Epic Suisse AG",
+      "currency": "CHF",
+      "isin": "CH0516131684"
+    },
+    {
       "key": "EPISBS:SEK",
       "name": "Episurf Medical AB",
       "currency": "SEK",
@@ -18751,6 +19237,12 @@
       "name": "Equinox Gold Corp",
       "currency": "USD",
       "isin": "CA29446Y5020"
+    },
+    {
+      "key": "ERAP:EUR",
+      "name": "Eramet SA",
+      "currency": "EUR",
+      "isin": "FR0000131757"
     },
     {
       "key": "ERAS:USD",
@@ -18999,6 +19491,12 @@
       "isin": "NL0013056914"
     },
     {
+      "key": "ESUNZ:CHF",
+      "name": "Edisun Power Europe AG",
+      "currency": "CHF",
+      "isin": "CH0024736404"
+    },
+    {
       "key": "ESYN:USD",
       "name": "EnerSyn Global Inc",
       "currency": "USD",
@@ -19165,6 +19663,12 @@
       "name": "Eve Holding Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "EVEZ:CHF",
+      "name": "EvoNext Holdings SA",
+      "currency": "CHF",
+      "isin": "CH1262055788"
     },
     {
       "key": "EVGN:CAD",
@@ -20259,6 +20763,12 @@
       "isin": null
     },
     {
+      "key": "FHZNZ:CHF",
+      "name": "Flughafen Zurich AG",
+      "currency": "CHF",
+      "isin": "CH0319416936"
+    },
+    {
       "key": "FIA1SH:EUR",
       "name": "Finnair Oyj",
       "currency": "EUR",
@@ -21099,6 +21609,12 @@
       "isin": "DE0005785604"
     },
     {
+      "key": "FRENZ:CHF",
+      "name": "Fundamenta Real Estate AG",
+      "currency": "CHF",
+      "isin": "CH0045825517"
+    },
+    {
       "key": "FREQ:CAD",
       "name": "Frequency Exchange Corp",
       "currency": "CAD",
@@ -21475,6 +21991,12 @@
       "name": "Fortinet Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "FTONZ:CHF",
+      "name": "Feintool International Holding AG",
+      "currency": "CHF",
+      "isin": "CH0009320091"
     },
     {
       "key": "FTRA:USD",
@@ -21855,6 +22377,18 @@
       "isin": "CA36315W3012"
     },
     {
+      "key": "GALDZ:CHF",
+      "name": "Galderma Group AG",
+      "currency": "CHF",
+      "isin": "CH1335392721"
+    },
+    {
+      "key": "GALEZ:CHF",
+      "name": "Galenica AG",
+      "currency": "CHF",
+      "isin": "CH0360674466"
+    },
+    {
       "key": "GALPU:EUR",
       "name": "Galp Energia SGPS SA",
       "currency": "EUR",
@@ -21883,6 +22417,12 @@
       "name": "GameSquare Holdings Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "GAMZ:CHF",
+      "name": "GAM Holding AG",
+      "currency": "CHF",
+      "isin": "CH0102659627"
     },
     {
       "key": "GANA:GBP",
@@ -22125,6 +22665,12 @@
       "isin": "GB00B0HCWM45"
     },
     {
+      "key": "GDR:GBP",
+      "name": "Genedrive PLC",
+      "currency": "GBP",
+      "isin": "GB00B1VKB244"
+    },
+    {
       "key": "GDRX:USD",
       "name": "GoodRx Holdings Inc",
       "currency": "USD",
@@ -22159,6 +22705,12 @@
       "name": "GE Aerospace",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "GEBNZ:CHF",
+      "name": "Geberit AG",
+      "currency": "CHF",
+      "isin": "CH0030170408"
     },
     {
       "key": "GEC:CAD",
@@ -22467,6 +23019,12 @@
       "isin": null
     },
     {
+      "key": "GFZ:CHF",
+      "name": "Georg Fischer AG",
+      "currency": "CHF",
+      "isin": "CH1169151003"
+    },
+    {
       "key": "GG:CAD",
       "name": "Golconda Gold Ltd",
       "currency": "CAD",
@@ -22689,6 +23247,12 @@
       "isin": null
     },
     {
+      "key": "GIVNZ:CHF",
+      "name": "Givaudan SA",
+      "currency": "CHF",
+      "isin": "CH0010645932"
+    },
+    {
       "key": "GIW:USD",
       "name": "GigCapital8 Corp",
       "currency": "USD",
@@ -22821,6 +23385,12 @@
       "isin": "DE000A161N30"
     },
     {
+      "key": "GLKBNZ:CHF",
+      "name": "Glarner Kantonalbank",
+      "currency": "CHF",
+      "isin": "CH0189396655"
+    },
+    {
       "key": "GLND:USD",
       "name": "Greenland Energy Co",
       "currency": "USD",
@@ -22896,6 +23466,12 @@
       "key": "GLW:USD",
       "name": "Corning Inc",
       "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "GLWD:EUR",
+      "name": "Corning Inc",
+      "currency": "EUR",
       "isin": null
     },
     {
@@ -23949,6 +24525,12 @@
       "isin": null
     },
     {
+      "key": "GURNZ:CHF",
+      "name": "Gurit Holding AG",
+      "currency": "CHF",
+      "isin": "CH1173567111"
+    },
+    {
       "key": "GURU:CAD",
       "name": "Guru Organic Energy Corp",
       "currency": "CAD",
@@ -24823,6 +25405,12 @@
       "name": "Highland Copper Company Inc",
       "currency": "CAD",
       "isin": null
+    },
+    {
+      "key": "HIAGZ:CHF",
+      "name": "Hiag Immobilien Holding AG",
+      "currency": "CHF",
+      "isin": "CH0239518779"
     },
     {
       "key": "HICL:GBP",
@@ -25719,6 +26307,12 @@
       "isin": null
     },
     {
+      "key": "HUBNZ:CHF",
+      "name": "Huber + Suhner AG",
+      "currency": "CHF",
+      "isin": "CH0030380734"
+    },
+    {
       "key": "HUBS:USD",
       "name": "HubSpot Inc",
       "currency": "USD",
@@ -26127,6 +26721,12 @@
       "isin": null
     },
     {
+      "key": "IBMD:EUR",
+      "name": "International Business Machines Corp",
+      "currency": "EUR",
+      "isin": null
+    },
+    {
       "key": "IBN:USD",
       "name": "ICICI Bank Ltd",
       "currency": "USD",
@@ -26319,6 +26919,12 @@
       "isin": "JE00BLKGSR75"
     },
     {
+      "key": "IDIAZ:CHF",
+      "name": "Idorsia Ltd",
+      "currency": "CHF",
+      "isin": "CH0363463438"
+    },
+    {
       "key": "IDIPP:EUR",
       "name": "IDI SCA",
       "currency": "EUR",
@@ -26443,6 +27049,12 @@
       "name": "Intact Financial Corporation",
       "currency": "CAD",
       "isin": null
+    },
+    {
+      "key": "IFCNZ:CHF",
+      "name": "Inficon Holding AG",
+      "currency": "CHF",
+      "isin": "CH1431598916"
     },
     {
       "key": "IFF:USD",
@@ -26817,6 +27429,12 @@
       "isin": null
     },
     {
+      "key": "IMPNZ:CHF",
+      "name": "Implenia AG",
+      "currency": "CHF",
+      "isin": "CH0023868554"
+    },
+    {
       "key": "IMPP:USD",
       "name": "Imperial Petroleum Inc",
       "currency": "USD",
@@ -27003,6 +27621,12 @@
       "isin": null
     },
     {
+      "key": "INFRAZ:CHF",
+      "name": "Infracore SA",
+      "currency": "CHF",
+      "isin": "CH0019867685"
+    },
+    {
       "key": "INFU:USD",
       "name": "InfuSystems Holdings Inc",
       "currency": "USD",
@@ -27066,6 +27690,12 @@
       "key": "INKT:USD",
       "name": "MiNK Therapeutics Inc",
       "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "INLD:EUR",
+      "name": "Intel Corp",
+      "currency": "EUR",
       "isin": null
     },
     {
@@ -27579,6 +28209,12 @@
       "isin": "AU0000185993"
     },
     {
+      "key": "IRENZ:CHF",
+      "name": "Investis Holding SA",
+      "currency": "CHF",
+      "isin": "CH0325094297"
+    },
+    {
       "key": "IRESI:EUR",
       "name": "Irish Residential Properties REIT PLC",
       "currency": "EUR",
@@ -27661,6 +28297,12 @@
       "name": "Snow Rothschild Acquisition Corp",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "ISNZ:CHF",
+      "name": "Intershop Holding AG",
+      "currency": "CHF",
+      "isin": "CH1338987303"
     },
     {
       "key": "ISO:CAD",
@@ -28245,6 +28887,12 @@
       "isin": "GB0001740025"
     },
     {
+      "key": "JFNZ:CHF",
+      "name": "Jungfraubahn Holding AG",
+      "currency": "CHF",
+      "isin": "CH0017875789"
+    },
+    {
       "key": "JFU:USD",
       "name": "9F Inc",
       "currency": "USD",
@@ -28395,6 +29043,12 @@
       "isin": null
     },
     {
+      "key": "JNJD:EUR",
+      "name": "Johnson & Johnson",
+      "currency": "EUR",
+      "isin": null
+    },
+    {
       "key": "JOB:USD",
       "name": "General Employment Enterprises Inc",
       "currency": "USD",
@@ -28531,6 +29185,12 @@
       "name": "JPMorgan US Smaller Companies IT PLC",
       "currency": "GBP",
       "isin": "GB00BJL5F346"
+    },
+    {
+      "key": "JUVEM:EUR",
+      "name": "Juventus Football Club SpA",
+      "currency": "EUR",
+      "isin": "IT0005572778"
     },
     {
       "key": "JVA:USD",
@@ -28681,6 +29341,12 @@
       "name": "Karnell Group AB",
       "currency": "SEK",
       "isin": "SE0017832173"
+    },
+    {
+      "key": "KARNZ:CHF",
+      "name": "Kardex Holding AG",
+      "currency": "CHF",
+      "isin": "CH0100837282"
     },
     {
       "key": "KARO:USD",
@@ -29091,6 +29757,12 @@
       "isin": null
     },
     {
+      "key": "KHNZD:EUR",
+      "name": "Kraft Heinz Co/The",
+      "currency": "EUR",
+      "isin": null
+    },
+    {
       "key": "KIDO:NOK",
       "name": "Kid ASA",
       "currency": "NOK",
@@ -29221,6 +29893,12 @@
       "name": "Kulicke and Soffa Industries Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "KLINZ:CHF",
+      "name": "Klingelnberg AG",
+      "currency": "CHF",
+      "isin": "CH0420462266"
     },
     {
       "key": "KLR:GBP",
@@ -29367,6 +30045,12 @@
       "isin": null
     },
     {
+      "key": "KNINZ:CHF",
+      "name": "Kuehne + Nagel International AG",
+      "currency": "CHF",
+      "isin": "CH0025238863"
+    },
+    {
       "key": "KNM:JPY",
       "name": "Konami Group Corp",
       "currency": "JPY",
@@ -29467,6 +30151,12 @@
       "name": "Kongsberg Gruppen ASA",
       "currency": "NOK",
       "isin": "NO0013536151"
+    },
+    {
+      "key": "KOMNZ:CHF",
+      "name": "Komax Holding AG",
+      "currency": "CHF",
+      "isin": "CH0010702154"
     },
     {
       "key": "KOMPLO:NOK",
@@ -29787,6 +30477,12 @@
       "isin": null
     },
     {
+      "key": "KUDZ:CHF",
+      "name": "Kudelski SA",
+      "currency": "CHF",
+      "isin": "CH0012268360"
+    },
+    {
       "key": "KULR:USD",
       "name": "KULR Technology Group Inc",
       "currency": "USD",
@@ -29797,6 +30493,12 @@
       "name": "Kura Oncology Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "KURNZ:CHF",
+      "name": "Kuros Biosciences AG",
+      "currency": "CHF",
+      "isin": "CH0325814116"
     },
     {
       "key": "KVHI:USD",
@@ -30007,6 +30709,12 @@
       "name": "Gladstone Land Corp",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "LANDZ:CHF",
+      "name": "Landis+Gyr Group AG",
+      "currency": "CHF",
+      "isin": "CH0371153492"
     },
     {
       "key": "LANV:USD",
@@ -30355,6 +31063,12 @@
       "name": "LENZ Therapeutics Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "LEONZ:CHF",
+      "name": "Leonteq AG",
+      "currency": "CHF",
+      "isin": "CH0190891181"
     },
     {
       "key": "LEU:USD",
@@ -30801,6 +31515,12 @@
       "isin": null
     },
     {
+      "key": "LLBNZ:CHF",
+      "name": "Liechtensteinische Landesbank AG",
+      "currency": "CHF",
+      "isin": "LI0355147575"
+    },
+    {
       "key": "LLOY:GBP",
       "name": "Lloyds Banking Group PLC",
       "currency": "GBP",
@@ -30810,6 +31530,12 @@
       "key": "LLY:USD",
       "name": "Eli Lilly & Co",
       "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "LLYD:EUR",
+      "name": "Eli Lilly & Co",
+      "currency": "EUR",
       "isin": null
     },
     {
@@ -30865,6 +31591,12 @@
       "name": "Limoneira Co",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "LMNZ:CHF",
+      "name": "Lastminute.com NV",
+      "currency": "CHF",
+      "isin": "NL0010733960"
     },
     {
       "key": "LMP:GBP",
@@ -31057,6 +31789,12 @@
       "name": "LeonaBio Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "LONNZ:CHF",
+      "name": "Lonza Group AG",
+      "currency": "CHF",
+      "isin": "CH0013841017"
     },
     {
       "key": "LOOP:USD",
@@ -31465,6 +32203,12 @@
       "name": "Lundin Gold Inc",
       "currency": "SEK",
       "isin": "CA5503711080"
+    },
+    {
+      "key": "LUKNZ:CHF",
+      "name": "Luzerner Kantonalbank AG",
+      "currency": "CHF",
+      "isin": "CH1252930610"
     },
     {
       "key": "LULU:USD",
@@ -32211,6 +32955,12 @@
       "isin": null
     },
     {
+      "key": "MCHNZ:CHF",
+      "name": "MCH Group AG",
+      "currency": "CHF",
+      "isin": "CH0039542854"
+    },
+    {
       "key": "MCHP:USD",
       "name": "Microchip Technology Inc",
       "currency": "USD",
@@ -32391,6 +33141,12 @@
       "isin": null
     },
     {
+      "key": "MDOD:EUR",
+      "name": "McDonald's Corp",
+      "currency": "EUR",
+      "isin": null
+    },
+    {
       "key": "MDP:CAD",
       "name": "Medexus Pharmaceuticals Inc",
       "currency": "CAD",
@@ -32467,6 +33223,18 @@
       "name": "Medpace Holdings Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "MEDXZ:CHF",
+      "name": "Medmix AG",
+      "currency": "CHF",
+      "isin": "CH1129677105"
+    },
+    {
+      "key": "MEDZ:CHF",
+      "name": "Medartis Holding AG",
+      "currency": "CHF",
+      "isin": "CH0386200239"
     },
     {
       "key": "MEGL:USD",
@@ -33015,6 +33783,12 @@
       "isin": "GB0034365949"
     },
     {
+      "key": "MIKNZ:CHF",
+      "name": "Mikron Holding AG",
+      "currency": "CHF",
+      "isin": "CH0003390066"
+    },
+    {
       "key": "MILDES:SEK",
       "name": "Mildef Group AB",
       "currency": "SEK",
@@ -33327,6 +34101,12 @@
       "isin": null
     },
     {
+      "key": "MMMD:EUR",
+      "name": "3M Co",
+      "currency": "EUR",
+      "isin": null
+    },
+    {
       "key": "MMS:USD",
       "name": "MAXIMUS Inc",
       "currency": "USD",
@@ -33519,6 +34299,12 @@
       "isin": null
     },
     {
+      "key": "MOBNZ:CHF",
+      "name": "Mobimo Holding AG",
+      "currency": "CHF",
+      "isin": "CH0011108872"
+    },
+    {
       "key": "MOBS:SEK",
       "name": "Moberg Pharma AB",
       "currency": "SEK",
@@ -33589,6 +34375,12 @@
       "name": "Molecular Partners AG",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "MOLNZ:CHF",
+      "name": "Molecular Partners AG",
+      "currency": "CHF",
+      "isin": "CH0256379097"
     },
     {
       "key": "MOLY:CAD",
@@ -33681,6 +34473,12 @@
       "isin": null
     },
     {
+      "key": "MOVEZ:CHF",
+      "name": "Medacta Group SA",
+      "currency": "CHF",
+      "isin": "CH0468525222"
+    },
+    {
       "key": "MOWIO:NOK",
       "name": "Mowi ASA",
       "currency": "NOK",
@@ -33691,6 +34489,12 @@
       "name": "Morien Resources Corp",
       "currency": "CAD",
       "isin": null
+    },
+    {
+      "key": "MOZNZ:CHF",
+      "name": "Mobilezone Holding AG",
+      "currency": "CHF",
+      "isin": "CH0276837694"
     },
     {
       "key": "MP:USD",
@@ -34083,6 +34887,12 @@
       "isin": null
     },
     {
+      "key": "MSFD:EUR",
+      "name": "Microsoft Corp",
+      "currency": "EUR",
+      "isin": null
+    },
+    {
       "key": "MSFT:USD",
       "name": "Microsoft Corp",
       "currency": "USD",
@@ -34273,6 +35083,12 @@
       "name": "Modern Times Group MTG AB",
       "currency": "SEK",
       "isin": "SE0018012494"
+    },
+    {
+      "key": "MTGZ:CHF",
+      "name": "Meier Tobler Group AG",
+      "currency": "CHF",
+      "isin": "CH0208062627"
     },
     {
       "key": "MTH:USD",
@@ -35337,6 +36153,12 @@
       "isin": "GG00BJ0JVY01"
     },
     {
+      "key": "NESNZ:CHF",
+      "name": "Nestle SA",
+      "currency": "CHF",
+      "isin": "CH0038863350"
+    },
+    {
       "key": "NESR:USD",
       "name": "National Energy Services Reunited Corp",
       "currency": "USD",
@@ -36195,6 +37017,12 @@
       "isin": "DK0062498333"
     },
     {
+      "key": "NOVNZ:CHF",
+      "name": "Novartis AG",
+      "currency": "CHF",
+      "isin": "CH0012005267"
+    },
+    {
       "key": "NOVOBC:DKK",
       "name": "Novo Nordisk A/S",
       "currency": "DKK",
@@ -36343,6 +37171,12 @@
       "name": "NexPoint Real Estate Finance",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "NRENZ:CHF",
+      "name": "Novavest Real Estate AG",
+      "currency": "CHF",
+      "isin": "CH0212186248"
     },
     {
       "key": "NRESTS:SEK",
@@ -36951,6 +37785,12 @@
       "isin": null
     },
     {
+      "key": "NWRNZ:CHF",
+      "name": "Newron Pharmaceuticals SpA",
+      "currency": "CHF",
+      "isin": "IT0004147952"
+    },
+    {
       "key": "NWS:USD",
       "name": "News Corp",
       "currency": "USD",
@@ -37465,6 +38305,12 @@
       "name": "OEM International AB",
       "currency": "SEK",
       "isin": "SE0017766843"
+    },
+    {
+      "key": "OERLZ:CHF",
+      "name": "OC Oerlikon Corp AG Pfaeffikon",
+      "currency": "CHF",
+      "isin": "CH0000816824"
     },
     {
       "key": "OESX:USD",
@@ -38323,6 +39169,12 @@
       "name": "Orion Oyj",
       "currency": "EUR",
       "isin": "FI0009014377"
+    },
+    {
+      "key": "ORONZ:CHF",
+      "name": "Orior AG",
+      "currency": "CHF",
+      "isin": "CH0111677362"
     },
     {
       "key": "OROXM:EUR",
@@ -39441,6 +40293,12 @@
       "isin": null
     },
     {
+      "key": "PEANZ:CHF",
+      "name": "Peach Property Group AG",
+      "currency": "CHF",
+      "isin": "CH0118530366"
+    },
+    {
       "key": "PEB:GBP",
       "name": "Pebble Beach Systems Group PLC",
       "currency": "GBP",
@@ -39751,6 +40609,12 @@
       "name": "Personal Group Holdings PLC",
       "currency": "GBP",
       "isin": "GB0002760279"
+    },
+    {
+      "key": "PGHNZ:CHF",
+      "name": "Partners Group Holding AG",
+      "currency": "CHF",
+      "isin": "CH0024608827"
     },
     {
       "key": "PGLD:CAD",
@@ -40731,6 +41595,12 @@
       "isin": null
     },
     {
+      "key": "PPGNZ:CHF",
+      "name": "PolyPeptide Group AG",
+      "currency": "CHF",
+      "isin": "CH1110760852"
+    },
+    {
       "key": "PPH:GBP",
       "name": "PPHE Hotel Group Ltd",
       "currency": "GBP",
@@ -41317,6 +42187,12 @@
       "name": "Pearson PLC",
       "currency": "GBP",
       "isin": "GB0006776081"
+    },
+    {
+      "key": "PSPNZ:CHF",
+      "name": "PSP Swiss Property AG",
+      "currency": "CHF",
+      "isin": "CH0018294154"
     },
     {
       "key": "PSTL:USD",
@@ -43113,6 +43989,12 @@
       "isin": "JP3973400009"
     },
     {
+      "key": "RIENZ:CHF",
+      "name": "Rieter Holding AG",
+      "currency": "CHF",
+      "isin": "CH0003671440"
+    },
+    {
       "key": "RIG:USD",
       "name": "Transocean Ltd",
       "currency": "USD",
@@ -43713,6 +44595,12 @@
       "isin": "ES0157261019"
     },
     {
+      "key": "ROZ:CHF",
+      "name": "Roche Holding AG",
+      "currency": "CHF",
+      "isin": "CH0012032113"
+    },
+    {
       "key": "RPAY:USD",
       "name": "Repay Holdings Corp",
       "currency": "USD",
@@ -43867,6 +44755,12 @@
       "name": "Republic Services Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "RSGNZ:CHF",
+      "name": "R&S Group Holding AG",
+      "currency": "CHF",
+      "isin": "CH1107979838"
     },
     {
       "key": "RSI:CAD",
@@ -44643,6 +45537,12 @@
       "isin": null
     },
     {
+      "key": "SANNZ:CHF",
+      "name": "Santhera Pharmaceuticals Holding AG",
+      "currency": "CHF",
+      "isin": "CH1276028821"
+    },
+    {
       "key": "SANOMH:EUR",
       "name": "Sanoma Oyj",
       "currency": "EUR",
@@ -45015,6 +45915,12 @@
       "isin": null
     },
     {
+      "key": "SCHNZ:CHF",
+      "name": "Schindler Holding AG",
+      "currency": "CHF",
+      "isin": "CH0024638212"
+    },
+    {
       "key": "SCHOC:DKK",
       "name": "Schouw & Co A/S",
       "currency": "DKK",
@@ -45025,6 +45931,12 @@
       "name": "Seche Environnement SACA",
       "currency": "EUR",
       "isin": "FR0000039109"
+    },
+    {
+      "key": "SCHPZ:CHF",
+      "name": "Schindler Holding AG",
+      "currency": "CHF",
+      "isin": "CH0024638196"
     },
     {
       "key": "SCHW:USD",
@@ -45073,6 +45985,12 @@
       "name": "Selkirk Copper Mines Inc",
       "currency": "CAD",
       "isin": null
+    },
+    {
+      "key": "SCMNZ:CHF",
+      "name": "Swisscom AG",
+      "currency": "CHF",
+      "isin": "CH0008742519"
     },
     {
       "key": "SCOR:USD",
@@ -45297,6 +46215,12 @@
       "isin": "GB0000163088"
     },
     {
+      "key": "SDZZ:CHF",
+      "name": "Sandoz Group AG",
+      "currency": "CHF",
+      "isin": "CH1243598427"
+    },
+    {
       "key": "SE:USD",
       "name": "Sea Ltd",
       "currency": "USD",
@@ -45469,6 +46393,12 @@
       "name": "Sensofusion Oyj",
       "currency": "EUR",
       "isin": "FI4000609672"
+    },
+    {
+      "key": "SENSZ:CHF",
+      "name": "Sensirion Holding AG",
+      "currency": "CHF",
+      "isin": "CH0406705126"
     },
     {
       "key": "SEPL:GBP",
@@ -45699,6 +46629,12 @@
       "isin": "SE0015346135"
     },
     {
+      "key": "SFSNZ:CHF",
+      "name": "SFS Group AG",
+      "currency": "CHF",
+      "isin": "CH0239229302"
+    },
+    {
       "key": "SFST:USD",
       "name": "Southern First Bancshares Inc",
       "currency": "USD",
@@ -45709,6 +46645,12 @@
       "name": "Software Circle PLC",
       "currency": "GBP",
       "isin": "GB0009638130"
+    },
+    {
+      "key": "SFZNZ:CHF",
+      "name": "Siegfried Holding AG",
+      "currency": "CHF",
+      "isin": "CH1429326825"
     },
     {
       "key": "SG:USD",
@@ -45763,6 +46705,12 @@
       "name": "Somnigroup International Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "SGKNZ:CHF",
+      "name": "St Galler Kantonalbank AG",
+      "currency": "CHF",
+      "isin": "CH0011484067"
     },
     {
       "key": "SGLD:EUR",
@@ -45835,6 +46783,12 @@
       "name": "Surgery Partners Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "SGSNZ:CHF",
+      "name": "SGS SA",
+      "currency": "CHF",
+      "isin": "CH1256740924"
     },
     {
       "key": "SGU:USD",
@@ -46161,6 +47115,12 @@
       "isin": null
     },
     {
+      "key": "SIGNZ:CHF",
+      "name": "SIG Group AG",
+      "currency": "CHF",
+      "isin": "CH0435377954"
+    },
+    {
       "key": "SIHL:USD",
       "name": "Symphony International Holdings Ltd",
       "currency": "USD",
@@ -46189,6 +47149,12 @@
       "name": "Siili Solutions Oyj",
       "currency": "EUR",
       "isin": "FI4000043435"
+    },
+    {
+      "key": "SIKAZ:CHF",
+      "name": "Sika AG",
+      "currency": "CHF",
+      "isin": "CH0418792922"
     },
     {
       "key": "SILC:USD",
@@ -46345,6 +47311,12 @@
       "name": "Skanska AB",
       "currency": "SEK",
       "isin": "SE0000113250"
+    },
+    {
+      "key": "SKANZ:CHF",
+      "name": "SKAN Group AG",
+      "currency": "CHF",
+      "isin": "CH0013396012"
     },
     {
       "key": "SKBD:EUR",
@@ -46557,6 +47529,12 @@
       "isin": null
     },
     {
+      "key": "SLHNZ:CHF",
+      "name": "Swiss Life Holding AG",
+      "currency": "CHF",
+      "isin": "CH0014852781"
+    },
+    {
       "key": "SLI:CAD",
       "name": "Standard Lithium Ltd",
       "currency": "CAD",
@@ -46759,6 +47737,12 @@
       "name": "Scotts Miracle-Gro Co (The)",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "SMGZ:CHF",
+      "name": "SMG Swiss Marketplace Group AG",
+      "currency": "CHF",
+      "isin": "CH1484953687"
     },
     {
       "key": "SMHI:USD",
@@ -47097,6 +48081,12 @@
       "isin": null
     },
     {
+      "key": "SOBAD:EUR",
+      "name": "AT&T Inc",
+      "currency": "EUR",
+      "isin": null
+    },
+    {
       "key": "SOBIS:SEK",
       "name": "Swedish Orphan Biovitrum AB",
       "currency": "SEK",
@@ -47281,6 +48271,12 @@
       "name": "Sony Corp",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "SOONZ:CHF",
+      "name": "Sonova Holding AG",
+      "currency": "CHF",
+      "isin": "CH0012549785"
     },
     {
       "key": "SOPH:USD",
@@ -47583,6 +48579,12 @@
       "isin": null
     },
     {
+      "key": "SPSNZ:CHF",
+      "name": "Swiss Prime Site AG",
+      "currency": "CHF",
+      "isin": "CH0008038389"
+    },
+    {
       "key": "SPSY:GBP",
       "name": "Spectra Systems Corp",
       "currency": "GBP",
@@ -47649,6 +48651,12 @@
       "isin": null
     },
     {
+      "key": "SQNZ:CHF",
+      "name": "Swissquote Group Holding SA",
+      "currency": "CHF",
+      "isin": "CH1548235246"
+    },
+    {
       "key": "SR:USD",
       "name": "Spire Inc",
       "currency": "USD",
@@ -47671,6 +48679,12 @@
       "name": "Sportradar Group AG",
       "currency": "USD",
       "isin": "CH1134239669"
+    },
+    {
+      "key": "SRAILZ:CHF",
+      "name": "Stadler Rail AG",
+      "currency": "CHF",
+      "isin": "CH0002178181"
     },
     {
       "key": "SRB:GBP",
@@ -47725,6 +48739,12 @@
       "name": "Schroder Real Estate Investment Trust Ltd",
       "currency": "GBP",
       "isin": "GB00B01HM147"
+    },
+    {
+      "key": "SRENZ:CHF",
+      "name": "Swiss Re AG",
+      "currency": "CHF",
+      "isin": "CH0126881561"
     },
     {
       "key": "SRFM:USD",
@@ -48177,6 +49197,12 @@
       "isin": "DK0060696300"
     },
     {
+      "key": "STGNZ:CHF",
+      "name": "StarragTornos Group AG",
+      "currency": "CHF",
+      "isin": "CH0002361068"
+    },
+    {
       "key": "STGO:CAD",
       "name": "Steppe Gold Ltd",
       "currency": "CAD",
@@ -48265,6 +49291,12 @@
       "name": "Stabilus SE",
       "currency": "EUR",
       "isin": "DE000STAB1L8"
+    },
+    {
+      "key": "STMNZ:CHF",
+      "name": "Straumann Holding AG",
+      "currency": "CHF",
+      "isin": "CH1175448666"
     },
     {
       "key": "STN:CAD",
@@ -48531,10 +49563,22 @@
       "isin": null
     },
     {
+      "key": "SUNNZ:CHF",
+      "name": "Sunrise Communications AG",
+      "currency": "CHF",
+      "isin": "CH1386220409"
+    },
+    {
       "key": "SUNS:USD",
       "name": "Sunrise Realty Trust Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "SUNZ:CHF",
+      "name": "Sulzer AG",
+      "currency": "CHF",
+      "isin": "CH0038388911"
     },
     {
       "key": "SUP:EUR",
@@ -48817,6 +49861,18 @@
       "name": "Swarmer Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "SWONO:NOK",
+      "name": "Softwareone Holding AG",
+      "currency": "NOK",
+      "isin": "CH0496451508"
+    },
+    {
+      "key": "SWONZ:CHF",
+      "name": "Softwareone Holding AG",
+      "currency": "CHF",
+      "isin": "CH0496451508"
     },
     {
       "key": "SWP:CAD",
@@ -49563,6 +50619,12 @@
       "isin": null
     },
     {
+      "key": "TECNZ:CHF",
+      "name": "Tecan Group AG",
+      "currency": "CHF",
+      "isin": "CH0012100191"
+    },
+    {
       "key": "TECT:CAD",
       "name": "Tectonic Metals Inc",
       "currency": "CAD",
@@ -49663,6 +50725,12 @@
       "name": "Tecnotree Oyj",
       "currency": "EUR",
       "isin": "FI4000570890"
+    },
+    {
+      "key": "TEMNZ:CHF",
+      "name": "Temenos AG",
+      "currency": "CHF",
+      "isin": "CH0012453913"
     },
     {
       "key": "TEN:USD",
@@ -50085,6 +51153,12 @@
       "isin": null
     },
     {
+      "key": "TIBNZ:CHF",
+      "name": "Bergbahnen Engelberg-Truebsee-Titlis AG BET",
+      "currency": "CHF",
+      "isin": "CH0527044959"
+    },
+    {
       "key": "TIC:USD",
       "name": "Acuren Corp",
       "currency": "USD",
@@ -50269,6 +51343,12 @@
       "name": "Telekom Austria AG",
       "currency": "EUR",
       "isin": "AT0000720008"
+    },
+    {
+      "key": "TKBPZ:CHF",
+      "name": "Thurgauer Kantonalbank",
+      "currency": "CHF",
+      "isin": "CH0231351104"
     },
     {
       "key": "TKC:USD",
@@ -51267,6 +52347,12 @@
       "isin": null
     },
     {
+      "key": "TRVCD:EUR",
+      "name": "Citigroup Inc",
+      "currency": "EUR",
+      "isin": null
+    },
+    {
       "key": "TRVG:USD",
       "name": "trivago NV",
       "currency": "USD",
@@ -52167,6 +53253,18 @@
       "isin": null
     },
     {
+      "key": "UHRNZ:CHF",
+      "name": "Swatch Group AG/The",
+      "currency": "CHF",
+      "isin": "CH0012255144"
+    },
+    {
+      "key": "UHRZ:CHF",
+      "name": "Swatch Group AG/The",
+      "currency": "CHF",
+      "isin": "CH0012255151"
+    },
+    {
       "key": "UHS:USD",
       "name": "Universal Health Services Inc",
       "currency": "USD",
@@ -52791,6 +53889,12 @@
       "isin": null
     },
     {
+      "key": "VACNZ:CHF",
+      "name": "VAT Group AG",
+      "currency": "CHF",
+      "isin": "CH0311864901"
+    },
+    {
       "key": "VAI:USD",
       "name": "Valor Energy Inc",
       "currency": "USD",
@@ -52855,6 +53959,12 @@
       "name": "Vanquis Banking Group PLC",
       "currency": "GBP",
       "isin": "GB00B1Z4ST84"
+    },
+    {
+      "key": "VARNZ:CHF",
+      "name": "Varia US Properties AG",
+      "currency": "CHF",
+      "isin": "CH0305285295"
     },
     {
       "key": "VARO:NOK",
@@ -53101,6 +54211,12 @@
       "name": "Vermilion Energy Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "VETNZ:CHF",
+      "name": "Vetropack Holding AG",
+      "currency": "CHF",
+      "isin": "CH0530235594"
     },
     {
       "key": "VETOP:EUR",
@@ -53733,6 +54849,12 @@
       "isin": "SE0000115446"
     },
     {
+      "key": "VONNZ:CHF",
+      "name": "Vontobel Holding AG",
+      "currency": "CHF",
+      "isin": "CH0012335540"
+    },
+    {
       "key": "VOR:USD",
       "name": "Vor Biopharma Inc",
       "currency": "USD",
@@ -53785,6 +54907,12 @@
       "name": "Vp PLC",
       "currency": "GBP",
       "isin": "GB0009286963"
+    },
+    {
+      "key": "VPBNZ:CHF",
+      "name": "VP Bank AG",
+      "currency": "CHF",
+      "isin": "LI0315487269"
     },
     {
       "key": "VPG:USD",
@@ -54181,6 +55309,18 @@
       "name": "Vizsla Silver Corp",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "VZNZ:CHF",
+      "name": "VZ Holding AG",
+      "currency": "CHF",
+      "isin": "CH0528751586"
+    },
+    {
+      "key": "VZUGZ:CHF",
+      "name": "V-ZUG Holding AG",
+      "currency": "CHF",
+      "isin": "CH0542483745"
     },
     {
       "key": "VZZ:CAD",
@@ -54723,6 +55863,12 @@
       "isin": "SE0018012635"
     },
     {
+      "key": "WIHNZ:CHF",
+      "name": "WISeKey International Holding Ltd",
+      "currency": "CHF",
+      "isin": "CH1276062754"
+    },
+    {
       "key": "WIITM:EUR",
       "name": "Wiit SpA",
       "currency": "EUR",
@@ -54829,6 +55975,12 @@
       "name": "Workiva Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "WKBNZ:CHF",
+      "name": "Walliser Kantonalbank",
+      "currency": "CHF",
+      "isin": "CH0305951201"
     },
     {
       "key": "WKC:USD",
@@ -55605,6 +56757,12 @@
       "isin": null
     },
     {
+      "key": "XLSZ:CHF",
+      "name": "Xlife Sciences AG",
+      "currency": "CHF",
+      "isin": "CH0461929603"
+    },
+    {
       "key": "XLY:CAD",
       "name": "Auxly Cannabis Group Inc",
       "currency": "CAD",
@@ -56061,6 +57219,12 @@
       "isin": null
     },
     {
+      "key": "YPSNZ:CHF",
+      "name": "Ypsomed Holding AG",
+      "currency": "CHF",
+      "isin": "CH0019396990"
+    },
+    {
       "key": "YQ:USD",
       "name": "17 Education & Technology Group",
       "currency": "USD",
@@ -56251,6 +57415,12 @@
       "name": "Zegona Communications PLC",
       "currency": "GBP",
       "isin": "GB00BVGBY890"
+    },
+    {
+      "key": "ZEHNZ:CHF",
+      "name": "Zehnder Group AG",
+      "currency": "CHF",
+      "isin": "CH0276534614"
     },
     {
       "key": "ZEN:CAD",
@@ -56505,6 +57675,12 @@
       "isin": null
     },
     {
+      "key": "ZUBNZ:CHF",
+      "name": "Zueblin Immobilien Holding AG",
+      "currency": "CHF",
+      "isin": "CH0312309682"
+    },
+    {
       "key": "ZUMZ:USD",
       "name": "Zumiez Inc",
       "currency": "USD",
@@ -56515,6 +57691,12 @@
       "name": "Zura Bio Ltd",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "ZURNZ:CHF",
+      "name": "Zurich Insurance Group AG",
+      "currency": "CHF",
+      "isin": "CH0011075394"
     },
     {
       "key": "ZVIA:USD",
