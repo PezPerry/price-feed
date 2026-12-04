@@ -9495,6 +9495,12 @@
       "isin": null
     },
     {
+      "key": "BODI:USD",
+      "name": "The Beachbody Company Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "BOF:USD",
       "name": "BranchOut Food Inc",
       "currency": "USD",
@@ -10452,6 +10458,12 @@
       "key": "BTX:USD",
       "name": "BlackRock Technology and Private Equity Term Trust Common Shares",
       "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "BU:CAD",
+      "name": "Burcon Nutrascience Corporation",
+      "currency": "CAD",
       "isin": null
     },
     {
@@ -16347,6 +16359,12 @@
       "isin": "GB00B0L9C092"
     },
     {
+      "key": "DIAM:CAD",
+      "name": "Star Diamond Corporation",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "DIAM:EUR",
       "name": "DiaSorin SpA",
       "currency": "EUR",
@@ -21353,6 +21371,12 @@
     {
       "key": "FOCL:USD",
       "name": "FocalTherics",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "FOFO:USD",
+      "name": "Hang Feng Technology Innovation Co Ltd",
       "currency": "USD",
       "isin": null
     },
@@ -35831,6 +35855,12 @@
     {
       "key": "NBVA:CAD",
       "name": "Nubeva Technologies Ltd",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
+      "key": "NBY:CAD",
+      "name": "Niobay Metals Inc",
       "currency": "CAD",
       "isin": null
     },
@@ -51555,6 +51585,12 @@
       "isin": null
     },
     {
+      "key": "TMET:CAD",
+      "name": "Torr Metals Inc",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "TMG:CAD",
       "name": "Thermal Energy International Inc.",
       "currency": "CAD",
@@ -55867,6 +55903,12 @@
       "name": "Wiit SpA",
       "currency": "EUR",
       "isin": "IT0005440893"
+    },
+    {
+      "key": "WIL:CAD",
+      "name": "Wilton Resources Inc",
+      "currency": "CAD",
+      "isin": null
     },
     {
       "key": "WIL:GBP",
