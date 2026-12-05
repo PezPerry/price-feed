@@ -3279,12 +3279,6 @@
       "isin": "DE000A2LQ884"
     },
     {
-      "key": "AGA:CAD",
-      "name": "Silver47 Exploration Corp",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "AGAG:CAD",
       "name": "Argenta Silver Corp",
       "currency": "CAD",
@@ -3504,12 +3498,6 @@
       "key": "AHLAD:EUR",
       "name": "Alibaba Group Holding Ltd",
       "currency": "EUR",
-      "isin": null
-    },
-    {
-      "key": "AHMA:USD",
-      "name": "Ambitions Enterprise Management Co LLC",
-      "currency": "USD",
       "isin": null
     },
     {
@@ -12195,12 +12183,6 @@
       "isin": null
     },
     {
-      "key": "CETY:USD",
-      "name": "Clean Energy Technologies Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "CEU:CAD",
       "name": "CES Energy Solutions Corp",
       "currency": "CAD",
@@ -12275,12 +12257,6 @@
     {
       "key": "CFHS:USD",
       "name": "Cathay Financial Holdings Co Ltd",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "CFND:USD",
-      "name": "C1 Fund Inc",
       "currency": "USD",
       "isin": null
     },
@@ -13239,12 +13215,6 @@
       "isin": "BE0003816338"
     },
     {
-      "key": "CMC:CAD",
-      "name": "Cielo Waste Solutions Corp",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "CMC:USD",
       "name": "Commercial Metals Co",
       "currency": "USD",
@@ -14201,12 +14171,6 @@
     {
       "key": "CPKR:CAD",
       "name": "Canada Packers Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
-      "key": "CPL:CAD",
-      "name": "Copper Lake Resources Ltd",
       "currency": "CAD",
       "isin": null
     },
@@ -15555,12 +15519,6 @@
       "isin": null
     },
     {
-      "key": "CYM:CAD",
-      "name": "Cymat Technologies Ltd",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "CYN:GBP",
       "name": "City Natural Resources Growth and Income PLC",
       "currency": "GBP",
@@ -15947,12 +15905,6 @@
     {
       "key": "DD:USD",
       "name": "DuPont de Nemours Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "DDC:USD",
-      "name": "DDC Enterprise Ltd",
       "currency": "USD",
       "isin": null
     },
@@ -16711,12 +16663,6 @@
       "name": "Dunelm Group PLC",
       "currency": "GBP",
       "isin": "GB00B1CKQ739"
-    },
-    {
-      "key": "DNM:GBP",
-      "name": "Dianomi PLC",
-      "currency": "GBP",
-      "isin": "GB00BLH32M40"
     },
     {
       "key": "DNMX:USD",
@@ -18517,12 +18463,6 @@
       "name": "Emera Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "EMAN:GBP",
-      "name": "Everyman Media Group PLC",
-      "currency": "GBP",
-      "isin": "GB00BFH55S51"
     },
     {
       "key": "EMAT:USD",
@@ -20353,12 +20293,6 @@
       "name": "Full Circle Lithium Corp",
       "currency": "CAD",
       "isin": null
-    },
-    {
-      "key": "FCM:GBP",
-      "name": "First Class Metals PLC",
-      "currency": "GBP",
-      "isin": "GB00BPJGTF16"
     },
     {
       "key": "FCN:USD",
@@ -22455,12 +22389,6 @@
       "isin": "CH0102659627"
     },
     {
-      "key": "GANA:GBP",
-      "name": "Gana Media Group PLC",
-      "currency": "GBP",
-      "isin": "GB00B0WJ3L68"
-    },
-    {
       "key": "GANX:USD",
       "name": "Gain Therapeutics Inc",
       "currency": "USD",
@@ -23487,12 +23415,6 @@
       "isin": null
     },
     {
-      "key": "GLV:EUR",
-      "name": "Glenveagh Properties PLC",
-      "currency": "EUR",
-      "isin": "IE00BD6JX574"
-    },
-    {
       "key": "GLW:USD",
       "name": "Corning Inc",
       "currency": "USD",
@@ -24417,12 +24339,6 @@
       "isin": null
     },
     {
-      "key": "GT:CAD",
-      "name": "GT Resources Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "GT:USD",
       "name": "Goodyear Tire & Rubber Co (The)",
       "currency": "USD",
@@ -25201,12 +25117,6 @@
       "name": "SpareBank 1 Helgeland",
       "currency": "NOK",
       "isin": "NO0010029804"
-    },
-    {
-      "key": "HELI:CAD",
-      "name": "First Helium Inc",
-      "currency": "CAD",
-      "isin": null
     },
     {
       "key": "HELP:USD",
@@ -26505,12 +26415,6 @@
       "isin": "GB0005576813"
     },
     {
-      "key": "HWG:GBP",
-      "name": "Harworth Group PLC",
-      "currency": "GBP",
-      "isin": "GB00BYZJ7G42"
-    },
-    {
       "key": "HWKN:USD",
       "name": "Hawkins Inc",
       "currency": "USD",
@@ -26525,12 +26429,6 @@
     {
       "key": "HWO:CAD",
       "name": "High Arctic Energy Services Inc.",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
-      "key": "HWX:CAD",
-      "name": "Headwater Exploration Inc",
       "currency": "CAD",
       "isin": null
     },
@@ -26845,12 +26743,6 @@
       "name": "Intchains Group Ltd",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "ICGC:GBP",
-      "name": "Irish Continental Group PLC",
-      "currency": "GBP",
-      "isin": "IE00BLP58571"
     },
     {
       "key": "ICGH:CAD",
@@ -28203,12 +28095,6 @@
       "isin": null
     },
     {
-      "key": "IR5BI:EUR",
-      "name": "Irish Continental Group PLC",
-      "currency": "EUR",
-      "isin": "IE00BLP58571"
-    },
-    {
       "key": "IRAB:USD",
       "name": "Iris Acquisition Corp II",
       "currency": "USD",
@@ -28542,12 +28428,6 @@
       "key": "IVN:CAD",
       "name": "Ivanhoe Mines Ltd",
       "currency": "CAD",
-      "isin": null
-    },
-    {
-      "key": "IVQ.U:USD",
-      "name": "Invesque Inc",
-      "currency": "USD",
       "isin": null
     },
     {
@@ -30822,12 +30702,6 @@
       "key": "LAZ:USD",
       "name": "Lazard Ltd",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "LB:CAD",
-      "name": "Laurentian Bank",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -34587,12 +34461,6 @@
       "isin": null
     },
     {
-      "key": "MPL:GBP",
-      "name": "Mercantile Ports & Logistics Ltd",
-      "currency": "GBP",
-      "isin": "GG00BKSH7R87"
-    },
-    {
       "key": "MPLT:USD",
       "name": "MapLight Therapeutics Inc",
       "currency": "USD",
@@ -36359,18 +36227,6 @@
     {
       "key": "NFLX:USD",
       "name": "Netflix Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "NG:CAD",
-      "name": "Novagold Res Inc.",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
-      "key": "NG:USD",
-      "name": "NovaGold Corp",
       "currency": "USD",
       "isin": null
     },
@@ -38221,12 +38077,6 @@
       "name": "Oakley Capital Investments Ltd",
       "currency": "GBP",
       "isin": null
-    },
-    {
-      "key": "OCIA:EUR",
-      "name": "OCI NV",
-      "currency": "EUR",
-      "isin": "NL0010558797"
     },
     {
       "key": "OCLT:USD",
@@ -40491,12 +40341,6 @@
       "isin": null
     },
     {
-      "key": "PETZ:USD",
-      "name": "TDH Holdings Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "PEUGP:EUR",
       "name": "Peugeot Invest",
       "currency": "EUR",
@@ -41178,12 +41022,6 @@
       "key": "PLUND:EUR",
       "name": "Plug Power Inc",
       "currency": "EUR",
-      "isin": null
-    },
-    {
-      "key": "PLUR:CAD",
-      "name": "Plurilock Securityinc",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -42091,12 +41929,6 @@
       "name": "Public Storage Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "PSAND:EUR",
-      "name": "PSI Software SE",
-      "currency": "EUR",
-      "isin": "DE000A0Z1JH9"
     },
     {
       "key": "PSBD:USD",
@@ -43527,12 +43359,6 @@
       "isin": null
     },
     {
-      "key": "REAT:GBP",
-      "name": "React Group PLC",
-      "currency": "GBP",
-      "isin": "GB00BPCTRB97"
-    },
-    {
       "key": "REAX:USD",
       "name": "Real REMAX Group Inc",
       "currency": "USD",
@@ -43549,12 +43375,6 @@
       "name": "Real Estate Credit Investment PCC Ltd",
       "currency": "GBP",
       "isin": "GB00B0HW5366"
-    },
-    {
-      "key": "RECM:EUR",
-      "name": "Recordati Industria Chimica e Farmaceutica SpA",
-      "currency": "EUR",
-      "isin": "IT0003828271"
     },
     {
       "key": "RECO:CAD",
@@ -45189,12 +45009,6 @@
       "isin": null
     },
     {
-      "key": "RZL:CAD",
-      "name": "Rzolv Technologies Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "RZLT:USD",
       "name": "Rezolute",
       "currency": "USD",
@@ -46209,12 +46023,6 @@
       "isin": "GB0007918872"
     },
     {
-      "key": "SDR:CAD",
-      "name": "Stroud Resources Ltd.",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "SDRL:USD",
       "name": "Seadrill Ltd",
       "currency": "USD",
@@ -46435,12 +46243,6 @@
       "name": "Septerna Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "SEQI:GBP",
-      "name": "Sequoia Economic Infrastructure Income Fund Ltd",
-      "currency": "GBP",
-      "isin": "GG00BV54HY67"
     },
     {
       "key": "SER:GBP",
@@ -47257,12 +47059,6 @@
       "name": "First Sensor AG",
       "currency": "EUR",
       "isin": "DE0007201907"
-    },
-    {
-      "key": "SITC:USD",
-      "name": "SITE Centers Corp",
-      "currency": "USD",
-      "isin": null
     },
     {
       "key": "SITE:USD",
@@ -48678,12 +48474,6 @@
       "key": "SR:USD",
       "name": "Spire Inc",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "SRA:CAD",
-      "name": "Stria Lithium Inc",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -51981,12 +51771,6 @@
       "isin": "IT0005482333"
     },
     {
-      "key": "TPST:USD",
-      "name": "Tempest Therapeutics Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "TPT:GBP",
       "name": "Topps Tiles PLC",
       "currency": "GBP",
@@ -54813,12 +54597,6 @@
       "isin": "SE0014428835"
     },
     {
-      "key": "VO:CAD",
-      "name": "Valore Metals Corp",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "VOC:USD",
       "name": "Voc Energy Trust",
       "currency": "USD",
@@ -57132,12 +56910,6 @@
       "key": "YDES:USD",
       "name": "YD Bio Ltd",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "YEG:CAD",
-      "name": "Yorkton Equity Group Inc",
-      "currency": "CAD",
       "isin": null
     },
     {
