@@ -25059,6 +25059,12 @@
       "isin": null
     },
     {
+      "key": "HCM.H:CAD",
+      "name": "Highcliff Metals Corp",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "HCMA:USD",
       "name": "Hcm III Acquisition Corp",
       "currency": "USD",
@@ -37693,6 +37699,12 @@
       "name": "Navigator Co SA/The",
       "currency": "EUR",
       "isin": "PTPTI0AM0006"
+    },
+    {
+      "key": "NVLH:CAD",
+      "name": "Nevada Lithium Resources Inc",
+      "currency": "CAD",
+      "isin": null
     },
     {
       "key": "NVMD:EUR",
