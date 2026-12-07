@@ -20037,6 +20037,12 @@
       "isin": null
     },
     {
+      "key": "FADL:GBP",
+      "name": "Fadel Partners Inc",
+      "currency": "GBP",
+      "isin": null
+    },
+    {
       "key": "FAEE:EUR",
       "name": "Faes Farma SA",
       "currency": "EUR",
@@ -36495,6 +36501,12 @@
       "isin": null
     },
     {
+      "key": "NLB:EUR",
+      "name": "Nova Ljubljanska Banka DD",
+      "currency": "EUR",
+      "isin": null
+    },
+    {
       "key": "NLG1VH:EUR",
       "name": "Nurminen Logistics Oyj",
       "currency": "EUR",
@@ -42081,6 +42093,12 @@
       "isin": null
     },
     {
+      "key": "PTAL:GBP",
+      "name": "PetroTal Corp",
+      "currency": "GBP",
+      "isin": "CA71677J1012"
+    },
+    {
       "key": "PTC:USD",
       "name": "PTC Inc",
       "currency": "USD",
@@ -42763,6 +42781,12 @@
       "name": "Quad Graphics Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "QUBE:GBP",
+      "name": "Quantum Base Holdings PLC",
+      "currency": "GBP",
+      "isin": "GB00BTXYPJ53"
     },
     {
       "key": "QUBT:USD",
@@ -46243,6 +46267,12 @@
       "name": "Septerna Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "SEQI:GBP",
+      "name": "Sequoia Economic Infrastructure Income Fund Ltd",
+      "currency": "GBP",
+      "isin": "GG00BV54HY67"
     },
     {
       "key": "SER:GBP",
@@ -56731,6 +56761,12 @@
       "name": "ON Semiconductor Corp",
       "currency": "EUR",
       "isin": null
+    },
+    {
+      "key": "XSG:GBP",
+      "name": "Xeros Technology Group PLC",
+      "currency": "GBP",
+      "isin": "GB00BMGYBJ57"
     },
     {
       "key": "XSLL:USD",
