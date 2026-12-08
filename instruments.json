@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "instruments": [
     {
       "key": "0A2Z:USD",
@@ -6783,12 +6783,6 @@
       "isin": null
     },
     {
-      "key": "AURE:USD",
-      "name": "Aurelion Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "AURO:CAD",
       "name": "Auro Metals Inc",
       "currency": "CAD",
@@ -6912,6 +6906,12 @@
       "key": "AVBP:USD",
       "name": "ArriVent BioPharma Inc",
       "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "AVCN:CAD",
+      "name": "Avicanna Inc",
+      "currency": "CAD",
       "isin": null
     },
     {
@@ -8851,6 +8851,12 @@
       "name": "Bittium Oyj",
       "currency": "EUR",
       "isin": "FI0009007264"
+    },
+    {
+      "key": "BIVI:USD",
+      "name": "BioVie",
+      "currency": "USD",
+      "isin": null
     },
     {
       "key": "BIXI:USD",
@@ -13321,6 +13327,12 @@
       "name": "Costamare Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "CMRS:GBP",
+      "name": "Critical Mineral Resources PLC",
+      "currency": "GBP",
+      "isin": "GB00BMDQ4L78"
     },
     {
       "key": "CMS:USD",
@@ -24549,6 +24561,12 @@
       "isin": null
     },
     {
+      "key": "GZD:CAD",
+      "name": "Grizzly Discoveries Inc.",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "H:CAD",
       "name": "Hydro One Limited",
       "currency": "CAD",
@@ -24624,12 +24642,6 @@
       "key": "HAI:CAD",
       "name": "Haivision Systems Inc",
       "currency": "CAD",
-      "isin": null
-    },
-    {
-      "key": "HAIN:USD",
-      "name": "The Hain Celestial Group Inc",
-      "currency": "USD",
       "isin": null
     },
     {
@@ -26003,12 +26015,6 @@
     {
       "key": "HSBK:USD",
       "name": "JSC Halyk Savings Bank Kazakhstan",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "HSCS:USD",
-      "name": "Heart Test Laboratories Inc",
       "currency": "USD",
       "isin": null
     },
@@ -38625,6 +38631,12 @@
       "isin": null
     },
     {
+      "key": "OMSW:USD",
+      "name": "Ohmyswift Ltd",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "OMU:GBP",
       "name": "Old Mutual Ltd",
       "currency": "GBP",
@@ -40385,12 +40397,6 @@
     {
       "key": "PETS:USD",
       "name": "PetMed Express Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "PETZ:USD",
-      "name": "TDH Holdings Inc",
       "currency": "USD",
       "isin": null
     },
@@ -51615,6 +51621,12 @@
       "isin": null
     },
     {
+      "key": "TOBIIS:SEK",
+      "name": "Tobii AB",
+      "currency": "SEK",
+      "isin": "SE0002591420"
+    },
+    {
       "key": "TOI:CAD",
       "name": "Topicus Com Inc",
       "currency": "CAD",
@@ -54417,6 +54429,12 @@
       "isin": "FR0000127771"
     },
     {
+      "key": "VIZ:CAD",
+      "name": "Visionary Gold Corp",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "VKTX:USD",
       "name": "Viking Therapeutics Inc",
       "currency": "USD",
@@ -56379,6 +56397,12 @@
       "isin": null
     },
     {
+      "key": "WVVI:USD",
+      "name": "Willamette Valley Vineyards Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "WW:USD",
       "name": "WW International Inc",
       "currency": "USD",
@@ -56519,12 +56543,6 @@
     {
       "key": "XCH:USD",
       "name": "XCHG Ltd",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "XCUR:USD",
-      "name": "Exicure Inc",
       "currency": "USD",
       "isin": null
     },
@@ -57593,6 +57611,12 @@
     {
       "key": "ZYME:USD",
       "name": "Zymeworks Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "ZYMX:USD",
+      "name": "JBDI Holdings Ltd",
       "currency": "USD",
       "isin": null
     },
