@@ -10179,6 +10179,12 @@
       "isin": null
     },
     {
+      "key": "BSK:CAD",
+      "name": "Blue Sky Uranium Corp",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "BSKPZ:CHF",
       "name": "Basler Kantonalbank",
       "currency": "CHF",
@@ -20035,6 +20041,12 @@
       "name": "Fair Oaks Income Ltd",
       "currency": "EUR",
       "isin": "GG00BS874H38"
+    },
+    {
+      "key": "FAMI:USD",
+      "name": "Farmmi Inc",
+      "currency": "USD",
+      "isin": null
     },
     {
       "key": "FAN:CAD",
@@ -55547,6 +55559,12 @@
     {
       "key": "WETH:USD",
       "name": "Wetouch Technology Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "WETO:USD",
+      "name": "Wetour Robotics Ltd",
       "currency": "USD",
       "isin": null
     },
