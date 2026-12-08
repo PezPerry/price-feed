@@ -20253,6 +20253,12 @@
       "isin": null
     },
     {
+      "key": "FCM:GBP",
+      "name": "First Class Metals PLC",
+      "currency": "GBP",
+      "isin": "GB00BPJGTF16"
+    },
+    {
       "key": "FCN:USD",
       "name": "FTI Consulting Inc",
       "currency": "USD",
@@ -31939,6 +31945,12 @@
       "name": "Lectra",
       "currency": "EUR",
       "isin": "FR0000065484"
+    },
+    {
+      "key": "LST:GBP",
+      "name": "Light Science Technologies Holdings PLC",
+      "currency": "GBP",
+      "isin": "GB00BNDQJN14"
     },
     {
       "key": "LSTR:USD",
