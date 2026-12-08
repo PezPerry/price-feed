@@ -1803,12 +1803,6 @@
       "isin": null
     },
     {
-      "key": "A1OSD:EUR",
-      "name": "All for One Group SE",
-      "currency": "EUR",
-      "isin": "DE0005110001"
-    },
-    {
       "key": "A2AM:EUR",
       "name": "A2A SpA",
       "currency": "EUR",
@@ -3087,12 +3081,6 @@
       "isin": "GB00BK6RLF66"
     },
     {
-      "key": "AERT:USD",
-      "name": "Aeries Technology Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "AESI:USD",
       "name": "Atlas Energy Solutions Inc",
       "currency": "USD",
@@ -3521,12 +3509,6 @@
     {
       "key": "AHRT:USD",
       "name": "AH Realty Trust Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "AHT:USD",
-      "name": "Ashford Hospitality Trust Inc",
       "currency": "USD",
       "isin": null
     },
@@ -4837,12 +4819,6 @@
       "name": "Ameriprise Financial Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "AMPE:EUR",
-      "name": "Amper SA",
-      "currency": "EUR",
-      "isin": "ES0109260291"
     },
     {
       "key": "AMPG:USD",
@@ -6939,12 +6915,6 @@
       "isin": null
     },
     {
-      "key": "AVCN:CAD",
-      "name": "Avicanna Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "AVCT:GBP",
       "name": "Avacta Group PLC",
       "currency": "GBP",
@@ -8433,12 +8403,6 @@
       "isin": null
     },
     {
-      "key": "BFRI:USD",
-      "name": "Biofrontera Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "BFS:USD",
       "name": "Saul Centers Inc",
       "currency": "USD",
@@ -8855,12 +8819,6 @@
     {
       "key": "BIR:CAD",
       "name": "Birchcliff Energy Ltd.",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
-      "key": "BIRD:CAD",
-      "name": "Thunderbird Minerals Corp",
       "currency": "CAD",
       "isin": null
     },
@@ -9507,12 +9465,6 @@
       "isin": null
     },
     {
-      "key": "BODI:USD",
-      "name": "The Beachbody Company Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "BOF:USD",
       "name": "BranchOut Food Inc",
       "currency": "USD",
@@ -9643,18 +9595,6 @@
       "name": "Boot Barn Holdings Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "BOOZTC:DKK",
-      "name": "Boozt AB",
-      "currency": "DKK",
-      "isin": "SE0009888738"
-    },
-    {
-      "key": "BOOZTS:SEK",
-      "name": "Boozt AB",
-      "currency": "SEK",
-      "isin": "SE0009888738"
     },
     {
       "key": "BOR:GBP",
@@ -10233,12 +10173,6 @@
       "isin": null
     },
     {
-      "key": "BSK:CAD",
-      "name": "Blue Sky Uranium Corp",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "BSKPZ:CHF",
       "name": "Basler Kantonalbank",
       "currency": "CHF",
@@ -10476,12 +10410,6 @@
       "key": "BTX:USD",
       "name": "BlackRock Technology and Private Equity Term Trust Common Shares",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "BU:CAD",
-      "name": "Burcon Nutrascience Corporation",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -10989,12 +10917,6 @@
       "isin": null
     },
     {
-      "key": "CADLRO:NOK",
-      "name": "Cadeler A/S",
-      "currency": "NOK",
-      "isin": "DK0061412772"
-    },
-    {
       "key": "CADY:CAD",
       "name": "Cadillac Mines Corporation",
       "currency": "CAD",
@@ -11087,12 +11009,6 @@
     {
       "key": "CAL:USD",
       "name": "Caleres Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "CALC:USD",
-      "name": "CalciMedica Inc",
       "currency": "USD",
       "isin": null
     },
@@ -16761,12 +16677,6 @@
       "isin": null
     },
     {
-      "key": "DNRM:EUR",
-      "name": "Industrie De Nora SpA",
-      "currency": "EUR",
-      "isin": "IT0005186371"
-    },
-    {
       "key": "DNTE:CAD",
       "name": "Dante Metals Corp",
       "currency": "CAD",
@@ -18261,12 +18171,6 @@
       "isin": "IT0003404214"
     },
     {
-      "key": "ELCO:GBP",
-      "name": "Eleco PLC",
-      "currency": "GBP",
-      "isin": "GB0003081246"
-    },
-    {
       "key": "ELD:CAD",
       "name": "Eldorado Gold Corporation",
       "currency": "CAD",
@@ -18385,12 +18289,6 @@
       "name": "Electromed Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "ELMRAO:NOK",
-      "name": "Elmera Group ASA",
-      "currency": "NOK",
-      "isin": "NO0010815673"
     },
     {
       "key": "ELMT:USD",
@@ -19945,12 +19843,6 @@
       "name": "Excellon Resources Inc.",
       "currency": "CAD",
       "isin": null
-    },
-    {
-      "key": "EXOA:EUR",
-      "name": "EXOR NV",
-      "currency": "EUR",
-      "isin": "NL0012059018"
     },
     {
       "key": "EXOZ:USD",
@@ -23091,12 +22983,6 @@
       "isin": null
     },
     {
-      "key": "GGI:CAD",
-      "name": "Garibaldi Resources Corp.",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "GGO:CAD",
       "name": "Galleon Gold Corp",
       "currency": "CAD",
@@ -23449,12 +23335,6 @@
       "name": "Globant SA",
       "currency": "USD",
       "isin": "LU0974299876"
-    },
-    {
-      "key": "GLOO:USD",
-      "name": "Gloo Holdings Inc",
-      "currency": "USD",
-      "isin": null
     },
     {
       "key": "GLOP:EUR",
@@ -24039,12 +23919,6 @@
       "isin": null
     },
     {
-      "key": "GRDX:USD",
-      "name": "GridAI Power Corp",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "GREE:EUR",
       "name": "Grenergy Renovables SA",
       "currency": "EUR",
@@ -24558,12 +24432,6 @@
       "key": "GURU:CAD",
       "name": "Guru Organic Energy Corp",
       "currency": "CAD",
-      "isin": null
-    },
-    {
-      "key": "GUTS:USD",
-      "name": "Fractyl Health Inc",
-      "currency": "USD",
       "isin": null
     },
     {
@@ -25943,12 +25811,6 @@
     {
       "key": "HP:USD",
       "name": "Helmerich & Payne Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "HPAI:USD",
-      "name": "Helport AI Ltd",
       "currency": "USD",
       "isin": null
     },
@@ -29199,12 +29061,6 @@
       "isin": null
     },
     {
-      "key": "JWEL:CAD",
-      "name": "Jamieson Wellness Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "JXG:USD",
       "name": "JX Luxventure Ltd",
       "currency": "USD",
@@ -29213,12 +29069,6 @@
     {
       "key": "JXN:USD",
       "name": "Jackson Financial Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "JYD:USD",
-      "name": "Jayud Global Logistics Ltd",
       "currency": "USD",
       "isin": null
     },
@@ -29322,12 +29172,6 @@
       "key": "KAP:USD",
       "name": "KazAtomProm",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "KAPA:CAD",
-      "name": "Kapa Gold Inc",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -32115,12 +31959,6 @@
       "isin": null
     },
     {
-      "key": "LTC:CAD",
-      "name": "Lotus Creek Exploration Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "LTC:USD",
       "name": "LTC Properties Inc",
       "currency": "USD",
@@ -33876,12 +33714,6 @@
       "key": "MITT:USD",
       "name": "TPG Mortgage Investment Trust Inc",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "MIVO:CAD",
-      "name": "Miivo AI Inc",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -42117,12 +41949,6 @@
       "isin": "IT0004176001"
     },
     {
-      "key": "PRZO:USD",
-      "name": "ParaZero Technologies Ltd",
-      "currency": "USD",
-      "isin": "IL0011857013"
-    },
-    {
       "key": "PS:USD",
       "name": "Pershing Square Inc",
       "currency": "USD",
@@ -45183,12 +45009,6 @@
       "isin": null
     },
     {
-      "key": "RYDE:USD",
-      "name": "Ryde Group Ltd",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "RYET:USD",
       "name": "Ruanyun Edai Technology Inc",
       "currency": "USD",
@@ -45499,12 +45319,6 @@
       "name": "Atlas Salt Inc",
       "currency": "CAD",
       "isin": null
-    },
-    {
-      "key": "SALT:GBP",
-      "name": "Microsalt PLC",
-      "currency": "GBP",
-      "isin": "GB00BQB6FF85"
     },
     {
       "key": "SALTBS:SEK",
@@ -46033,12 +45847,6 @@
       "name": "Scancell Holdings PLC",
       "currency": "GBP",
       "isin": "GB00B63D3314"
-    },
-    {
-      "key": "SCLX:USD",
-      "name": "Scilex Holding Co",
-      "currency": "USD",
-      "isin": null
     },
     {
       "key": "SCM:USD",
@@ -47477,12 +47285,6 @@
     {
       "key": "SKY:USD",
       "name": "Skyline Corp",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "SKYA:USD",
-      "name": "SkyAI Inc",
       "currency": "USD",
       "isin": null
     },
@@ -48993,22 +48795,10 @@
       "isin": "FI0009008270"
     },
     {
-      "key": "SSIC:GBP",
-      "name": "Seraphim Space Investment Trust PLC",
-      "currency": "GBP",
-      "isin": "GB00BW6HS596"
-    },
-    {
       "key": "SSII:USD",
       "name": "SS Innovations International Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "SSIT:GBP",
-      "name": "Seraphim Space Investment Trust PLC",
-      "currency": "GBP",
-      "isin": "GB00BKPG0138"
     },
     {
       "key": "SSL:USD",
@@ -51811,12 +51601,6 @@
       "name": "Tenaz Energy Corp",
       "currency": "CAD",
       "isin": null
-    },
-    {
-      "key": "TOBIIS:SEK",
-      "name": "Tobii AB",
-      "currency": "SEK",
-      "isin": "SE0002591420"
     },
     {
       "key": "TOI:CAD",
@@ -57009,12 +56793,6 @@
       "isin": null
     },
     {
-      "key": "XTC:CAD",
-      "name": "Exco Tech",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "XTD:CAD",
       "name": "TDB Split Corp., Class A Shares",
       "currency": "CAD",
@@ -57415,12 +57193,6 @@
       "name": "Zalando SE",
       "currency": "EUR",
       "isin": "DE000ZAL1111"
-    },
-    {
-      "key": "ZALO:NOK",
-      "name": "Zalaris ASA",
-      "currency": "NOK",
-      "isin": "NO0010708910"
     },
     {
       "key": "ZAM:GBP",
