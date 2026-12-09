@@ -3177,12 +3177,6 @@
       "isin": "NO0003078107"
     },
     {
-      "key": "AFJK:USD",
-      "name": "Aimei Health Technology Co Ltd",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "AFKO:NOK",
       "name": "Arendals Fossekompani ASA",
       "currency": "NOK",
@@ -4068,12 +4062,6 @@
       "key": "ALGR:CAD",
       "name": "Algo Grande Copper Corp",
       "currency": "CAD",
-      "isin": null
-    },
-    {
-      "key": "ALGS:USD",
-      "name": "Aligos Therapeutics Inc",
-      "currency": "USD",
       "isin": null
     },
     {
@@ -6519,12 +6507,6 @@
       "isin": null
     },
     {
-      "key": "ATOM:GBP",
-      "name": "Atome Energy PLC",
-      "currency": "GBP",
-      "isin": "GB00BP4BSM10"
-    },
-    {
       "key": "ATOM:USD",
       "name": "Atomera Inc",
       "currency": "USD",
@@ -8829,12 +8811,6 @@
       "isin": "GB0004740477"
     },
     {
-      "key": "BIRD:USD",
-      "name": "Smartbird Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "BIRGI:EUR",
       "name": "Bank of Ireland Group PLC",
       "currency": "EUR",
@@ -10725,12 +10701,6 @@
       "isin": null
     },
     {
-      "key": "BYAH:USD",
-      "name": "Park Ha Biological Technology Co Ltd",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "BYD:CAD",
       "name": "Boyd Group Services Inc",
       "currency": "CAD",
@@ -10879,12 +10849,6 @@
       "name": "CaixaBank SA",
       "currency": "EUR",
       "isin": "ES0140609019"
-    },
-    {
-      "key": "CABO:USD",
-      "name": "Cable One Inc",
-      "currency": "USD",
-      "isin": null
     },
     {
       "key": "CABP:GBP",
@@ -14089,12 +14053,6 @@
       "name": "Cipher Pharmaceuticals Inc",
       "currency": "CAD",
       "isin": null
-    },
-    {
-      "key": "CPH2:GBP",
-      "name": "Clean Power Hydrogen PLC",
-      "currency": "GBP",
-      "isin": "GB00BP371R64"
     },
     {
       "key": "CPHC:USD",
@@ -23595,12 +23553,6 @@
       "isin": "GB0002074580"
     },
     {
-      "key": "GNS:USD",
-      "name": "Genius Group Ltd",
-      "currency": "USD",
-      "isin": "SGXZ81555062"
-    },
-    {
       "key": "GNSS:USD",
       "name": "Genasys Inc",
       "currency": "USD",
@@ -28557,12 +28509,6 @@
       "isin": "IE00B4Q5ZN47"
     },
     {
-      "key": "JBDI:USD",
-      "name": "JBDI Holdings Ltd",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "JBGS:USD",
       "name": "JBG SMITH Properties",
       "currency": "USD",
@@ -28703,12 +28649,6 @@
     {
       "key": "JELD:USD",
       "name": "JELD-WEN Holding Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "JEM:USD",
-      "name": "707 Cayman Holdings Ltd",
       "currency": "USD",
       "isin": null
     },
@@ -31513,12 +31453,6 @@
       "name": "Latin Metals Inc",
       "currency": "CAD",
       "isin": null
-    },
-    {
-      "key": "LMS:GBP",
-      "name": "LMS Capital PLC",
-      "currency": "GBP",
-      "isin": "GB00B12MHD28"
     },
     {
       "key": "LMT:USD",
@@ -37563,12 +37497,6 @@
       "isin": "PTPTI0AM0006"
     },
     {
-      "key": "NVLH:CAD",
-      "name": "Nevada Lithium Resources Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "NVMD:EUR",
       "name": "Novem Group SA",
       "currency": "EUR",
@@ -38601,12 +38529,6 @@
       "isin": "GB0030312788"
     },
     {
-      "key": "OMH:USD",
-      "name": "Ohmyhome Ltd",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "OMI:CAD",
       "name": "Orosur Mining Inc",
       "currency": "CAD",
@@ -38627,12 +38549,6 @@
     {
       "key": "OML:CAD",
       "name": "Omni-lite Industries Canada Inc.",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
-      "key": "OMM:CAD",
-      "name": "Omineca Mining And Metals Ltd",
       "currency": "CAD",
       "isin": null
     },
@@ -49041,12 +48957,6 @@
       "isin": "GB00B0KM9T71"
     },
     {
-      "key": "STEM:USD",
-      "name": "Stem Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "STEP:USD",
       "name": "StepStone Group Inc",
       "currency": "USD",
@@ -49439,12 +49349,6 @@
     {
       "key": "SUNB:USD",
       "name": "Sunbelt Rentals Holdings Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "SUNE:USD",
-      "name": "SUNation Energy Inc",
       "currency": "USD",
       "isin": null
     },
@@ -50339,12 +50243,6 @@
     {
       "key": "TCPC:USD",
       "name": "BlackRock TCP Capital Corp",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "TCRT:USD",
-      "name": "Alaunos Therapeutics Inc",
       "currency": "USD",
       "isin": null
     },
@@ -52603,12 +52501,6 @@
       "name": "TUI AG",
       "currency": "EUR",
       "isin": "DE000TUAG505"
-    },
-    {
-      "key": "TULP:USD",
-      "name": "Bloomia Holdings Inc",
-      "currency": "USD",
-      "isin": null
     },
     {
       "key": "TUN:GBP",
@@ -55011,12 +54903,6 @@
       "isin": "GG00B1GHHH78"
     },
     {
-      "key": "VTEN:CAD",
-      "name": "V Ten Metals Corp",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "VTEX:USD",
       "name": "VTEX",
       "currency": "USD",
@@ -57222,12 +57108,6 @@
       "key": "Z:USD",
       "name": "Zillow Group Inc",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "ZAC:CAD",
-      "name": "Zacatecas Silver Corp",
-      "currency": "CAD",
       "isin": null
     },
     {
