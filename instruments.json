@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "instruments": [
     {
       "key": "0A2Z:USD",
@@ -8835,12 +8835,6 @@
       "isin": "FI0009007264"
     },
     {
-      "key": "BIVI:USD",
-      "name": "BioVie",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "BIXI:USD",
       "name": "Bitcoin Infrastructure Acquisition Corp Ltd",
       "currency": "USD",
@@ -10293,12 +10287,6 @@
       "isin": null
     },
     {
-      "key": "BTCW:CAD",
-      "name": "Bitcoin Well Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "BTDR:USD",
       "name": "Bitdeer Technologies Group",
       "currency": "USD",
@@ -10855,6 +10843,12 @@
       "name": "CaixaBank SA",
       "currency": "EUR",
       "isin": "ES0140609019"
+    },
+    {
+      "key": "CABO:USD",
+      "name": "Cable One Inc",
+      "currency": "USD",
+      "isin": null
     },
     {
       "key": "CABP:GBP",
@@ -12191,6 +12185,12 @@
     {
       "key": "CFHS:USD",
       "name": "Cathay Financial Holdings Co Ltd",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "CFND:USD",
+      "name": "C1 Fund Inc",
       "currency": "USD",
       "isin": null
     },
@@ -17165,6 +17165,12 @@
     {
       "key": "DTSQ:USD",
       "name": "DT Cloud Star Acquisition Corp",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "DTSS:USD",
+      "name": "Datasea Intelligent Technology Ltd",
       "currency": "USD",
       "isin": null
     },
@@ -28756,7 +28762,7 @@
     },
     {
       "key": "JGH:USD",
-      "name": "Nuveen Global High Income Fund",
+      "name": "Nuveen Global Credit Income Fund",
       "currency": "USD",
       "isin": null
     },
@@ -33027,12 +33033,6 @@
       "isin": null
     },
     {
-      "key": "MDXH:USD",
-      "name": "MDxHealth SA",
-      "currency": "USD",
-      "isin": "BE0974461940"
-    },
-    {
       "key": "MEC:USD",
       "name": "Mayville Engineering Co Inc",
       "currency": "USD",
@@ -35407,6 +35407,12 @@
       "name": "NAHL Group Ltd",
       "currency": "GBP",
       "isin": "GB00BM7S2W63"
+    },
+    {
+      "key": "NAIA:CAD",
+      "name": "Naia Relief Inc",
+      "currency": "CAD",
+      "isin": null
     },
     {
       "key": "NAIT:GBP",
@@ -38565,6 +38571,12 @@
       "isin": null
     },
     {
+      "key": "OMM:CAD",
+      "name": "Omineca Mining And Metals Ltd",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "OMSE:USD",
       "name": "OMS Energy Technologies Inc",
       "currency": "USD",
@@ -40341,6 +40353,12 @@
       "isin": null
     },
     {
+      "key": "PETZ:USD",
+      "name": "TDH Holdings Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "PEUGP:EUR",
       "name": "Peugeot Invest",
       "currency": "EUR",
@@ -41905,6 +41923,12 @@
       "name": "Prysmian SpA",
       "currency": "EUR",
       "isin": "IT0004176001"
+    },
+    {
+      "key": "PRZO:USD",
+      "name": "ParaZero Technologies Ltd",
+      "currency": "USD",
+      "isin": "IL0011857013"
     },
     {
       "key": "PS:USD",
@@ -47173,6 +47197,12 @@
       "name": "SKF AB",
       "currency": "SEK",
       "isin": "SE0000108227"
+    },
+    {
+      "key": "SKFVAS:SEK",
+      "name": "SKF Vertevo AB",
+      "currency": "SEK",
+      "isin": "SE0030336236"
     },
     {
       "key": "SKFVBS:SEK",
@@ -52515,6 +52545,12 @@
       "isin": "DE000TUAG505"
     },
     {
+      "key": "TULP:USD",
+      "name": "Bloomia Holdings Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "TUN:GBP",
       "name": "Tungsten West PLC",
       "currency": "GBP",
@@ -53448,12 +53484,6 @@
       "key": "USCB:USD",
       "name": "USCB Financial Holdings Inc",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "USCU:CAD",
-      "name": "US Copper Corp",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -56310,12 +56340,6 @@
       "key": "WVM:CAD",
       "name": "West Vault Mining Inc",
       "currency": "CAD",
-      "isin": null
-    },
-    {
-      "key": "WVVI:USD",
-      "name": "Willamette Valley Vineyards Inc",
-      "currency": "USD",
       "isin": null
     },
     {
