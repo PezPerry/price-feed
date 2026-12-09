@@ -4065,6 +4065,12 @@
       "isin": null
     },
     {
+      "key": "ALGS:USD",
+      "name": "Aligos Therapeutics Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "ALGT:USD",
       "name": "Allegiant Travel Co",
       "currency": "USD",
@@ -22989,6 +22995,12 @@
       "isin": null
     },
     {
+      "key": "GGI:CAD",
+      "name": "Garibaldi Resources Corp.",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "GGO:CAD",
       "name": "Galleon Gold Corp",
       "currency": "CAD",
@@ -35675,12 +35687,6 @@
     {
       "key": "NBVA:CAD",
       "name": "Nubeva Technologies Ltd",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
-      "key": "NBY:CAD",
-      "name": "Niobay Metals Inc",
       "currency": "CAD",
       "isin": null
     },
@@ -50285,6 +50291,12 @@
     {
       "key": "TCPC:USD",
       "name": "BlackRock TCP Capital Corp",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "TCRT:USD",
+      "name": "Alaunos Therapeutics Inc",
       "currency": "USD",
       "isin": null
     },
