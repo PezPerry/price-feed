@@ -6507,6 +6507,12 @@
       "isin": null
     },
     {
+      "key": "ATOM:GBP",
+      "name": "Atome Energy PLC",
+      "currency": "GBP",
+      "isin": "GB00BP4BSM10"
+    },
+    {
       "key": "ATOM:USD",
       "name": "Atomera Inc",
       "currency": "USD",
@@ -19411,6 +19417,12 @@
       "name": "Eurotech SpA",
       "currency": "EUR",
       "isin": "IT0003895668"
+    },
+    {
+      "key": "ETHY:GBP",
+      "name": "Ethtry PLC",
+      "currency": "GBP",
+      "isin": "GB00BM9CKV18"
     },
     {
       "key": "ETL:CAD",
