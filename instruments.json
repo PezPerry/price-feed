@@ -13287,6 +13287,12 @@
       "isin": null
     },
     {
+      "key": "CMRS:GBP",
+      "name": "Critical Mineral Resources PLC",
+      "currency": "GBP",
+      "isin": "GB00BMDQ4L78"
+    },
+    {
       "key": "CMS:USD",
       "name": "CMS Energy Corp",
       "currency": "USD",
@@ -24813,6 +24819,12 @@
       "isin": null
     },
     {
+      "key": "HBR:GBP",
+      "name": "Harbour Energy PLC",
+      "currency": "GBP",
+      "isin": "GB00BMBVGQ36"
+    },
+    {
       "key": "HBT:USD",
       "name": "HBT Financial Inc",
       "currency": "USD",
@@ -31417,6 +31429,12 @@
       "name": "Latin Metals Inc",
       "currency": "CAD",
       "isin": null
+    },
+    {
+      "key": "LMS:GBP",
+      "name": "LMS Capital PLC",
+      "currency": "GBP",
+      "isin": "GB00B12MHD28"
     },
     {
       "key": "LMT:USD",
@@ -50674,7 +50692,7 @@
     },
     {
       "key": "TGE:USD",
-      "name": "The Generation Essentials Group",
+      "name": "Generation Essentials Group (The)",
       "currency": "USD",
       "isin": null
     },
