@@ -13389,6 +13389,12 @@
       "isin": "GB00BNKT5L33"
     },
     {
+      "key": "CNEY:USD",
+      "name": "CN Energy Group Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "CNF:USD",
       "name": "CNFinance Holdings Ltd",
       "currency": "USD",
@@ -39837,6 +39843,12 @@
       "isin": null
     },
     {
+      "key": "PBM:USD",
+      "name": "Psyence Biomedical Ltd",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "PBR:USD",
       "name": "Petroleo Brasileiro SA Petro",
       "currency": "USD",
@@ -54859,6 +54871,12 @@
       "name": "Volta Finance Ltd",
       "currency": "GBP",
       "isin": "GG00B1GHHH78"
+    },
+    {
+      "key": "VTEN:CAD",
+      "name": "V Ten Metals Corp",
+      "currency": "CAD",
+      "isin": null
     },
     {
       "key": "VTEX:USD",
