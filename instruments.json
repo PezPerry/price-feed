@@ -1719,12 +1719,6 @@
       "isin": null
     },
     {
-      "key": "6Z1D:EUR",
-      "name": "Airbnb Inc",
-      "currency": "EUR",
-      "isin": null
-    },
-    {
       "key": "7DBD:EUR",
       "name": "Diamondback Energy Inc",
       "currency": "EUR",
@@ -4233,12 +4227,6 @@
       "isin": null
     },
     {
-      "key": "ALLOGP:EUR",
-      "name": "Logic Instrument",
-      "currency": "EUR",
-      "isin": "FR0000044943"
-    },
-    {
       "key": "ALLT:USD",
       "name": "Allot Ltd",
       "currency": "USD",
@@ -6731,12 +6719,6 @@
     {
       "key": "AUMB:CAD",
       "name": "1911 Gold Corporation",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
-      "key": "AUME:CAD",
-      "name": "Auriginal Mining Corp",
       "currency": "CAD",
       "isin": null
     },
@@ -9733,12 +9715,6 @@
       "name": "Princeton Bancorp Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "BPT:GBP",
-      "name": "Bridgepoint Group PLC",
-      "currency": "GBP",
-      "isin": "GB00BND88V85"
     },
     {
       "key": "BR:CAD",
@@ -13309,12 +13285,6 @@
       "name": "Costamare Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "CMRS:GBP",
-      "name": "Critical Mineral Resources PLC",
-      "currency": "GBP",
-      "isin": "GB00BMDQ4L78"
     },
     {
       "key": "CMS:USD",
@@ -19431,12 +19401,6 @@
       "isin": "IT0003895668"
     },
     {
-      "key": "ETHY:GBP",
-      "name": "Ethtry PLC",
-      "currency": "GBP",
-      "isin": "GB00BM9CKV18"
-    },
-    {
       "key": "ETL:CAD",
       "name": "E3 Lithium Ltd",
       "currency": "CAD",
@@ -20257,12 +20221,6 @@
       "name": "Full Circle Lithium Corp",
       "currency": "CAD",
       "isin": null
-    },
-    {
-      "key": "FCM:GBP",
-      "name": "First Class Metals PLC",
-      "currency": "GBP",
-      "isin": "GB00BPJGTF16"
     },
     {
       "key": "FCN:USD",
@@ -23431,12 +23389,6 @@
       "name": "Genmab A/S ADS",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "GMABC:DKK",
-      "name": "Genmab A/S",
-      "currency": "DKK",
-      "isin": "DK0010272202"
     },
     {
       "key": "GME:USD",
@@ -27747,12 +27699,6 @@
       "isin": "GB00BV4FKD05"
     },
     {
-      "key": "INV:USD",
-      "name": "Innventure Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "INVA:USD",
       "name": "Innoviva Inc",
       "currency": "USD",
@@ -28267,12 +28213,6 @@
       "name": "Italmobiliare SpA",
       "currency": "EUR",
       "isin": "IT0005253205"
-    },
-    {
-      "key": "ITOC:USD",
-      "name": "iTonic Holdings Ltd",
-      "currency": "USD",
-      "isin": null
     },
     {
       "key": "ITPP:EUR",
@@ -30241,12 +30181,6 @@
       "name": "Kerry Group PLC",
       "currency": "EUR",
       "isin": "IE0004906560"
-    },
-    {
-      "key": "KSCD:EUR",
-      "name": "KPS AG",
-      "currency": "EUR",
-      "isin": "DE000A1A6V48"
     },
     {
       "key": "KSCP:USD",
@@ -33717,12 +33651,6 @@
       "isin": null
     },
     {
-      "key": "MKA:GBP",
-      "name": "Mkango Magnetic Materials Ltd",
-      "currency": "GBP",
-      "isin": "CA60686A4090"
-    },
-    {
       "key": "MKC:USD",
       "name": "McCormick & Co Inc",
       "currency": "USD",
@@ -35349,12 +35277,6 @@
       "isin": null
     },
     {
-      "key": "MYX:GBP",
-      "name": "Mycelx Technologies Corp",
-      "currency": "GBP",
-      "isin": null
-    },
-    {
       "key": "MYX:USD",
       "name": "Maywood Acquisition Corp 2",
       "currency": "USD",
@@ -36891,22 +36813,10 @@
       "isin": null
     },
     {
-      "key": "NOVD:EUR",
-      "name": "Novo Nordisk A/S",
-      "currency": "EUR",
-      "isin": "DK0062498333"
-    },
-    {
       "key": "NOVNZ:CHF",
       "name": "Novartis AG",
       "currency": "CHF",
       "isin": "CH0012005267"
-    },
-    {
-      "key": "NOVOBC:DKK",
-      "name": "Novo Nordisk A/S",
-      "currency": "DKK",
-      "isin": "DK0062498333"
     },
     {
       "key": "NOVT:USD",
@@ -37698,12 +37608,6 @@
       "key": "NWTD:EUR",
       "name": "Wells Fargo & Co",
       "currency": "EUR",
-      "isin": null
-    },
-    {
-      "key": "NWTG:USD",
-      "name": "Newton Golf Company Inc",
-      "currency": "USD",
       "isin": null
     },
     {
@@ -45229,12 +45133,6 @@
       "name": "Saga Pure ASA",
       "currency": "NOK",
       "isin": "NO0010572589"
-    },
-    {
-      "key": "SAGE:CAD",
-      "name": "Sage Potash Corp",
-      "currency": "CAD",
-      "isin": null
     },
     {
       "key": "SAGT:USD",
@@ -56136,12 +56034,6 @@
       "key": "WRN:USD",
       "name": "Western Copper Corp",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "WRR:CAD",
-      "name": "Walker River Resources Corp",
-      "currency": "CAD",
       "isin": null
     },
     {
