@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "instruments": [
     {
       "key": "0A2Z:USD",
@@ -6759,6 +6759,12 @@
       "isin": null
     },
     {
+      "key": "AURE:USD",
+      "name": "Aurelion Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "AURO:CAD",
       "name": "Auro Metals Inc",
       "currency": "CAD",
@@ -10827,12 +10833,6 @@
       "isin": "ES0140609019"
     },
     {
-      "key": "CABO:USD",
-      "name": "Cable One Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "CABP:GBP",
       "name": "Cab Payments Holdings PLC",
       "currency": "GBP",
@@ -14331,12 +14331,6 @@
       "isin": null
     },
     {
-      "key": "CRG:CAD",
-      "name": "Crossroads Gold Corp",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "CRGO:USD",
       "name": "Freightos Ltd",
       "currency": "USD",
@@ -14641,6 +14635,12 @@
       "name": "Chesnara PLC",
       "currency": "GBP",
       "isin": "GB00B00FPT80"
+    },
+    {
+      "key": "CSOC.B:CAD",
+      "name": "Canso Select Opportunities Corp Class B",
+      "currency": "CAD",
+      "isin": null
     },
     {
       "key": "CSP:EUR",
@@ -15053,12 +15053,6 @@
     {
       "key": "CUP.U:USD",
       "name": "Caribbean Util US",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "CUPR:USD",
-      "name": "Cuprina Holdings (Cayman) Ltd",
       "currency": "USD",
       "isin": null
     },
@@ -19779,12 +19773,6 @@
       "isin": null
     },
     {
-      "key": "EXG:CAD",
-      "name": "Exgen Resources Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "EXK:USD",
       "name": "Endeavor Silver Corp",
       "currency": "USD",
@@ -23397,6 +23385,12 @@
       "isin": null
     },
     {
+      "key": "GMABC:DKK",
+      "name": "Genmab A/S",
+      "currency": "DKK",
+      "isin": "DK0010272202"
+    },
+    {
       "key": "GME:USD",
       "name": "GameStop Corp",
       "currency": "USD",
@@ -24604,7 +24598,7 @@
     },
     {
       "key": "HALA:EUR",
-      "name": "HAL Trust",
+      "name": "HAL Holding NV",
       "currency": "EUR",
       "isin": null
     },
@@ -28227,6 +28221,12 @@
       "isin": "IT0005253205"
     },
     {
+      "key": "ITOC:USD",
+      "name": "iTonic Holdings Ltd",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "ITPP:EUR",
       "name": "Interparfums SA",
       "currency": "EUR",
@@ -29035,12 +29035,6 @@
       "name": "JZ Capital Partners Ltd",
       "currency": "GBP",
       "isin": "GG00BPNZ7G17"
-    },
-    {
-      "key": "JZR:CAD",
-      "name": "JZR Gold Inc",
-      "currency": "CAD",
-      "isin": null
     },
     {
       "key": "JZXN:USD",
@@ -30882,6 +30876,12 @@
       "key": "LEVI:USD",
       "name": "Levi Strauss & Co",
       "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "LEX:GBP",
+      "name": "Lexington Gold Ltd",
+      "currency": "GBP",
       "isin": null
     },
     {
@@ -36837,6 +36837,12 @@
       "isin": "CH0012005267"
     },
     {
+      "key": "NOVOBC:DKK",
+      "name": "Novo Nordisk A/S",
+      "currency": "DKK",
+      "isin": "DK0062498333"
+    },
+    {
       "key": "NOVT:USD",
       "name": "Novanta Inc",
       "currency": "USD",
@@ -39831,12 +39837,6 @@
       "isin": null
     },
     {
-      "key": "PBM:USD",
-      "name": "Psyence Biomedical Ltd",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "PBR:USD",
       "name": "Petroleo Brasileiro SA Petro",
       "currency": "USD",
@@ -40979,12 +40979,6 @@
     {
       "key": "PLUS:USD",
       "name": "ePlus Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "PLUT:USD",
-      "name": "Plutus Financial Group Ltd",
       "currency": "USD",
       "isin": null
     },
@@ -44782,7 +44776,7 @@
     },
     {
       "key": "RVRCS:SEK",
-      "name": "Rvrc Holding AB",
+      "name": "RVRC Group AB",
       "currency": "SEK",
       "isin": "SE0015962485"
     },
@@ -51927,6 +51921,12 @@
       "isin": null
     },
     {
+      "key": "TRLN:USD",
+      "name": "Treeline Biosciences Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "TRLV:USD",
       "name": "Trulieve Cannabis Corp",
       "currency": "USD",
@@ -52473,12 +52473,6 @@
       "isin": "DE000TUAG505"
     },
     {
-      "key": "TULP:USD",
-      "name": "Bloomia Holdings Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "TUN:GBP",
       "name": "Tungsten West PLC",
       "currency": "GBP",
@@ -52494,12 +52488,6 @@
       "key": "TUO:CAD",
       "name": "Teuton Resources Corp",
       "currency": "CAD",
-      "isin": null
-    },
-    {
-      "key": "TURB:USD",
-      "name": "Turbo Energy SA",
-      "currency": "USD",
       "isin": null
     },
     {
@@ -56055,6 +56043,12 @@
       "isin": null
     },
     {
+      "key": "WRR:CAD",
+      "name": "Walker River Resources Corp",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "WRT1VH:EUR",
       "name": "Wartsila OYJ Abp",
       "currency": "EUR",
@@ -56262,6 +56256,12 @@
       "key": "WVM:CAD",
       "name": "West Vault Mining Inc",
       "currency": "CAD",
+      "isin": null
+    },
+    {
+      "key": "WVVI:USD",
+      "name": "Willamette Valley Vineyards Inc",
+      "currency": "USD",
       "isin": null
     },
     {
