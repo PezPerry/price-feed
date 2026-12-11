@@ -8073,6 +8073,12 @@
       "isin": null
     },
     {
+      "key": "BEEP:CAD",
+      "name": "Geiger Energy Corporation",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "BEEP:USD",
       "name": "Mobile Infrastructure Corp",
       "currency": "USD",
@@ -22791,6 +22797,12 @@
       "isin": null
     },
     {
+      "key": "GGI:CAD",
+      "name": "Garibaldi Resources Corp.",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "GGO:CAD",
       "name": "Galleon Gold Corp",
       "currency": "CAD",
@@ -25145,6 +25157,12 @@
     {
       "key": "HIMX:USD",
       "name": "Himax Technologies Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "HIND:USD",
+      "name": "Vyome Holdings Inc",
       "currency": "USD",
       "isin": null
     },
@@ -55998,6 +56016,12 @@
       "key": "WVM:CAD",
       "name": "West Vault Mining Inc",
       "currency": "CAD",
+      "isin": null
+    },
+    {
+      "key": "WVVI:USD",
+      "name": "Willamette Valley Vineyards Inc",
+      "currency": "USD",
       "isin": null
     },
     {
