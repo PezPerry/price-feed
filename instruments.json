@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "instruments": [
     {
       "key": "0A2Z:USD",
@@ -8073,12 +8073,6 @@
       "isin": null
     },
     {
-      "key": "BEEP:CAD",
-      "name": "Geiger Energy Corporation",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "BEEP:USD",
       "name": "Mobile Infrastructure Corp",
       "currency": "USD",
@@ -8147,12 +8141,6 @@
     {
       "key": "BEN:USD",
       "name": "Franklin Resources Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "BENF:USD",
-      "name": "The Beneficient Company Group LP",
       "currency": "USD",
       "isin": null
     },
@@ -9795,12 +9783,6 @@
       "isin": null
     },
     {
-      "key": "BRFH:USD",
-      "name": "Barfresh Food Group Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "BRFI:GBP",
       "name": "Blackrock Frontiers Investment Trust PLC",
       "currency": "GBP",
@@ -10759,6 +10741,12 @@
       "name": "CaixaBank SA",
       "currency": "EUR",
       "isin": "ES0140609019"
+    },
+    {
+      "key": "CABO:USD",
+      "name": "Cable One Inc",
+      "currency": "USD",
+      "isin": null
     },
     {
       "key": "CABP:GBP",
@@ -19515,12 +19503,6 @@
       "isin": null
     },
     {
-      "key": "EVRL:USD",
-      "name": "Everli Global Holdings",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "EVSB:EUR",
       "name": "EVS SA",
       "currency": "EUR",
@@ -24975,6 +24957,12 @@
       "isin": "NO0003067902"
     },
     {
+      "key": "HFC:CAD",
+      "name": "Hampton Financial Corporation",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "HFD:GBP",
       "name": "Halfords Group PLC",
       "currency": "GBP",
@@ -25619,6 +25607,12 @@
     {
       "key": "HP:USD",
       "name": "Helmerich & Payne Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "HPAI:USD",
+      "name": "Helport AI Ltd",
       "currency": "USD",
       "isin": null
     },
@@ -28059,12 +28053,6 @@
       "isin": "IT0005253205"
     },
     {
-      "key": "ITOC:USD",
-      "name": "iTonic Holdings Ltd",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "ITPP:EUR",
       "name": "Interparfums SA",
       "currency": "EUR",
@@ -28435,6 +28423,12 @@
       "name": "Wetherspoon (JD) PLC",
       "currency": "GBP",
       "isin": "GB0001638955"
+    },
+    {
+      "key": "JDZG:USD",
+      "name": "Jiade Ltd",
+      "currency": "USD",
+      "isin": null
     },
     {
       "key": "JEDT:GBP",
@@ -28861,6 +28855,12 @@
       "name": "JZ Capital Partners Ltd",
       "currency": "GBP",
       "isin": "GG00BPNZ7G17"
+    },
+    {
+      "key": "JZR:CAD",
+      "name": "JZR Gold Inc",
+      "currency": "CAD",
+      "isin": null
     },
     {
       "key": "JZXN:USD",
@@ -33625,6 +33625,12 @@
       "name": "Midnight Sun Mining Corp",
       "currency": "CAD",
       "isin": null
+    },
+    {
+      "key": "MMA:USD",
+      "name": "Mixed Martial Arts Group Ltd",
+      "currency": "USD",
+      "isin": "AU0000319329"
     },
     {
       "key": "MMBP:EUR",
@@ -45513,6 +45519,12 @@
       "isin": "GB00B63D3314"
     },
     {
+      "key": "SCLX:USD",
+      "name": "Scilex Holding Co",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "SCM:USD",
       "name": "Stellus Capital Investment Corp",
       "currency": "USD",
@@ -49842,6 +49854,12 @@
       "key": "TBI:USD",
       "name": "TrueBlue Inc",
       "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "TBK:CAD",
+      "name": "Trailbreaker Resources Ltd",
+      "currency": "CAD",
       "isin": null
     },
     {
@@ -55779,12 +55797,6 @@
       "isin": null
     },
     {
-      "key": "WRR:CAD",
-      "name": "Walker River Resources Corp",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "WRT1VH:EUR",
       "name": "Wartsila OYJ Abp",
       "currency": "EUR",
@@ -55986,12 +55998,6 @@
       "key": "WVM:CAD",
       "name": "West Vault Mining Inc",
       "currency": "CAD",
-      "isin": null
-    },
-    {
-      "key": "WVVI:USD",
-      "name": "Willamette Valley Vineyards Inc",
-      "currency": "USD",
       "isin": null
     },
     {
