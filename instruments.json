@@ -693,6 +693,12 @@
       "isin": "SE0006288015"
     },
     {
+      "key": "0RA1:EUR",
+      "name": "Ado Properties",
+      "currency": "EUR",
+      "isin": "LU1250154413"
+    },
+    {
       "key": "0RA8:EUR",
       "name": "Elis Services SA",
       "currency": "EUR",
@@ -5391,6 +5397,12 @@
       "isin": null
     },
     {
+      "key": "APOTES:SEK",
+      "name": "Apotea AB",
+      "currency": "SEK",
+      "isin": "SE0023313762"
+    },
+    {
       "key": "APP:USD",
       "name": "Applovin Corp",
       "currency": "USD",
@@ -7305,6 +7317,12 @@
       "isin": null
     },
     {
+      "key": "BACTBS:SEK",
+      "name": "Bactiguard Holding AB",
+      "currency": "SEK",
+      "isin": "SE0005878741"
+    },
+    {
       "key": "BAER:USD",
       "name": "Bridger Aerospace Group Holdings Inc",
       "currency": "USD",
@@ -8974,7 +8992,7 @@
     },
     {
       "key": "BLNK:USD",
-      "name": "Blink Charging Co",
+      "name": "Blink Energy Co",
       "currency": "USD",
       "isin": null
     },
@@ -9631,6 +9649,12 @@
       "name": "Princeton Bancorp Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "BPT:GBP",
+      "name": "Bridgepoint Group PLC",
+      "currency": "GBP",
+      "isin": "GB00BND88V85"
     },
     {
       "key": "BR:CAD",
@@ -27037,6 +27061,12 @@
       "name": "Immersion Corp",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "IMMUS:SEK",
+      "name": "Mendus AB",
+      "currency": "SEK",
+      "isin": "SE0022239950"
     },
     {
       "key": "IMMX:USD",
@@ -45345,6 +45375,12 @@
       "isin": "FR0000052680"
     },
     {
+      "key": "SBTX:GBP",
+      "name": "SkinBioTherapeutics PLC",
+      "currency": "GBP",
+      "isin": "GB00BF33H870"
+    },
+    {
       "key": "SBUX:USD",
       "name": "Starbucks Corp",
       "currency": "USD",
@@ -47215,6 +47251,12 @@
       "name": "Strategic Metals Ltd",
       "currency": "CAD",
       "isin": null
+    },
+    {
+      "key": "SMDS:GBP",
+      "name": "DS Smith PLC",
+      "currency": "GBP",
+      "isin": "GB00C0K49703"
     },
     {
       "key": "SME:CAD",
@@ -50404,7 +50446,7 @@
     },
     {
       "key": "TGE:USD",
-      "name": "Generation Essentials Group (The)",
+      "name": "The Generation Essentials Group",
       "currency": "USD",
       "isin": null
     },
@@ -51199,6 +51241,12 @@
       "name": "Tenaz Energy Corp",
       "currency": "CAD",
       "isin": null
+    },
+    {
+      "key": "TOBIIS:SEK",
+      "name": "Tobii AB",
+      "currency": "SEK",
+      "isin": "SE0002591420"
     },
     {
       "key": "TOI:CAD",
@@ -54690,6 +54738,12 @@
       "key": "VX1D:EUR",
       "name": "Vertex Pharmaceuticals Inc",
       "currency": "EUR",
+      "isin": null
+    },
+    {
+      "key": "VXI:USD",
+      "name": "Voltage X Ltd",
+      "currency": "USD",
       "isin": null
     },
     {
