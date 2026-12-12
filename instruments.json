@@ -1167,12 +1167,6 @@
       "isin": null
     },
     {
-      "key": "1FEY2M:EUR",
-      "name": "FuelCell Energy Inc",
-      "currency": "EUR",
-      "isin": null
-    },
-    {
       "key": "1GEVM:EUR",
       "name": "GE Vernova Inc",
       "currency": "EUR",
@@ -2685,12 +2679,6 @@
       "isin": null
     },
     {
-      "key": "ADJD:EUR",
-      "name": "ADLER Group SA",
-      "currency": "EUR",
-      "isin": "LU1250154413"
-    },
-    {
       "key": "ADK:CAD",
       "name": "Diagnos Inc.",
       "currency": "CAD",
@@ -3517,12 +3505,6 @@
       "name": "Ashoka India Equity Investment Trust PLC",
       "currency": "GBP",
       "isin": "GB00BF50VS41"
-    },
-    {
-      "key": "AIEA:GBP",
-      "name": "Airea PLC",
-      "currency": "GBP",
-      "isin": "GB0008123027"
     },
     {
       "key": "AIF:CAD",
@@ -6435,12 +6417,6 @@
       "isin": null
     },
     {
-      "key": "ATOM:GBP",
-      "name": "Atome Energy PLC",
-      "currency": "GBP",
-      "isin": "GB00BP4BSM10"
-    },
-    {
       "key": "ATOM:USD",
       "name": "Atomera Inc",
       "currency": "USD",
@@ -7170,12 +7146,6 @@
       "key": "AZEM:CAD",
       "name": "Arizona Eagle Mining Corp",
       "currency": "CAD",
-      "isin": null
-    },
-    {
-      "key": "AZI:USD",
-      "name": "Autozi Internet Technology (Global) Ltd",
-      "currency": "USD",
       "isin": null
     },
     {
@@ -10056,12 +10026,6 @@
       "key": "BSIN:USD",
       "name": "Big Sky Industrial Inc",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "BSK:CAD",
-      "name": "Blue Sky Uranium Corp",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -13197,12 +13161,6 @@
       "isin": null
     },
     {
-      "key": "CMRS:GBP",
-      "name": "Critical Mineral Resources PLC",
-      "currency": "GBP",
-      "isin": "GB00BMDQ4L78"
-    },
-    {
       "key": "CMS:USD",
       "name": "CMS Energy Corp",
       "currency": "USD",
@@ -14409,12 +14367,6 @@
       "isin": null
     },
     {
-      "key": "CRTA:GBP",
-      "name": "Cirata PLC",
-      "currency": "GBP",
-      "isin": "JE00B6Y3DV84"
-    },
-    {
       "key": "CRTM:GBP",
       "name": "Critical Metals PLC",
       "currency": "GBP",
@@ -14539,12 +14491,6 @@
       "name": "Chesnara PLC",
       "currency": "GBP",
       "isin": "GB00B00FPT80"
-    },
-    {
-      "key": "CSOC.B:CAD",
-      "name": "Canso Select Opportunities Corp Class B",
-      "currency": "CAD",
-      "isin": null
     },
     {
       "key": "CSP:EUR",
@@ -16799,12 +16745,6 @@
     {
       "key": "DRIO:USD",
       "name": "DarioHealth Corp",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "DRK:USD",
-      "name": "DarkHorse Technologies Inc",
       "currency": "USD",
       "isin": null
     },
@@ -19831,12 +19771,6 @@
       "name": "Fair Oaks Income Ltd",
       "currency": "EUR",
       "isin": "GG00BS874H38"
-    },
-    {
-      "key": "FAMI:USD",
-      "name": "Farmmi Inc",
-      "currency": "USD",
-      "isin": null
     },
     {
       "key": "FAN:CAD",
@@ -39627,12 +39561,6 @@
       "isin": null
     },
     {
-      "key": "PBM:USD",
-      "name": "Psyence Biomedical Ltd",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "PBR:USD",
       "name": "Petroleo Brasileiro SA Petro",
       "currency": "USD",
@@ -49761,12 +49689,6 @@
       "isin": "SE0029278985"
     },
     {
-      "key": "TAO:CAD",
-      "name": "TAG Oil Ltd",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "TAOX:USD",
       "name": "TAO Synergies Inc",
       "currency": "USD",
@@ -49997,12 +49919,6 @@
     {
       "key": "TCPC:USD",
       "name": "BlackRock TCP Capital Corp",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "TCRT:USD",
-      "name": "Alaunos Therapeutics Inc",
       "currency": "USD",
       "isin": null
     },
