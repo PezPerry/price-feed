@@ -14367,6 +14367,12 @@
       "isin": null
     },
     {
+      "key": "CRTA:GBP",
+      "name": "Cirata PLC",
+      "currency": "GBP",
+      "isin": "JE00B6Y3DV84"
+    },
+    {
       "key": "CRTM:GBP",
       "name": "Critical Metals PLC",
       "currency": "GBP",
@@ -31636,7 +31642,7 @@
     },
     {
       "key": "LST:GBP",
-      "name": "Light Science Technologies Holdings PLC",
+      "name": "LSTH PLC",
       "currency": "GBP",
       "isin": "GB00BNDQJN14"
     },
@@ -44931,6 +44937,12 @@
       "isin": null
     },
     {
+      "key": "SALT:GBP",
+      "name": "Microsalt PLC",
+      "currency": "GBP",
+      "isin": "GB00BQB6FF85"
+    },
+    {
       "key": "SALTBS:SEK",
       "name": "SaltX Technology Holding AB",
       "currency": "SEK",
@@ -55759,6 +55771,12 @@
       "name": "Winchester Bancorp Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "WSBN:GBP",
+      "name": "Wishbone Gold PLC",
+      "currency": "GBP",
+      "isin": "GI000A41V1Y7"
     },
     {
       "key": "WSC:USD",
