@@ -8085,6 +8085,12 @@
       "isin": null
     },
     {
+      "key": "BEEP:CAD",
+      "name": "Geiger Energy Corporation",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "BEEP:USD",
       "name": "Mobile Infrastructure Corp",
       "currency": "USD",
@@ -26813,6 +26819,12 @@
     {
       "key": "IHS:USD",
       "name": "IHS Holding Ltd",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "IHT:USD",
+      "name": "Innsuites Hospitality Trust",
       "currency": "USD",
       "isin": null
     },
@@ -56730,6 +56742,12 @@
       "key": "Z:USD",
       "name": "Zillow Group Inc",
       "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "ZAC:CAD",
+      "name": "Zacatecas Silver Corp",
+      "currency": "CAD",
       "isin": null
     },
     {
