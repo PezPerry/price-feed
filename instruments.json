@@ -4935,6 +4935,12 @@
       "isin": null
     },
     {
+      "key": "AMY:CAD",
+      "name": "Recylico Battery Materials Inc",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "AMZD:EUR",
       "name": "Amazon.com Inc",
       "currency": "EUR",
@@ -8313,6 +8319,12 @@
       "isin": null
     },
     {
+      "key": "BFRI:USD",
+      "name": "Biofrontera Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "BFS:USD",
       "name": "Saul Centers Inc",
       "currency": "USD",
@@ -9257,6 +9269,12 @@
     {
       "key": "BNGO:USD",
       "name": "Bionano Genomics Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "BNKK:USD",
+      "name": "Bonk Inc",
       "currency": "USD",
       "isin": null
     },
@@ -17169,6 +17187,12 @@
       "isin": null
     },
     {
+      "key": "DYAI:USD",
+      "name": "Dyadic International In",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "DYN:USD",
       "name": "Dyne Therapeutics Inc",
       "currency": "USD",
@@ -20863,6 +20887,12 @@
       "name": "FM Mattsson AB",
       "currency": "SEK",
       "isin": "SE0018040883"
+    },
+    {
+      "key": "FMN:CAD",
+      "name": "Fidelity Minerals Corp",
+      "currency": "CAD",
+      "isin": null
     },
     {
       "key": "FMNB:USD",
@@ -28833,6 +28863,12 @@
       "isin": "FI4000571054"
     },
     {
+      "key": "KALO:CAD",
+      "name": "Kalo Gold Corp",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "KALU:USD",
       "name": "Kaiser Aluminum Corp",
       "currency": "USD",
@@ -31887,6 +31923,12 @@
       "isin": null
     },
     {
+      "key": "LXE:CAD",
+      "name": "Latin Explore Inc",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "LXEO:USD",
       "name": "Lexeo Therapeutics Inc",
       "currency": "USD",
@@ -33301,6 +33343,12 @@
       "name": "Mildef Group AB",
       "currency": "SEK",
       "isin": "SE0016074249"
+    },
+    {
+      "key": "MIM:CAD",
+      "name": "Mimedia Holdings Inc",
+      "currency": "CAD",
+      "isin": null
     },
     {
       "key": "MIND:USD",
@@ -56855,6 +56903,12 @@
     {
       "key": "ZENB:USD",
       "name": "Zenith Bank PLC",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "ZEO:USD",
+      "name": "Zeo Energy Corp",
       "currency": "USD",
       "isin": null
     },
