@@ -43095,6 +43095,12 @@
       "isin": "BE0003720340"
     },
     {
+      "key": "REV:GBP",
+      "name": "Reveille Resources PLC",
+      "currency": "GBP",
+      "isin": "GB00BXFJC848"
+    },
+    {
       "key": "REVB:GBP",
       "name": "Revolution Beauty Group PLC",
       "currency": "GBP",
@@ -51304,7 +51310,7 @@
     },
     {
       "key": "TRB:GBP",
-      "name": "Tribal Group PLC",
+      "name": "TRB Group PLC",
       "currency": "GBP",
       "isin": "GB0030181522"
     },
