@@ -7545,12 +7545,6 @@
       "isin": "FR0004023208"
     },
     {
-      "key": "BAT:CAD",
-      "name": "Batero Gold Corp",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "BATL:USD",
       "name": "Battalion Oil Corp",
       "currency": "USD",
@@ -7741,12 +7735,6 @@
       "name": "Banco Bilbaovizcaya Argentaria SA",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "BBVAE:EUR",
-      "name": "Banco Bilbao Vizcaya Argentaria SA",
-      "currency": "EUR",
-      "isin": "ES0113211835"
     },
     {
       "key": "BBW:USD",
@@ -8713,12 +8701,6 @@
       "name": "BioVersys AG",
       "currency": "CHF",
       "isin": "CH0210362643"
-    },
-    {
-      "key": "BIOX:USD",
-      "name": "Bioceres Crop Solutions Corp",
-      "currency": "USD",
-      "isin": null
     },
     {
       "key": "BIP:USD",
@@ -14547,12 +14529,6 @@
       "isin": "GB00B5MJV178"
     },
     {
-      "key": "CSTE:USD",
-      "name": "Caesarstone Ltd",
-      "currency": "USD",
-      "isin": "IL0011259137"
-    },
-    {
       "key": "CSTL:USD",
       "name": "Castle Biosciences Inc",
       "currency": "USD",
@@ -15509,12 +15485,6 @@
     {
       "key": "DAVE:USD",
       "name": "Dave Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "DAVI:USD",
-      "name": "Davion Healthcare PLC",
       "currency": "USD",
       "isin": null
     },
@@ -18771,12 +18741,6 @@
       "isin": null
     },
     {
-      "key": "EPP:GBP",
-      "name": "EnergyPathways PLC",
-      "currency": "GBP",
-      "isin": "GB00BM9M0884"
-    },
-    {
       "key": "EPR:USD",
       "name": "Entertainment Properties Trust",
       "currency": "USD",
@@ -20227,12 +20191,6 @@
       "name": "Fifth Era Acquisition Corp I",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "FERE:EUR",
-      "name": "Ferrovial NV",
-      "currency": "EUR",
-      "isin": "NL0015001FS8"
     },
     {
       "key": "FERG:USD",
@@ -22725,12 +22683,6 @@
       "isin": null
     },
     {
-      "key": "GGM:CAD",
-      "name": "Granada Gold Mine Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "GGO:CAD",
       "name": "Galleon Gold Corp",
       "currency": "CAD",
@@ -23679,18 +23631,6 @@
       "isin": null
     },
     {
-      "key": "GRFE:EUR",
-      "name": "Grifols SA",
-      "currency": "EUR",
-      "isin": "ES0171996087"
-    },
-    {
-      "key": "GRFPE:EUR",
-      "name": "Grifols SA",
-      "currency": "EUR",
-      "isin": "ES0171996095"
-    },
-    {
       "key": "GRFS:USD",
       "name": "Grifols SA",
       "currency": "USD",
@@ -24366,12 +24306,6 @@
       "key": "HAI:CAD",
       "name": "Haivision Systems Inc",
       "currency": "CAD",
-      "isin": null
-    },
-    {
-      "key": "HAIN:USD",
-      "name": "The Hain Celestial Group Inc",
-      "currency": "USD",
       "isin": null
     },
     {
@@ -26973,12 +26907,6 @@
       "isin": null
     },
     {
-      "key": "IMM:GBP",
-      "name": "ImmuPharma PLC",
-      "currency": "GBP",
-      "isin": "GB0033711010"
-    },
-    {
       "key": "IMMNOS:SEK",
       "name": "Immunovia AB",
       "currency": "SEK",
@@ -27775,12 +27703,6 @@
       "name": "IQM Quantum Computers Oyj",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "IQMXH:EUR",
-      "name": "IQM Quantum Computers Oyj",
-      "currency": "EUR",
-      "isin": "FI4000602354"
     },
     {
       "key": "IQV:USD",
@@ -28809,6 +28731,12 @@
       "isin": "GG00BPNZ7G17"
     },
     {
+      "key": "JZR:CAD",
+      "name": "JZR Gold Inc",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "JZXN:USD",
       "name": "Jiuzi Holdings Inc",
       "currency": "USD",
@@ -28855,12 +28783,6 @@
       "name": "Kalmar Oyj",
       "currency": "EUR",
       "isin": "FI4000571054"
-    },
-    {
-      "key": "KALO:CAD",
-      "name": "Kalo Gold Corp",
-      "currency": "CAD",
-      "isin": null
     },
     {
       "key": "KALU:USD",
@@ -29809,12 +29731,6 @@
       "name": "Kraft Bank ASA",
       "currency": "NOK",
       "isin": "NO0010815103"
-    },
-    {
-      "key": "KRAQ:USD",
-      "name": "KRAKacquisition Corp",
-      "currency": "USD",
-      "isin": null
     },
     {
       "key": "KRC:USD",
@@ -31197,12 +31113,6 @@
       "isin": null
     },
     {
-      "key": "LMS:GBP",
-      "name": "LMS Capital PLC",
-      "currency": "GBP",
-      "isin": "GB00B12MHD28"
-    },
-    {
       "key": "LMT:USD",
       "name": "Lockheed Martin Corp",
       "currency": "USD",
@@ -31920,12 +31830,6 @@
       "key": "LX:USD",
       "name": "LexinFintech Holdings Ltd",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "LXE:CAD",
-      "name": "Latin Explore Inc",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -36439,18 +36343,6 @@
       "name": "Nokia Corp",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "NOKIAH:EUR",
-      "name": "Nokia Oyj",
-      "currency": "EUR",
-      "isin": "FI0009000681"
-    },
-    {
-      "key": "NOKIAS:SEK",
-      "name": "Nokia Oyj",
-      "currency": "SEK",
-      "isin": "FI0009000681"
     },
     {
       "key": "NOLABS:SEK",
@@ -43203,12 +43095,6 @@
       "isin": "BE0003720340"
     },
     {
-      "key": "REV:GBP",
-      "name": "Reveille Resources PLC",
-      "currency": "GBP",
-      "isin": "GB00BXFJC848"
-    },
-    {
       "key": "REVB:GBP",
       "name": "Revolution Beauty Group PLC",
       "currency": "GBP",
@@ -44959,12 +44845,6 @@
       "name": "Sandvik AB",
       "currency": "SEK",
       "isin": "SE0000667891"
-    },
-    {
-      "key": "SANE:EUR",
-      "name": "Banco Santander SA",
-      "currency": "EUR",
-      "isin": "ES0113900J37"
     },
     {
       "key": "SANG:USD",
@@ -48579,12 +48459,6 @@
       "isin": "GB00B0KM9T71"
     },
     {
-      "key": "STEM:USD",
-      "name": "Stem Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "STEP:USD",
       "name": "StepStone Group Inc",
       "currency": "USD",
@@ -52143,12 +52017,6 @@
       "isin": null
     },
     {
-      "key": "TURB:USD",
-      "name": "Turbo Energy SA",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "TUSK:USD",
       "name": "Mammoth Energy Services Inc",
       "currency": "USD",
@@ -54351,12 +54219,6 @@
       "isin": null
     },
     {
-      "key": "VRCI:GBP",
-      "name": "Verici Dx PLC",
-      "currency": "GBP",
-      "isin": "GB00BM8HZD43"
-    },
-    {
       "key": "VRDN:USD",
       "name": "Viridian Therapeutics Inc",
       "currency": "USD",
@@ -56514,12 +56376,6 @@
       "key": "YDES:USD",
       "name": "YD Bio Ltd",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "YEG:CAD",
-      "name": "Yorkton Equity Group Inc",
-      "currency": "CAD",
       "isin": null
     },
     {
