@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "instruments": [
     {
       "key": "0A2Z:USD",
@@ -3429,6 +3429,12 @@
       "isin": null
     },
     {
+      "key": "AGXI:USD",
+      "name": "Ace Green Holdings Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "AGY:GBP",
       "name": "Allergy Therapeutics PLC",
       "currency": "GBP",
@@ -4926,12 +4932,6 @@
       "key": "AMX:USD",
       "name": "America Movil SA",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "AMY:CAD",
-      "name": "Recylico Battery Materials Inc",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -7735,6 +7735,12 @@
       "name": "Banco Bilbaovizcaya Argentaria SA",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "BBVAE:EUR",
+      "name": "Banco Bilbao Vizcaya Argentaria SA",
+      "currency": "EUR",
+      "isin": "ES0113211835"
     },
     {
       "key": "BBW:USD",
@@ -12081,6 +12087,12 @@
       "isin": null
     },
     {
+      "key": "CFND:USD",
+      "name": "C1 Fund Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "CFP:CAD",
       "name": "Canfor Corp",
       "currency": "CAD",
@@ -15345,6 +15357,12 @@
       "isin": null
     },
     {
+      "key": "CZZL:USD",
+      "name": "Cizzle Brands Corp",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "D:USD",
       "name": "Dominion Energy Inc",
       "currency": "USD",
@@ -16733,6 +16751,12 @@
     {
       "key": "DRIO:USD",
       "name": "DarioHealth Corp",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "DRK:USD",
+      "name": "DarkHorse Technologies Inc",
       "currency": "USD",
       "isin": null
     },
@@ -20169,6 +20193,12 @@
       "isin": "GG00B4L0PD47"
     },
     {
+      "key": "FEMY:USD",
+      "name": "Femasys Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "FENC:USD",
       "name": "Fennec Pharmaceuticals Inc",
       "currency": "USD",
@@ -20191,6 +20221,12 @@
       "name": "Fifth Era Acquisition Corp I",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "FERE:EUR",
+      "name": "Ferrovial NV",
+      "currency": "EUR",
+      "isin": "NL0015001FS8"
     },
     {
       "key": "FERG:USD",
@@ -20627,12 +20663,6 @@
     {
       "key": "FLGT:USD",
       "name": "Fulgent Genetics Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "FLL:USD",
-      "name": "Full House Resorts Inc",
       "currency": "USD",
       "isin": null
     },
@@ -23631,6 +23661,18 @@
       "isin": null
     },
     {
+      "key": "GRFE:EUR",
+      "name": "Grifols SA",
+      "currency": "EUR",
+      "isin": "ES0171996087"
+    },
+    {
+      "key": "GRFPE:EUR",
+      "name": "Grifols SA",
+      "currency": "EUR",
+      "isin": "ES0171996095"
+    },
+    {
       "key": "GRFS:USD",
       "name": "Grifols SA",
       "currency": "USD",
@@ -24114,6 +24156,12 @@
       "key": "GURU:CAD",
       "name": "Guru Organic Energy Corp",
       "currency": "CAD",
+      "isin": null
+    },
+    {
+      "key": "GUTS:USD",
+      "name": "Fractyl Health Inc",
+      "currency": "USD",
       "isin": null
     },
     {
@@ -25775,12 +25823,6 @@
     {
       "key": "HTB:USD",
       "name": "HomeTrust Bancshares Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "HTCO:USD",
-      "name": "Caravelle International Group",
       "currency": "USD",
       "isin": null
     },
@@ -27705,6 +27747,12 @@
       "isin": null
     },
     {
+      "key": "IQMXH:EUR",
+      "name": "IQM Quantum Computers Oyj",
+      "currency": "EUR",
+      "isin": "FI4000602354"
+    },
+    {
       "key": "IQV:USD",
       "name": "IQVIA Holdings Inc",
       "currency": "USD",
@@ -29077,6 +29125,12 @@
       "name": "Kendrion NV",
       "currency": "EUR",
       "isin": "NL0000852531"
+    },
+    {
+      "key": "KEON.H:CAD",
+      "name": "Keon Capital Inc",
+      "currency": "CAD",
+      "isin": null
     },
     {
       "key": "KEP:USD",
@@ -36345,6 +36399,18 @@
       "isin": null
     },
     {
+      "key": "NOKIAH:EUR",
+      "name": "Nokia Oyj",
+      "currency": "EUR",
+      "isin": "FI0009000681"
+    },
+    {
+      "key": "NOKIAS:SEK",
+      "name": "Nokia Oyj",
+      "currency": "SEK",
+      "isin": "FI0009000681"
+    },
+    {
       "key": "NOLABS:SEK",
       "name": "Nolato AB",
       "currency": "SEK",
@@ -39465,6 +39531,12 @@
       "isin": null
     },
     {
+      "key": "PBT:USD",
+      "name": "PBT Land and Minerals Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "PBX:GBP",
       "name": "Probiotix Health PLC",
       "currency": "GBP",
@@ -39897,6 +39969,12 @@
       "isin": null
     },
     {
+      "key": "PETZ:USD",
+      "name": "TDH Holdings Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "PEUGP:EUR",
       "name": "Peugeot Invest",
       "currency": "EUR",
@@ -40309,6 +40387,18 @@
       "name": "Pininfarina SpA",
       "currency": "EUR",
       "isin": "IT0003056386"
+    },
+    {
+      "key": "PINK:CAD",
+      "name": "Perimeter Medical Imaging AI Inc",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
+      "key": "PINN:CAD",
+      "name": "Pinnacle Silver And Gold Corp",
+      "currency": "CAD",
+      "isin": null
     },
     {
       "key": "PINS:USD",
@@ -42409,6 +42499,12 @@
       "name": "Ferrari NV",
       "currency": "EUR",
       "isin": "NL0011585146"
+    },
+    {
+      "key": "RACV:USD",
+      "name": "Research Alliance Corp V",
+      "currency": "USD",
+      "isin": null
     },
     {
       "key": "RAGE:CAD",
@@ -44851,6 +44947,12 @@
       "name": "Sandvik AB",
       "currency": "SEK",
       "isin": "SE0000667891"
+    },
+    {
+      "key": "SANE:EUR",
+      "name": "Banco Santander SA",
+      "currency": "EUR",
+      "isin": "ES0113900J37"
     },
     {
       "key": "SANG:USD",
@@ -47859,6 +47961,12 @@
       "isin": "NO0010751910"
     },
     {
+      "key": "SPORTZ:CHF",
+      "name": "Ascend Sport Technology AG",
+      "currency": "CHF",
+      "isin": "CH1262055788"
+    },
+    {
       "key": "SPOT:CAD",
       "name": "Earthlabs Inc",
       "currency": "CAD",
@@ -49623,12 +49731,6 @@
       "isin": null
     },
     {
-      "key": "TBK:CAD",
-      "name": "Trailbreaker Resources Ltd",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "TBL:CAD",
       "name": "Taiga Building Products Ltd.",
       "currency": "CAD",
@@ -50791,6 +50893,12 @@
       "name": "Tullow Oil PLC",
       "currency": "GBP",
       "isin": "GB0001500809"
+    },
+    {
+      "key": "TLWR:USD",
+      "name": "Talawar Tx Inc",
+      "currency": "USD",
+      "isin": null
     },
     {
       "key": "TLX:USD",
@@ -52020,6 +52128,12 @@
       "key": "TUO:CAD",
       "name": "Teuton Resources Corp",
       "currency": "CAD",
+      "isin": null
+    },
+    {
+      "key": "TURB:USD",
+      "name": "Turbo Energy SA",
+      "currency": "USD",
       "isin": null
     },
     {
@@ -54309,6 +54423,12 @@
       "isin": null
     },
     {
+      "key": "VSA:USD",
+      "name": "VisionSys AI Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "VSAT:USD",
       "name": "ViaSat Inc",
       "currency": "USD",
@@ -54389,12 +54509,6 @@
     {
       "key": "VTEX:USD",
       "name": "VTEX",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "VTIX:USD",
-      "name": "Virtuix Holdings Inc",
       "currency": "USD",
       "isin": null
     },
@@ -55164,6 +55278,12 @@
       "key": "WILD:CAD",
       "name": "Wildbrain Ltd",
       "currency": "CAD",
+      "isin": null
+    },
+    {
+      "key": "WIMI:USD",
+      "name": "WiMi Hologram Cloud ADR",
+      "currency": "USD",
       "isin": null
     },
     {
@@ -56382,6 +56502,12 @@
       "key": "YDES:USD",
       "name": "YD Bio Ltd",
       "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "YEG:CAD",
+      "name": "Yorkton Equity Group Inc",
+      "currency": "CAD",
       "isin": null
     },
     {
