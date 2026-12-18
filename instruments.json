@@ -3435,6 +3435,12 @@
       "isin": null
     },
     {
+      "key": "AHTSO:NOK",
+      "name": "2020 Bulkers Ltd",
+      "currency": "NOK",
+      "isin": null
+    },
+    {
       "key": "AI:CAD",
       "name": "Atrium Mortgage Investment Corporation",
       "currency": "CAD",
@@ -23625,6 +23631,12 @@
       "isin": null
     },
     {
+      "key": "GWMO:GBP",
+      "name": "Great Western Mining Corp PLC",
+      "currency": "GBP",
+      "isin": "IE000T78CHJ8"
+    },
+    {
       "key": "GWO:CAD",
       "name": "Great-west Lifeco Inc",
       "currency": "CAD",
@@ -26311,6 +26323,12 @@
       "name": "Ingles Markets Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "IMM:GBP",
+      "name": "ImmuPharma PLC",
+      "currency": "GBP",
+      "isin": "GB0033711010"
     },
     {
       "key": "IMMNOS:SEK",
