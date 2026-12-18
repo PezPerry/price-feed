@@ -13929,6 +13929,12 @@
       "isin": null
     },
     {
+      "key": "CPAU:CAD",
+      "name": "Copaur Minerals Inc",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "CPAY:USD",
       "name": "Corpay Inc",
       "currency": "USD",
@@ -20715,6 +20721,12 @@
       "isin": null
     },
     {
+      "key": "FLL:USD",
+      "name": "Full House Resorts Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "FLNA:USD",
       "name": "Filana Therapeutics Inc",
       "currency": "USD",
@@ -27095,6 +27107,12 @@
     {
       "key": "IMPP:USD",
       "name": "Imperial Petroleum Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "IMRN:USD",
+      "name": "Immuron Ltd ADR",
       "currency": "USD",
       "isin": null
     },
@@ -37413,6 +37431,12 @@
       "isin": null
     },
     {
+      "key": "NWX:CAD",
+      "name": "Newport Exloration Ltd",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "NX:USD",
       "name": "Quanex Corp",
       "currency": "USD",
@@ -39599,6 +39623,12 @@
     {
       "key": "PBLS:USD",
       "name": "Parabilis Medicines Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "PBM:USD",
+      "name": "Psyence Biomedical Ltd",
       "currency": "USD",
       "isin": null
     },
@@ -44331,6 +44361,12 @@
       "isin": null
     },
     {
+      "key": "RSMX:CAD",
+      "name": "Regency Silver Corp",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "RSS:CAD",
       "name": "Resaas Services Inc",
       "currency": "CAD",
@@ -48007,6 +48043,12 @@
       "name": "Saipem SpA",
       "currency": "EUR",
       "isin": "IT0005495657"
+    },
+    {
+      "key": "SPN:CAD",
+      "name": "Snipp Interactive Inc",
+      "currency": "CAD",
+      "isin": null
     },
     {
       "key": "SPNT:USD",
@@ -53421,6 +53463,12 @@
       "isin": "BE0003839561"
     },
     {
+      "key": "VAND:CAD",
+      "name": "Largo Physical Vanadium Corp",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "VANI:USD",
       "name": "Vivani Medical Inc",
       "currency": "USD",
@@ -54247,6 +54295,12 @@
       "name": "VNV Global AB",
       "currency": "SEK",
       "isin": "SE0014428835"
+    },
+    {
+      "key": "VO:CAD",
+      "name": "Valore Metals Corp",
+      "currency": "CAD",
+      "isin": null
     },
     {
       "key": "VOC:USD",
