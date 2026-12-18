@@ -2085,12 +2085,6 @@
       "isin": null
     },
     {
-      "key": "ABEOP:EUR",
-      "name": "Abeo SA",
-      "currency": "EUR",
-      "isin": "FR0013185857"
-    },
-    {
       "key": "ABEV:USD",
       "name": "Ambev SA",
       "currency": "USD",
@@ -2133,12 +2127,6 @@
       "isin": null
     },
     {
-      "key": "ABLDP:EUR",
-      "name": "ABL Diagnostics SACA",
-      "currency": "EUR",
-      "isin": "FR001400AHX6"
-    },
-    {
       "key": "ABLV:USD",
       "name": "Able View Global Inc",
       "currency": "USD",
@@ -2161,12 +2149,6 @@
       "name": "Airbnb Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "ABNXP:EUR",
-      "name": "Abionyx Pharma SA",
-      "currency": "EUR",
-      "isin": "FR0012616852"
     },
     {
       "key": "ABOB:EUR",
@@ -2241,12 +2223,6 @@
       "isin": null
     },
     {
-      "key": "ABVXP:EUR",
-      "name": "Abivax SA",
-      "currency": "EUR",
-      "isin": "FR0012333284"
-    },
-    {
       "key": "ABX:CAD",
       "name": "Barrick Mining Corp",
       "currency": "CAD",
@@ -2281,18 +2257,6 @@
       "name": "AcadeMedia AB",
       "currency": "SEK",
       "isin": "SE0007897079"
-    },
-    {
-      "key": "ACANP:EUR",
-      "name": "Acanthe Developpement SA",
-      "currency": "EUR",
-      "isin": "FR0000064602"
-    },
-    {
-      "key": "ACAP:EUR",
-      "name": "Credit Agricole SA",
-      "currency": "EUR",
-      "isin": "FR0000045072"
     },
     {
       "key": "ACARIS:SEK",
@@ -2503,12 +2467,6 @@
       "name": "Acomo NV",
       "currency": "EUR",
       "isin": "NL0000313286"
-    },
-    {
-      "key": "ACP:EUR",
-      "name": "Accor SA",
-      "currency": "EUR",
-      "isin": "FR0000120404"
     },
     {
       "key": "ACQ:CAD",
@@ -2761,12 +2719,6 @@
       "name": "Automatic Data Processing Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "ADPP:EUR",
-      "name": "Aeroports de Paris SA",
-      "currency": "EUR",
-      "isin": "FR0010340141"
     },
     {
       "key": "ADPT:USD",
@@ -3627,12 +3579,6 @@
       "isin": null
     },
     {
-      "key": "AIP:EUR",
-      "name": "Air Liquide SA",
-      "currency": "EUR",
-      "isin": "FR0000120073"
-    },
-    {
       "key": "AIP:USD",
       "name": "Arteris Inc",
       "currency": "USD",
@@ -3771,12 +3717,6 @@
       "isin": null
     },
     {
-      "key": "AKEP:EUR",
-      "name": "Arkema SA",
-      "currency": "EUR",
-      "isin": "FR0010313833"
-    },
-    {
       "key": "AKERO:NOK",
       "name": "Aker ASA",
       "currency": "NOK",
@@ -3849,12 +3789,6 @@
       "isin": "NL0013267909"
     },
     {
-      "key": "AL2SIP:EUR",
-      "name": "2CRSI SACA",
-      "currency": "EUR",
-      "isin": "FR0013341781"
-    },
-    {
       "key": "ALA:CAD",
       "name": "Altagas Ltd.",
       "currency": "CAD",
@@ -3891,22 +3825,10 @@
       "isin": null
     },
     {
-      "key": "ALBIOP:EUR",
-      "name": "Biosynex",
-      "currency": "EUR",
-      "isin": "FR0011005933"
-    },
-    {
       "key": "ALBLDP:EUR",
       "name": "Bilendi SA",
       "currency": "EUR",
       "isin": "FR0004174233"
-    },
-    {
-      "key": "ALBPKP:EUR",
-      "name": "Broadpeak SACA",
-      "currency": "EUR",
-      "isin": "FR001400AJZ7"
     },
     {
       "key": "ALC:CAD",
@@ -3921,34 +3843,10 @@
       "isin": "CH0432492467"
     },
     {
-      "key": "ALCBIP:EUR",
-      "name": "Crypto Blockchain Industries SA",
-      "currency": "EUR",
-      "isin": "FR0014007LW0"
-    },
-    {
-      "key": "ALCLSP:EUR",
-      "name": "Cellectis SA",
-      "currency": "EUR",
-      "isin": "FR0010425595"
-    },
-    {
       "key": "ALCO:USD",
       "name": "Alico Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "ALCPBP:EUR",
-      "name": "Capital B",
-      "currency": "EUR",
-      "isin": "FR0011053636"
-    },
-    {
-      "key": "ALCRBP:EUR",
-      "name": "Carbios SACA",
-      "currency": "EUR",
-      "isin": "FR0011648716"
     },
     {
       "key": "ALDE:CAD",
@@ -3967,12 +3865,6 @@
       "name": "Alector Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "ALESEP:EUR",
-      "name": "Entech SACA",
-      "currency": "EUR",
-      "isin": "FR0014004362"
     },
     {
       "key": "ALEX:CAD",
@@ -4053,22 +3945,10 @@
       "isin": null
     },
     {
-      "key": "ALHAFP:EUR",
-      "name": "Haffner Energy SA",
-      "currency": "EUR",
-      "isin": "FR0014007ND6"
-    },
-    {
       "key": "ALHC:USD",
       "name": "Alignment Healthcare Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "ALHGP:EUR",
-      "name": "Louis Hachette Group",
-      "currency": "EUR",
-      "isin": "FR001400TL40"
     },
     {
       "key": "ALIFBS:SEK",
@@ -4111,12 +3991,6 @@
       "name": "Alaska Air Group Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "ALKALP:EUR",
-      "name": "Kalray SADIR",
-      "currency": "EUR",
-      "isin": "FR0010722819"
     },
     {
       "key": "ALKBC:DKK",
@@ -4173,12 +4047,6 @@
       "isin": "GB00BNTJ3546"
     },
     {
-      "key": "ALLIXP:EUR",
-      "name": "Wallix Group",
-      "currency": "EUR",
-      "isin": "FR0010131409"
-    },
-    {
       "key": "ALLNZ:CHF",
       "name": "Allreal Holding AG",
       "currency": "CHF",
@@ -4221,12 +4089,6 @@
       "isin": "DK0015250344"
     },
     {
-      "key": "ALMDGP:EUR",
-      "name": "MGI Digital Graphic Technology",
-      "currency": "EUR",
-      "isin": "FR0010353888"
-    },
-    {
       "key": "ALME:EUR",
       "name": "Almirall SA",
       "currency": "EUR",
@@ -4263,12 +4125,6 @@
       "isin": "NO0010607971"
     },
     {
-      "key": "ALNOVP:EUR",
-      "name": "Novacyt SA",
-      "currency": "EUR",
-      "isin": "FR0010397232"
-    },
-    {
       "key": "ALNT:USD",
       "name": "Allient Inc",
       "currency": "USD",
@@ -4287,18 +4143,6 @@
       "isin": null
     },
     {
-      "key": "ALODCP:EUR",
-      "name": "Omer-Decugis & Cie SACA",
-      "currency": "EUR",
-      "isin": "FR0014003T71"
-    },
-    {
-      "key": "ALOP:EUR",
-      "name": "Alstom SA",
-      "currency": "EUR",
-      "isin": "FR0010220475"
-    },
-    {
       "key": "ALOV:USD",
       "name": "Aldabra 4 Liquidity Opportunity Vehicle Inc",
       "currency": "USD",
@@ -4315,12 +4159,6 @@
       "name": "Alps Group Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "ALPULP:EUR",
-      "name": "Pullup Entertainment",
-      "currency": "EUR",
-      "isin": "FR0012419307"
     },
     {
       "key": "ALPX:USD",
@@ -4353,18 +4191,6 @@
       "isin": null
     },
     {
-      "key": "ALSEMP:EUR",
-      "name": "Semco Technologies SAS",
-      "currency": "EUR",
-      "isin": "FR0014010H01"
-    },
-    {
-      "key": "ALSENP:EUR",
-      "name": "Sensorion SA",
-      "currency": "EUR",
-      "isin": "FR0012596468"
-    },
-    {
       "key": "ALSN:USD",
       "name": "Allison Transmission Holdings Inc",
       "currency": "USD",
@@ -4381,12 +4207,6 @@
       "name": "Ace Liberty & Stone PLC",
       "currency": "GBP",
       "isin": "GB00BF01VL55"
-    },
-    {
-      "key": "ALSTIP:EUR",
-      "name": "STIF SA",
-      "currency": "EUR",
-      "isin": "FR001400MDW2"
     },
     {
       "key": "ALT:GBP",
@@ -4407,24 +4227,6 @@
       "isin": null
     },
     {
-      "key": "ALTAIP:EUR",
-      "name": "LightOn SAS",
-      "currency": "EUR",
-      "isin": "FR0013230950"
-    },
-    {
-      "key": "ALTAP:EUR",
-      "name": "Altarea SCA",
-      "currency": "EUR",
-      "isin": "FR0000033219"
-    },
-    {
-      "key": "ALTHXP:EUR",
-      "name": "THX Pharma SACA",
-      "currency": "EUR",
-      "isin": "FR0013286259"
-    },
-    {
       "key": "ALTI:USD",
       "name": "AlTi Global Inc",
       "currency": "USD",
@@ -4443,12 +4245,6 @@
       "isin": null
     },
     {
-      "key": "ALTRU:EUR",
-      "name": "Altri SGPS SA",
-      "currency": "EUR",
-      "isin": "PTALT0AE0002"
-    },
-    {
       "key": "ALU:GBP",
       "name": "Alumasc Group PLC",
       "currency": "GBP",
@@ -4459,12 +4255,6 @@
       "name": "Alussa Energy Acquisition Corp II",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "ALUNIP:EUR",
-      "name": "Unify Group",
-      "currency": "EUR",
-      "isin": "FR0010820274"
     },
     {
       "key": "ALV:CAD",
@@ -4479,22 +4269,10 @@
       "isin": null
     },
     {
-      "key": "ALVALP:EUR",
-      "name": "Valbiotis SA",
-      "currency": "EUR",
-      "isin": "FR0013254851"
-    },
-    {
       "key": "ALVD:EUR",
       "name": "Allianz SE",
       "currency": "EUR",
       "isin": "DE0008404005"
-    },
-    {
-      "key": "ALVDMP:EUR",
-      "name": "Voyageurs du Monde",
-      "currency": "EUR",
-      "isin": "FR0004045847"
     },
     {
       "key": "ALVO:USD",
@@ -4749,12 +4527,6 @@
       "isin": null
     },
     {
-      "key": "AMP:EUR",
-      "name": "Dassault Aviation SA",
-      "currency": "EUR",
-      "isin": "FR0014004L86"
-    },
-    {
       "key": "AMP:USD",
       "name": "Ameriprise Financial Inc",
       "currency": "USD",
@@ -4903,12 +4675,6 @@
       "name": "Aemetis Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "AMUNP:EUR",
-      "name": "Amundi SA",
-      "currency": "EUR",
-      "isin": "FR0004125920"
     },
     {
       "key": "AMV0D:EUR",
@@ -5557,12 +5323,6 @@
       "name": "Aclara Resources Inc",
       "currency": "CAD",
       "isin": null
-    },
-    {
-      "key": "ARAMIP:EUR",
-      "name": "Aramis Group SAS",
-      "currency": "EUR",
-      "isin": "FR0014003U94"
     },
     {
       "key": "ARAY:USD",
@@ -6327,22 +6087,10 @@
       "isin": null
     },
     {
-      "key": "ATEMEP:EUR",
-      "name": "ATEME SA",
-      "currency": "EUR",
-      "isin": "FR0011992700"
-    },
-    {
       "key": "ATEN:USD",
       "name": "A10 Networks Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "ATEP:EUR",
-      "name": "Alten SA",
-      "currency": "EUR",
-      "isin": "FR0000071946"
     },
     {
       "key": "ATER:USD",
@@ -6625,12 +6373,6 @@
       "name": "Auburn National Bancorporation Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "AUBP:EUR",
-      "name": "Aubay",
-      "currency": "EUR",
-      "isin": "FR0000063737"
     },
     {
       "key": "AUC:USD",
@@ -7911,12 +7653,6 @@
       "isin": null
     },
     {
-      "key": "BCPU:EUR",
-      "name": "Banco Comercial Portugues SA",
-      "currency": "EUR",
-      "isin": "PTBCP0AM0015"
-    },
-    {
       "key": "BCRX:USD",
       "name": "BioCryst Pharmaceuticals Inc",
       "currency": "USD",
@@ -8167,12 +7903,6 @@
       "name": "The Beneficient Company Group LP",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "BENP:EUR",
-      "name": "Beneteau SACA",
-      "currency": "EUR",
-      "isin": "FR0000035164"
     },
     {
       "key": "BEP:USD",
@@ -8655,12 +8385,6 @@
       "isin": "GB0000332667"
     },
     {
-      "key": "BIMP:EUR",
-      "name": "BioMerieux",
-      "currency": "EUR",
-      "isin": "FR0013280286"
-    },
-    {
       "key": "BIO:USD",
       "name": "Bio-Rad Laboratories Inc",
       "currency": "USD",
@@ -8929,12 +8653,6 @@
       "name": "Bausch & Lomb Corp",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "BLCP:EUR",
-      "name": "Bastide le Confort Medical",
-      "currency": "EUR",
-      "isin": "FR0000035370"
     },
     {
       "key": "BLDP:CAD",
@@ -9309,18 +9027,6 @@
       "isin": "NO0010379266"
     },
     {
-      "key": "BNP:EUR",
-      "name": "Danone SA",
-      "currency": "EUR",
-      "isin": "FR0000120644"
-    },
-    {
-      "key": "BNPP:EUR",
-      "name": "BNP Paribas SA",
-      "currency": "EUR",
-      "isin": "FR0000131104"
-    },
-    {
       "key": "BNR:USD",
       "name": "Burning Rock Biotech Ltd",
       "currency": "USD",
@@ -9447,12 +9153,6 @@
       "isin": null
     },
     {
-      "key": "BOLP:EUR",
-      "name": "Bollore SE",
-      "currency": "EUR",
-      "isin": "FR0000039299"
-    },
-    {
       "key": "BOLS:SEK",
       "name": "Boliden AB",
       "currency": "SEK",
@@ -9463,12 +9163,6 @@
       "name": "Bonava AB",
       "currency": "SEK",
       "isin": "SE0008091581"
-    },
-    {
-      "key": "BONE:CAD",
-      "name": "Boron One Holdings Inc",
-      "currency": "CAD",
-      "isin": null
     },
     {
       "key": "BONEXS:SEK",
@@ -10053,12 +9747,6 @@
       "isin": "GB0005001796"
     },
     {
-      "key": "BSDP:EUR",
-      "name": "Bourse Direct SA",
-      "currency": "EUR",
-      "isin": "FR0000074254"
-    },
-    {
       "key": "BSEM:USD",
       "name": "Biostem Technologies Inc",
       "currency": "USD",
@@ -10435,12 +10123,6 @@
       "name": "BV Financial Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "BVIP:EUR",
-      "name": "Bureau Veritas SA",
-      "currency": "EUR",
-      "isin": "FR0006174348"
     },
     {
       "key": "BVN:USD",
@@ -10845,12 +10527,6 @@
       "isin": "ES0121975009"
     },
     {
-      "key": "CAFP:EUR",
-      "name": "Caisse Regionale de Credit Agricole Mutuel de Paris et d'Ile-de-France",
-      "currency": "EUR",
-      "isin": "FR0000045528"
-    },
-    {
       "key": "CAG:USD",
       "name": "ConAgra Brands Inc",
       "currency": "USD",
@@ -11001,12 +10677,6 @@
       "isin": null
     },
     {
-      "key": "CAP:EUR",
-      "name": "Carrefour SA",
-      "currency": "EUR",
-      "isin": "FR0000120172"
-    },
-    {
       "key": "CAPD:GBP",
       "name": "Capital Ltd",
       "currency": "GBP",
@@ -11029,12 +10699,6 @@
       "name": "Cayson Acquisition Corp",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "CAPP:EUR",
-      "name": "Capgemini SE",
-      "currency": "EUR",
-      "isin": "FR0000125338"
     },
     {
       "key": "CAPR:USD",
@@ -11119,12 +10783,6 @@
       "name": "Carlsberg AS",
       "currency": "DKK",
       "isin": "DK0010181759"
-    },
-    {
-      "key": "CARMP:EUR",
-      "name": "Carmila SA",
-      "currency": "EUR",
-      "isin": "FR0010828137"
     },
     {
       "key": "CARR:USD",
@@ -11377,12 +11035,6 @@
       "name": "Cboe Global Markets Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "CBOTP:EUR",
-      "name": "CBo Territoria",
-      "currency": "EUR",
-      "isin": "FR0010193979"
     },
     {
       "key": "CBOX:GBP",
@@ -11649,12 +11301,6 @@
       "isin": null
     },
     {
-      "key": "CCNP:EUR",
-      "name": "Caisse Regionale de Credit Agricole Mutuel de Normandie-Seine",
-      "currency": "EUR",
-      "isin": "FR0000044364"
-    },
-    {
       "key": "CCO:CAD",
       "name": "Cameco Corp",
       "currency": "CAD",
@@ -11719,12 +11365,6 @@
       "name": "Canuc Resources Corporation",
       "currency": "CAD",
       "isin": null
-    },
-    {
-      "key": "CDAP:EUR",
-      "name": "Cie des Alpes",
-      "currency": "EUR",
-      "isin": "FR0000053324"
     },
     {
       "key": "CDB:CAD",
@@ -11929,12 +11569,6 @@
       "name": "Cenergy Holdings SA",
       "currency": "EUR",
       "isin": "BE0974303357"
-    },
-    {
-      "key": "CENP:EUR",
-      "name": "Groupe Crit SA",
-      "currency": "EUR",
-      "isin": "FR0000036675"
     },
     {
       "key": "CENT:USD",
@@ -13593,12 +13227,6 @@
       "isin": null
     },
     {
-      "key": "COHP:EUR",
-      "name": "Coheris SA",
-      "currency": "EUR",
-      "isin": "FR0004031763"
-    },
-    {
       "key": "COHR:USD",
       "name": "Coherent Corp",
       "currency": "USD",
@@ -13797,12 +13425,6 @@
       "isin": null
     },
     {
-      "key": "CORU:EUR",
-      "name": "Corticeira Amorim SGPS SA",
-      "currency": "EUR",
-      "isin": "PTCOR0AE0006"
-    },
-    {
       "key": "COSA:CAD",
       "name": "Cosa Resources Corp",
       "currency": "CAD",
@@ -13861,12 +13483,6 @@
       "name": "Covivio Hotels SACA",
       "currency": "EUR",
       "isin": "FR0000060303"
-    },
-    {
-      "key": "COVP:EUR",
-      "name": "Covivio SA/France",
-      "currency": "EUR",
-      "isin": "FR0000064578"
     },
     {
       "key": "COXGE:EUR",
@@ -14529,12 +14145,6 @@
       "isin": "GB00B00FPT80"
     },
     {
-      "key": "CSP:EUR",
-      "name": "AXA SA",
-      "currency": "EUR",
-      "isin": "FR0000120628"
-    },
-    {
       "key": "CSPI:USD",
       "name": "CSP Inc",
       "currency": "USD",
@@ -14839,12 +14449,6 @@
       "name": "CTT Systems AB",
       "currency": "SEK",
       "isin": "SE0000418923"
-    },
-    {
-      "key": "CTTU:EUR",
-      "name": "CTT-Correios de Portugal SA",
-      "currency": "EUR",
-      "isin": "PTCTT0AM0001"
     },
     {
       "key": "CTUK:GBP",
@@ -15567,12 +15171,6 @@
       "isin": null
     },
     {
-      "key": "DBGP:EUR",
-      "name": "Derichebourg SA",
-      "currency": "EUR",
-      "isin": "FR0000053381"
-    },
-    {
       "key": "DBI:USD",
       "name": "Designer Brands Inc",
       "currency": "USD",
@@ -15595,12 +15193,6 @@
       "name": "Dbox Technologies Inc",
       "currency": "CAD",
       "isin": null
-    },
-    {
-      "key": "DBVP:EUR",
-      "name": "DBV Technologies SA",
-      "currency": "EUR",
-      "isin": "FR0010417345"
     },
     {
       "key": "DBVT:USD",
@@ -15805,12 +15397,6 @@
       "name": "Dedicare AB",
       "currency": "SEK",
       "isin": "SE0003909282"
-    },
-    {
-      "key": "DEEZRP:EUR",
-      "name": "Deezer SA",
-      "currency": "EUR",
-      "isin": "FR001400AYG6"
     },
     {
       "key": "DEF:CAD",
@@ -16173,12 +15759,6 @@
       "isin": null
     },
     {
-      "key": "DIMP:EUR",
-      "name": "Sartorius Stedim Biotech",
-      "currency": "EUR",
-      "isin": "FR0013154002"
-    },
-    {
       "key": "DIN:USD",
       "name": "Dine Brands Global Inc",
       "currency": "USD",
@@ -16261,12 +15841,6 @@
       "name": "DKSH Holding AG",
       "currency": "CHF",
       "isin": "CH0126673539"
-    },
-    {
-      "key": "DKUPLP:EUR",
-      "name": "Dekuple",
-      "currency": "EUR",
-      "isin": "FR0000062978"
     },
     {
       "key": "DLB:USD",
@@ -16929,12 +16503,6 @@
       "isin": null
     },
     {
-      "key": "DSYP:EUR",
-      "name": "Dassault Systemes SE",
-      "currency": "EUR",
-      "isin": "FR0014003TT8"
-    },
-    {
       "key": "DT:USD",
       "name": "Dynatrace Inc",
       "currency": "USD",
@@ -17247,12 +16815,6 @@
       "isin": null
     },
     {
-      "key": "EAPIP:EUR",
-      "name": "Euroapi SA",
-      "currency": "EUR",
-      "isin": "FR0014008VX5"
-    },
-    {
       "key": "EARN:GBP",
       "name": "EARNZ PLC",
       "currency": "GBP",
@@ -17463,12 +17025,6 @@
       "isin": null
     },
     {
-      "key": "ECP:EUR",
-      "name": "Totalenergies EP Gabon",
-      "currency": "EUR",
-      "isin": "GA0000121459"
-    },
-    {
       "key": "ECP:GBP",
       "name": "Eight Capital Partners PLC",
       "currency": "GBP",
@@ -17527,12 +17083,6 @@
       "name": "Eden Biosolutions PLC",
       "currency": "GBP",
       "isin": "GB0001646941"
-    },
-    {
-      "key": "EDENP:EUR",
-      "name": "Edenred SE",
-      "currency": "EUR",
-      "isin": "FR0010908533"
     },
     {
       "key": "EDG:CAD",
@@ -17799,12 +17349,6 @@
       "isin": "IT0005527616"
     },
     {
-      "key": "EGLU:EUR",
-      "name": "Mota-Engil SGPS SA",
-      "currency": "EUR",
-      "isin": "PTMEN0AE0005"
-    },
-    {
       "key": "EGO:USD",
       "name": "Eldorado Gold Corp",
       "currency": "USD",
@@ -17913,12 +17457,6 @@
       "isin": "GB0031509804"
     },
     {
-      "key": "EKIP:EUR",
-      "name": "Ekinops SAS",
-      "currency": "EUR",
-      "isin": "FR0011466069"
-    },
-    {
       "key": "EKOPB:EUR",
       "name": "Ekopak NV",
       "currency": "EUR",
@@ -18015,12 +17553,6 @@
       "isin": null
     },
     {
-      "key": "ELECP:EUR",
-      "name": "Electricite de Strasbourg SA",
-      "currency": "EUR",
-      "isin": "FR0000031023"
-    },
-    {
       "key": "ELEE:EUR",
       "name": "Endesa SA",
       "currency": "EUR",
@@ -18057,22 +17589,10 @@
       "isin": "BE0003822393"
     },
     {
-      "key": "ELIORP:EUR",
-      "name": "Elior Group SA",
-      "currency": "EUR",
-      "isin": "FR0011950732"
-    },
-    {
       "key": "ELISAH:EUR",
       "name": "Elisa Oyj",
       "currency": "EUR",
       "isin": "FI0009007884"
-    },
-    {
-      "key": "ELISP:EUR",
-      "name": "Elis SA",
-      "currency": "EUR",
-      "isin": "FR0012435121"
     },
     {
       "key": "ELIX:GBP",
@@ -18127,12 +17647,6 @@
       "name": "Elopak ASA",
       "currency": "NOK",
       "isin": "NO0011002586"
-    },
-    {
-      "key": "ELP:EUR",
-      "name": "EssilorLuxottica SA",
-      "currency": "EUR",
-      "isin": "FR0000121667"
     },
     {
       "key": "ELPC:USD",
@@ -18475,12 +17989,6 @@
       "name": "Enghouse Systems Limited",
       "currency": "CAD",
       "isin": null
-    },
-    {
-      "key": "ENGIP:EUR",
-      "name": "Engie SA",
-      "currency": "EUR",
-      "isin": "FR0010208488"
     },
     {
       "key": "ENGN:USD",
@@ -18885,12 +18393,6 @@
       "isin": null
     },
     {
-      "key": "EQSP:EUR",
-      "name": "Equasens",
-      "currency": "EUR",
-      "isin": "FR0012882389"
-    },
-    {
       "key": "EQT:USD",
       "name": "EQT Corp",
       "currency": "USD",
@@ -18937,12 +18439,6 @@
       "name": "Equinox Gold Corp",
       "currency": "USD",
       "isin": "CA29446Y5020"
-    },
-    {
-      "key": "ERAP:EUR",
-      "name": "Eramet SA",
-      "currency": "EUR",
-      "isin": "FR0000131757"
     },
     {
       "key": "ERAS:USD",
@@ -19365,12 +18861,6 @@
       "isin": null
     },
     {
-      "key": "EVEZ:CHF",
-      "name": "EvoNext Holdings SA",
-      "currency": "CHF",
-      "isin": "CH1262055788"
-    },
-    {
       "key": "EVGN:CAD",
       "name": "Evergen Infrastructure Corp",
       "currency": "CAD",
@@ -19573,18 +19063,6 @@
       "name": "Exel Composites Oyj",
       "currency": "EUR",
       "isin": "FI4000602172"
-    },
-    {
-      "key": "EXENSP:EUR",
-      "name": "Exosens SACA",
-      "currency": "EUR",
-      "isin": "FR001400Q9V2"
-    },
-    {
-      "key": "EXEP:EUR",
-      "name": "Exel Industries SA",
-      "currency": "EUR",
-      "isin": "FR0004527638"
     },
     {
       "key": "EXFY:USD",
@@ -20079,12 +19557,6 @@
       "isin": null
     },
     {
-      "key": "FDEP:EUR",
-      "name": "La Francaise De L'energie SACA",
-      "currency": "EUR",
-      "isin": "FR0013030152"
-    },
-    {
       "key": "FDEV:GBP",
       "name": "Frontier Developments PLC",
       "currency": "GBP",
@@ -20095,12 +19567,6 @@
       "name": "First Digital Acquisition Corp Ltd",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "FDJUP:EUR",
-      "name": "FDJ UNITED",
-      "currency": "EUR",
-      "isin": "FR0013451333"
     },
     {
       "key": "FDM:GBP",
@@ -20365,12 +19831,6 @@
       "name": "F&G Annuities & Life Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "FGAP:EUR",
-      "name": "FIGEAC-AERO",
-      "currency": "EUR",
-      "isin": "FR0011665280"
     },
     {
       "key": "FGBI:USD",
@@ -20901,12 +20361,6 @@
       "isin": null
     },
     {
-      "key": "FMONCP:EUR",
-      "name": "Financiere Moncey",
-      "currency": "EUR",
-      "isin": "FR001400SU99"
-    },
-    {
       "key": "FMS:CAD",
       "name": "Focus Graphite Inc",
       "currency": "CAD",
@@ -20935,12 +20389,6 @@
       "name": "Fabrinet",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "FNACP:EUR",
-      "name": "Fnac Darty SA",
-      "currency": "EUR",
-      "isin": "FR0011476928"
     },
     {
       "key": "FNB:USD",
@@ -21379,12 +20827,6 @@
       "name": "Frontline PLC",
       "currency": "NOK",
       "isin": null
-    },
-    {
-      "key": "FRP:EUR",
-      "name": "Valeo SE",
-      "currency": "EUR",
-      "isin": "FR0013176526"
     },
     {
       "key": "FRP:GBP",
@@ -22077,12 +21519,6 @@
       "isin": "CH0360674466"
     },
     {
-      "key": "GALPU:EUR",
-      "name": "Galp Energia SGPS SA",
-      "currency": "EUR",
-      "isin": "PTGAL0AM0009"
-    },
-    {
       "key": "GALT:USD",
       "name": "Galectin Therapeutics Inc",
       "currency": "USD",
@@ -22225,12 +21661,6 @@
       "name": "Bmtc Group Inc",
       "currency": "CAD",
       "isin": null
-    },
-    {
-      "key": "GBTP:EUR",
-      "name": "Guerbet",
-      "currency": "EUR",
-      "isin": "FR0000032526"
     },
     {
       "key": "GCBC:USD",
@@ -22597,12 +22027,6 @@
       "name": "Georgina Energy PLC",
       "currency": "GBP",
       "isin": "GB00BSMN5L80"
-    },
-    {
-      "key": "GFCP:EUR",
-      "name": "Gecina SA",
-      "currency": "EUR",
-      "isin": "FR0010040865"
     },
     {
       "key": "GFF:USD",
@@ -23049,18 +22473,6 @@
       "isin": "JE00B4T3BW64"
     },
     {
-      "key": "GLEP:EUR",
-      "name": "Societe Generale SA",
-      "currency": "EUR",
-      "isin": "FR0000130809"
-    },
-    {
-      "key": "GLINTU:EUR",
-      "name": "Glint Global SA",
-      "currency": "EUR",
-      "isin": "PTPAD0AM0007"
-    },
-    {
       "key": "GLJD:EUR",
       "name": "GRENKE AG",
       "currency": "EUR",
@@ -23101,12 +22513,6 @@
       "name": "Gloo Holdings Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "GLOP:EUR",
-      "name": "GL Events SACA",
-      "currency": "EUR",
-      "isin": "FR0000066672"
     },
     {
       "key": "GLP:USD",
@@ -23287,12 +22693,6 @@
       "name": "Genie Energy Ltd",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "GNFTP:EUR",
-      "name": "Genfit SA",
-      "currency": "EUR",
-      "isin": "FR0004163111"
     },
     {
       "key": "GNK:USD",
@@ -23497,12 +22897,6 @@
       "name": "Great Portland Estates PLC",
       "currency": "GBP",
       "isin": "GB00BF5H9P87"
-    },
-    {
-      "key": "GPEP:EUR",
-      "name": "GPE Groupe Pizzorno",
-      "currency": "EUR",
-      "isin": "FR0010214064"
     },
     {
       "key": "GPG:CAD",
@@ -24123,12 +23517,6 @@
       "isin": null
     },
     {
-      "key": "GTTP:EUR",
-      "name": "Gaztransport Et Technigaz SA",
-      "currency": "EUR",
-      "isin": "FR0011726835"
-    },
-    {
       "key": "GTX:USD",
       "name": "Garrett Motion Inc",
       "currency": "USD",
@@ -24163,12 +23551,6 @@
       "name": "Gulf & Pacific Equities Corp.",
       "currency": "CAD",
       "isin": null
-    },
-    {
-      "key": "GUIP:EUR",
-      "name": "Guillemot Corp",
-      "currency": "EUR",
-      "isin": "FR0000066722"
     },
     {
       "key": "GUN:CAD",
@@ -24241,12 +23623,6 @@
       "name": "Galway Metals Inc",
       "currency": "CAD",
       "isin": null
-    },
-    {
-      "key": "GWMO:GBP",
-      "name": "Great Western Mining Corp PLC",
-      "currency": "GBP",
-      "isin": "IE000T78CHJ8"
     },
     {
       "key": "GWO:CAD",
@@ -24699,12 +24075,6 @@
       "isin": null
     },
     {
-      "key": "HCOP:EUR",
-      "name": "HighCo",
-      "currency": "EUR",
-      "isin": "FR0000054231"
-    },
-    {
       "key": "HCSG:USD",
       "name": "Healthcare Services Group Inc",
       "currency": "USD",
@@ -24733,12 +24103,6 @@
       "name": "Heidelberger Druckmaschinen AG",
       "currency": "EUR",
       "isin": "DE0007314007"
-    },
-    {
-      "key": "HDFP:EUR",
-      "name": "Hydrogene de France SACA",
-      "currency": "EUR",
-      "isin": "FR0014003VY4"
     },
     {
       "key": "HDID:EUR",
@@ -25525,12 +24889,6 @@
       "name": "Robinhood Markets Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "HOP:EUR",
-      "name": "Thales SA",
-      "currency": "EUR",
-      "isin": "FR0000121329"
     },
     {
       "key": "HOPE:USD",
@@ -26373,12 +25731,6 @@
       "isin": "GB00BYXJC278"
     },
     {
-      "key": "IBSU:EUR",
-      "name": "Ibersol SGPS SA",
-      "currency": "EUR",
-      "isin": "PTIBS0AM0008"
-    },
-    {
       "key": "IBT:GBP",
       "name": "International Biotechnology Trust PLC",
       "currency": "GBP",
@@ -26389,12 +25741,6 @@
       "name": "Ibotta Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "ICADP:EUR",
-      "name": "ICADE",
-      "currency": "EUR",
-      "isin": "FR0000035081"
     },
     {
       "key": "ICCC:USD",
@@ -26545,12 +25891,6 @@
       "name": "IDI SCA",
       "currency": "EUR",
       "isin": "FR0000051393"
-    },
-    {
-      "key": "IDLP:EUR",
-      "name": "ID Logistics Group SACA",
-      "currency": "EUR",
-      "isin": "FR0010929125"
     },
     {
       "key": "IDN:USD",
@@ -26825,12 +26165,6 @@
     {
       "key": "IHS:USD",
       "name": "IHS Holding Ltd",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "IHT:USD",
-      "name": "Innsuites Hospitality Trust",
       "currency": "USD",
       "isin": null
     },
@@ -27205,12 +26539,6 @@
       "name": "Indexa Capital Group SA",
       "currency": "EUR",
       "isin": "ES0105702007"
-    },
-    {
-      "key": "INEAP:EUR",
-      "name": "Fonciere INEA",
-      "currency": "EUR",
-      "isin": "FR0010341032"
     },
     {
       "key": "INF:GBP",
@@ -27693,12 +27021,6 @@
       "isin": null
     },
     {
-      "key": "IPNP:EUR",
-      "name": "Ipsen SA",
-      "currency": "EUR",
-      "isin": "FR0010259150"
-    },
-    {
       "key": "IPO:CAD",
       "name": "Inplay Oil Corp",
       "currency": "CAD",
@@ -27715,12 +27037,6 @@
       "name": "Century Therapeutics Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "IPSP:EUR",
-      "name": "IPSOS SA",
-      "currency": "EUR",
-      "isin": "FR0000073298"
     },
     {
       "key": "IPT:CAD",
@@ -28005,12 +27321,6 @@
       "isin": "IT0005253205"
     },
     {
-      "key": "ITOC:USD",
-      "name": "iTonic Holdings Ltd",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "ITPP:EUR",
       "name": "Interparfums SA",
       "currency": "EUR",
@@ -28105,12 +27415,6 @@
       "name": "Ives Ultra AI Opportunities Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "IVAP:EUR",
-      "name": "Inventiva SACA",
-      "currency": "EUR",
-      "isin": "FR0013233012"
     },
     {
       "key": "IVGM:EUR",
@@ -28345,12 +27649,6 @@
       "name": "Johnson Controls International PLC",
       "currency": "USD",
       "isin": "IE00BY7QL619"
-    },
-    {
-      "key": "JCQP:EUR",
-      "name": "Jacquet Metals SACA",
-      "currency": "EUR",
-      "isin": "FR0000033904"
     },
     {
       "key": "JD:USD",
@@ -28605,12 +27903,6 @@
       "isin": null
     },
     {
-      "key": "JMTU:EUR",
-      "name": "Jeronimo Martins SGPS SA",
-      "currency": "EUR",
-      "isin": "PTJMT0AE0001"
-    },
-    {
       "key": "JNEO:GBP",
       "name": "Journeo PLC",
       "currency": "GBP",
@@ -28807,12 +28099,6 @@
       "name": "JZ Capital Partners Ltd",
       "currency": "GBP",
       "isin": "GG00BPNZ7G17"
-    },
-    {
-      "key": "JZR:CAD",
-      "name": "JZR Gold Inc",
-      "currency": "CAD",
-      "isin": null
     },
     {
       "key": "JZXN:USD",
@@ -29173,12 +28459,6 @@
       "name": "Korea Electric Power Corp",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "KERP:EUR",
-      "name": "Kering SA",
-      "currency": "EUR",
-      "isin": "FR0000121485"
     },
     {
       "key": "KESKBH:EUR",
@@ -29713,12 +28993,6 @@
       "name": "Coca-Cola Femsa SAB de CV",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "KOFP:EUR",
-      "name": "Kaufman & Broad SA",
-      "currency": "EUR",
-      "isin": "FR0004007813"
     },
     {
       "key": "KOGO:NOK",
@@ -30387,12 +29661,6 @@
       "isin": null
     },
     {
-      "key": "LBIRDP:EUR",
-      "name": "Lumibird",
-      "currency": "EUR",
-      "isin": "FR0000038242"
-    },
-    {
       "key": "LBNK:CAD",
       "name": "Lithiumbank Resources Corp",
       "currency": "CAD",
@@ -31017,12 +30285,6 @@
       "isin": null
     },
     {
-      "key": "LIP:EUR",
-      "name": "Klepierre SA",
-      "currency": "EUR",
-      "isin": "FR0000121964"
-    },
-    {
       "key": "LITB:USD",
       "name": "LightInTheBox Holding Co Ltd",
       "currency": "USD",
@@ -31209,12 +30471,6 @@
       "isin": null
     },
     {
-      "key": "LNAP:EUR",
-      "name": "LNA Sante SA",
-      "currency": "EUR",
-      "isin": "FR0004170017"
-    },
-    {
       "key": "LNC:USD",
       "name": "Lincoln National Corp",
       "currency": "USD",
@@ -31297,12 +30553,6 @@
       "name": "Live Oak Bancshares Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "LOCALP:EUR",
-      "name": "Solocal Group SA",
-      "currency": "EUR",
-      "isin": "FR001400SA10"
     },
     {
       "key": "LOCL:USD",
@@ -31393,12 +30643,6 @@
       "name": "Lotus Technology Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "LOUPP:EUR",
-      "name": "Societe LDC SADIR",
-      "currency": "EUR",
-      "isin": "FR001400SF56"
     },
     {
       "key": "LOVE:CAD",
@@ -31551,12 +30795,6 @@
       "isin": null
     },
     {
-      "key": "LRP:EUR",
-      "name": "Legrand SA",
-      "currency": "EUR",
-      "isin": "FR0010307819"
-    },
-    {
       "key": "LSAA:USD",
       "name": "Life Settlement Assets PLC",
       "currency": "USD",
@@ -31651,12 +30889,6 @@
       "name": "Landstar System Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "LTAP:EUR",
-      "name": "Altamir",
-      "currency": "EUR",
-      "isin": "FR0000053837"
     },
     {
       "key": "LTBR:USD",
@@ -32301,12 +31533,6 @@
       "isin": null
     },
     {
-      "key": "MAUP:EUR",
-      "name": "Etablissements Maurel et Prom SA",
-      "currency": "EUR",
-      "isin": "FR0000051070"
-    },
-    {
       "key": "MAV4:GBP",
       "name": "Maven Income & Growth VCT4 PLC",
       "currency": "GBP",
@@ -32413,12 +31639,6 @@
       "name": "Mercantile Bank Corp",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "MBWSP:EUR",
-      "name": "Marie Brizard Wine & Spirits SA",
-      "currency": "EUR",
-      "isin": "FR0000060873"
     },
     {
       "key": "MBX:CAD",
@@ -32583,12 +31803,6 @@
       "isin": "SE0009778848"
     },
     {
-      "key": "MCP:EUR",
-      "name": "LVMH Moet Hennessy Louis Vuitton SE",
-      "currency": "EUR",
-      "isin": "FR0000121014"
-    },
-    {
       "key": "MCRB:USD",
       "name": "Seres Therapeutics Inc",
       "currency": "USD",
@@ -32685,12 +31899,6 @@
       "isin": null
     },
     {
-      "key": "MDMP:EUR",
-      "name": "Maisons du Monde SA",
-      "currency": "EUR",
-      "isin": "FR0013153541"
-    },
-    {
       "key": "MDNA:CAD",
       "name": "Medicenna Therapeutics Corp",
       "currency": "CAD",
@@ -32751,12 +31959,6 @@
       "isin": null
     },
     {
-      "key": "MEDCLP:EUR",
-      "name": "Medincell SA",
-      "currency": "EUR",
-      "isin": "FR0004065605"
-    },
-    {
       "key": "MEDD:EUR",
       "name": "Mediclin AG",
       "currency": "EUR",
@@ -32785,12 +31987,6 @@
       "name": "Medartis Holding AG",
       "currency": "CHF",
       "isin": "CH0386200239"
-    },
-    {
-      "key": "MEGL:USD",
-      "name": "Magic Empire Global Ltd",
-      "currency": "USD",
-      "isin": null
     },
     {
       "key": "MEGP:GBP",
@@ -32841,12 +32037,6 @@
       "isin": null
     },
     {
-      "key": "MEMSP:EUR",
-      "name": "Memscap SA",
-      "currency": "EUR",
-      "isin": "FR0010298620"
-    },
-    {
       "key": "MENE:CAD",
       "name": "Mene Inc",
       "currency": "CAD",
@@ -32887,12 +32077,6 @@
       "name": "Mercia Asset Management PLC",
       "currency": "GBP",
       "isin": "GB00BSL71W47"
-    },
-    {
-      "key": "MERYP:EUR",
-      "name": "Mercialys SA",
-      "currency": "EUR",
-      "isin": "FR0010241638"
     },
     {
       "key": "MESH:USD",
@@ -33537,12 +32721,6 @@
       "isin": null
     },
     {
-      "key": "MLP:EUR",
-      "name": "Cie Generale des Etablissements Michelin SCA",
-      "currency": "EUR",
-      "isin": "FR001400AJ45"
-    },
-    {
       "key": "MLP:USD",
       "name": "Maui Land & Pineapple Co Inc",
       "currency": "USD",
@@ -33589,12 +32767,6 @@
       "name": "Mixed Martial Arts Group Ltd",
       "currency": "USD",
       "isin": "AU0000319329"
-    },
-    {
-      "key": "MMBP:EUR",
-      "name": "Lagardere SA",
-      "currency": "EUR",
-      "isin": "FR0000130213"
     },
     {
       "key": "MMED:USD",
@@ -33661,12 +32833,6 @@
       "name": "Merit Medical Systems Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "MMTP:EUR",
-      "name": "Metropole Television SA",
-      "currency": "EUR",
-      "isin": "FR0000053225"
     },
     {
       "key": "MMTX:USD",
@@ -34273,12 +33439,6 @@
       "name": "Murano Global Investments PLC",
       "currency": "USD",
       "isin": "JE00BQ7X4L23"
-    },
-    {
-      "key": "MRNP:EUR",
-      "name": "Mersen SA",
-      "currency": "EUR",
-      "isin": "FR0000039620"
     },
     {
       "key": "MRO:GBP",
@@ -35169,12 +34329,6 @@
       "isin": "FI4000330972"
     },
     {
-      "key": "NANOP:EUR",
-      "name": "Nanobiotix SA",
-      "currency": "EUR",
-      "isin": "FR0011341205"
-    },
-    {
       "key": "NAPAO:NOK",
       "name": "Napatech A/S",
       "currency": "NOK",
@@ -35275,12 +34429,6 @@
       "name": "NioCorp Developments Ltd",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "NBAU:EUR",
-      "name": "Novabase SGPS SA",
-      "currency": "EUR",
-      "isin": "PTNBA0AM0006"
     },
     {
       "key": "NBBK:USD",
@@ -35811,12 +34959,6 @@
       "isin": "IL0012165630"
     },
     {
-      "key": "NEXP:EUR",
-      "name": "Nexans SA",
-      "currency": "EUR",
-      "isin": "FR0000044448"
-    },
-    {
       "key": "NEXT:CAD",
       "name": "Nextsource Materials Inc",
       "currency": "CAD",
@@ -36115,12 +35257,6 @@
       "name": "Terra Innovatum Global",
       "currency": "USD",
       "isin": "NL0015002Q12"
-    },
-    {
-      "key": "NKP:EUR",
-      "name": "Imerys SA",
-      "currency": "EUR",
-      "isin": "FR0000120859"
     },
     {
       "key": "NKSH:USD",
@@ -36543,12 +35679,6 @@
       "isin": "NO0010550056"
     },
     {
-      "key": "NOSU:EUR",
-      "name": "NOS SGPS SA",
-      "currency": "EUR",
-      "isin": "PTZON0AM0006"
-    },
-    {
       "key": "NOTES:SEK",
       "name": "Note AB",
       "currency": "SEK",
@@ -36741,12 +35871,6 @@
       "isin": null
     },
     {
-      "key": "NRGP:EUR",
-      "name": "NRJ Group",
-      "currency": "EUR",
-      "isin": "FR0000121691"
-    },
-    {
       "key": "NRGV:USD",
       "name": "Energy Vault Holdings Inc",
       "currency": "USD",
@@ -36763,12 +35887,6 @@
       "name": "Nurix Therapeutics Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "NROP:EUR",
-      "name": "Neurones",
-      "currency": "EUR",
-      "isin": "FR0004050250"
     },
     {
       "key": "NRP:USD",
@@ -37183,12 +36301,6 @@
       "name": "Navigator Gas PLC",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "NVGU:EUR",
-      "name": "Navigator Co SA/The",
-      "currency": "EUR",
-      "isin": "PTPTI0AM0006"
     },
     {
       "key": "NVMD:EUR",
@@ -37795,12 +36907,6 @@
       "name": "ODDITY Tech Ltd",
       "currency": "USD",
       "isin": "IL0011974909"
-    },
-    {
-      "key": "ODETP:EUR",
-      "name": "Cie de L'Odet SE",
-      "currency": "EUR",
-      "isin": "FR0000062234"
     },
     {
       "key": "ODFBO:NOK",
@@ -38487,12 +37593,6 @@
       "isin": null
     },
     {
-      "key": "OPMP:EUR",
-      "name": "Opmobility",
-      "currency": "EUR",
-      "isin": "FR0000124570"
-    },
-    {
       "key": "OPP:USD",
       "name": "RiverNorth/DoubleLine Strategic Opportunity Fund Inc",
       "currency": "USD",
@@ -38575,12 +37675,6 @@
       "name": "Ormat Technologies Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "ORAP:EUR",
-      "name": "Orange SA",
-      "currency": "EUR",
-      "isin": "FR0000133308"
     },
     {
       "key": "ORBS:USD",
@@ -38721,12 +37815,6 @@
       "isin": "IT0005713232"
     },
     {
-      "key": "ORP:EUR",
-      "name": "L'Oreal SA",
-      "currency": "EUR",
-      "isin": "FR0000120321"
-    },
-    {
       "key": "ORRF:USD",
       "name": "Orrstown Financial Services Inc",
       "currency": "USD",
@@ -38797,12 +37885,6 @@
       "name": "Octopus AIM VCT 2 PLC",
       "currency": "GBP",
       "isin": "GB00B0JQZZ80"
-    },
-    {
-      "key": "OSEP:EUR",
-      "name": "OSE Immuno",
-      "currency": "EUR",
-      "isin": "FR0012127173"
     },
     {
       "key": "OSG:USD",
@@ -38995,12 +38077,6 @@
       "name": "Ohio Valley Banc Corp",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "OVHP:EUR",
-      "name": "OVH Groupe SA",
-      "currency": "EUR",
-      "isin": "FR0014005HJ9"
     },
     {
       "key": "OVID:USD",
@@ -39375,12 +38451,6 @@
       "isin": "DK0010237643"
     },
     {
-      "key": "PARPP:EUR",
-      "name": "Groupe Partouche SA",
-      "currency": "EUR",
-      "isin": "FR0012612646"
-    },
-    {
       "key": "PARR:USD",
       "name": "Par Petroleum Corp",
       "currency": "USD",
@@ -39415,12 +38485,6 @@
       "name": "Patrick Industries Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "PATP:EUR",
-      "name": "Patrimoine et Commerce",
-      "currency": "EUR",
-      "isin": "FR0011027135"
     },
     {
       "key": "PAVM:USD",
@@ -40401,12 +39465,6 @@
       "isin": null
     },
     {
-      "key": "PIGP:EUR",
-      "name": "Haulotte Group SA",
-      "currency": "EUR",
-      "isin": "FR0000066755"
-    },
-    {
       "key": "PIHLIH:EUR",
       "name": "Pihlajalinna Oyj",
       "currency": "EUR",
@@ -40617,12 +39675,6 @@
       "isin": null
     },
     {
-      "key": "PLNWP:EUR",
-      "name": "Planisware SA",
-      "currency": "EUR",
-      "isin": "FR001400PFU4"
-    },
-    {
       "key": "PLOW:USD",
       "name": "Douglas Dynamics Inc",
       "currency": "USD",
@@ -40723,12 +39775,6 @@
       "name": "Protalix Biotherapeutics Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "PLXP:EUR",
-      "name": "Pluxee NV",
-      "currency": "EUR",
-      "isin": "NL0015001W49"
     },
     {
       "key": "PLXS:USD",
@@ -42183,12 +41229,6 @@
       "isin": null
     },
     {
-      "key": "QDTP:EUR",
-      "name": "Quadient SA",
-      "currency": "EUR",
-      "isin": "FR0000120560"
-    },
-    {
       "key": "QEC:CAD",
       "name": "Questerre Energy Corp",
       "currency": "CAD",
@@ -42729,12 +41769,6 @@
       "isin": "GB00B00K4418"
     },
     {
-      "key": "RBOP:EUR",
-      "name": "Roche Bobois SA",
-      "currency": "EUR",
-      "isin": "FR0013344173"
-    },
-    {
       "key": "RBREWC:DKK",
       "name": "Royal Unibrew A/S",
       "currency": "DKK",
@@ -42853,12 +41887,6 @@
       "name": "Riverstone Credit Opportunities Income PLC",
       "currency": "USD",
       "isin": "GB00BRBWLX34"
-    },
-    {
-      "key": "RCOP:EUR",
-      "name": "Remy Cointreau SA",
-      "currency": "EUR",
-      "isin": "FR0000130395"
     },
     {
       "key": "RCP:GBP",
@@ -43167,12 +42195,6 @@
       "isin": "NL0006144495"
     },
     {
-      "key": "RENEU:EUR",
-      "name": "REN - Redes Energeticas Nacionais SGPS SA",
-      "currency": "EUR",
-      "isin": "PTREL0AM0008"
-    },
-    {
       "key": "RENT:USD",
       "name": "Rent the Runway Inc",
       "currency": "USD",
@@ -43333,12 +42355,6 @@
       "name": "Rafael Holdings Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "RFP:EUR",
-      "name": "Eurazeo SE",
-      "currency": "EUR",
-      "isin": "FR0000121121"
     },
     {
       "key": "RFX:GBP",
@@ -43887,12 +42903,6 @@
       "isin": "IT0001402269"
     },
     {
-      "key": "RNOP:EUR",
-      "name": "Renault SA",
-      "currency": "EUR",
-      "isin": "FR0000131906"
-    },
-    {
       "key": "RNR:USD",
       "name": "RenaissanceRe Holdings Ltd",
       "currency": "USD",
@@ -44403,12 +43413,6 @@
       "isin": "GB0033360586"
     },
     {
-      "key": "RUIP:EUR",
-      "name": "Rubis SCA",
-      "currency": "EUR",
-      "isin": "FR0013269123"
-    },
-    {
       "key": "RUM:USD",
       "name": "RUM Group Inc",
       "currency": "USD",
@@ -44553,12 +43557,6 @@
       "isin": null
     },
     {
-      "key": "RXLP:EUR",
-      "name": "Rexel SA",
-      "currency": "EUR",
-      "isin": "FR0010451203"
-    },
-    {
       "key": "RXO:USD",
       "name": "RXO Inc",
       "currency": "USD",
@@ -44685,12 +43683,6 @@
       "isin": null
     },
     {
-      "key": "S30P:EUR",
-      "name": "Solutions 30 SE",
-      "currency": "EUR",
-      "isin": "FR0013379484"
-    },
-    {
       "key": "S32:GBP",
       "name": "South32 Ltd",
       "currency": "GBP",
@@ -44785,12 +43777,6 @@
       "name": "Safehold Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "SAFP:EUR",
-      "name": "Safran SA",
-      "currency": "EUR",
-      "isin": "FR0000073272"
     },
     {
       "key": "SAFT:USD",
@@ -44973,12 +43959,6 @@
       "isin": "FI4000552500"
     },
     {
-      "key": "SAMSP:EUR",
-      "name": "Samse SACA",
-      "currency": "EUR",
-      "isin": "FR0000060071"
-    },
-    {
       "key": "SAN:USD",
       "name": "Banco Santander SA",
       "currency": "USD",
@@ -45031,12 +44011,6 @@
       "name": "Sanoma Oyj",
       "currency": "EUR",
       "isin": "FI0009007694"
-    },
-    {
-      "key": "SANP:EUR",
-      "name": "Sanofi SA",
-      "currency": "EUR",
-      "isin": "FR0000120578"
     },
     {
       "key": "SAP:CAD",
@@ -45109,12 +44083,6 @@
       "name": "Savannah Energy PLC",
       "currency": "GBP",
       "isin": "GB00BP41S218"
-    },
-    {
-      "key": "SAVEP:EUR",
-      "name": "Savencia SA",
-      "currency": "EUR",
-      "isin": "FR0000120107"
     },
     {
       "key": "SAVES:SEK",
@@ -45309,12 +44277,6 @@
       "isin": null
     },
     {
-      "key": "SBTP:EUR",
-      "name": "Oeneo SA",
-      "currency": "EUR",
-      "isin": "FR0000052680"
-    },
-    {
       "key": "SBTX:GBP",
       "name": "SkinBioTherapeutics PLC",
       "currency": "GBP",
@@ -45411,12 +44373,6 @@
       "isin": "DK0010253921"
     },
     {
-      "key": "SCHPP:EUR",
-      "name": "Seche Environnement SACA",
-      "currency": "EUR",
-      "isin": "FR0000039109"
-    },
-    {
       "key": "SCHPZ:CHF",
       "name": "Schindler Holding AG",
       "currency": "CHF",
@@ -45505,12 +44461,6 @@
       "name": "Strathcona Resources Ltd",
       "currency": "CAD",
       "isin": null
-    },
-    {
-      "key": "SCRP:EUR",
-      "name": "SCOR SE",
-      "currency": "EUR",
-      "isin": "FR0010411983"
     },
     {
       "key": "SCSC:USD",
@@ -45607,12 +44557,6 @@
       "name": "Sanderson Design Group PLC",
       "currency": "GBP",
       "isin": "GB0003061511"
-    },
-    {
-      "key": "SDGP:EUR",
-      "name": "Synergie SE",
-      "currency": "EUR",
-      "isin": "FR0000032658"
     },
     {
       "key": "SDGR:USD",
@@ -45831,12 +44775,6 @@
       "isin": null
     },
     {
-      "key": "SEMU:EUR",
-      "name": "Semapa-Sociedade de Investimento e Gestao",
-      "currency": "EUR",
-      "isin": "PTSEM0AM0004"
-    },
-    {
       "key": "SEMV:EUR",
       "name": "Semperit AG Holding",
       "currency": "EUR",
@@ -45921,12 +44859,6 @@
       "isin": "IT0005283640"
     },
     {
-      "key": "SERV:CAD",
-      "name": "Elevate Service Group Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "SERV:USD",
       "name": "Serve Robotics Inc",
       "currency": "USD",
@@ -45937,12 +44869,6 @@
       "name": "SES AI Corp",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "SESGP:EUR",
-      "name": "SES SA",
-      "currency": "EUR",
-      "isin": "LU0088087324"
     },
     {
       "key": "SESM:EUR",
@@ -46081,12 +45007,6 @@
       "name": "S4 Capital PLC",
       "currency": "GBP",
       "isin": "GB00BFZZM640"
-    },
-    {
-      "key": "SFPIP:EUR",
-      "name": "Groupe SFPI",
-      "currency": "EUR",
-      "isin": "FR0004155000"
     },
     {
       "key": "SFQD:EUR",
@@ -46231,12 +45151,6 @@
       "name": "Sonoro Gold Corp",
       "currency": "CAD",
       "isin": null
-    },
-    {
-      "key": "SGOP:EUR",
-      "name": "Cie de Saint-Gobain SA",
-      "currency": "EUR",
-      "isin": "FR0000125007"
     },
     {
       "key": "SGP:USD",
@@ -47169,12 +46083,6 @@
       "isin": null
     },
     {
-      "key": "SMCPP:EUR",
-      "name": "SMCP SA",
-      "currency": "EUR",
-      "isin": "FR0013214145"
-    },
-    {
       "key": "SMCRTS:SEK",
       "name": "Smartcraft Group AB",
       "currency": "SEK",
@@ -47649,12 +46557,6 @@
       "isin": null
     },
     {
-      "key": "SOIP:EUR",
-      "name": "SOITEC",
-      "currency": "EUR",
-      "isin": "FR0013227113"
-    },
-    {
       "key": "SOLABC:DKK",
       "name": "Solar A/S",
       "currency": "DKK",
@@ -47733,12 +46635,6 @@
       "isin": null
     },
     {
-      "key": "SONU:EUR",
-      "name": "Sonae SGPS SA",
-      "currency": "EUR",
-      "isin": "PTSON0AM0001"
-    },
-    {
       "key": "SONY:USD",
       "name": "Sony Corp",
       "currency": "USD",
@@ -47755,12 +46651,6 @@
       "name": "SOPHiA GENETICS SA",
       "currency": "USD",
       "isin": "CH1125843347"
-    },
-    {
-      "key": "SOPP:EUR",
-      "name": "Sopra Steria Group",
-      "currency": "EUR",
-      "isin": "FR0000050809"
     },
     {
       "key": "SOR:USD",
@@ -47949,12 +46839,6 @@
       "isin": "GB00BNLPYF73"
     },
     {
-      "key": "SPIEP:EUR",
-      "name": "SPIE SA",
-      "currency": "EUR",
-      "isin": "FR0012757854"
-    },
-    {
       "key": "SPIR:USD",
       "name": "Spire Global Inc",
       "currency": "USD",
@@ -47977,12 +46861,6 @@
       "name": "Saipem SpA",
       "currency": "EUR",
       "isin": "IT0005495657"
-    },
-    {
-      "key": "SPN:CAD",
-      "name": "Snipp Interactive Inc",
-      "currency": "CAD",
-      "isin": null
     },
     {
       "key": "SPNT:USD",
@@ -48271,12 +47149,6 @@
       "name": "Serco Group PLC",
       "currency": "GBP",
       "isin": "GB0007973794"
-    },
-    {
-      "key": "SRPP:EUR",
-      "name": "SRP Groupe SA",
-      "currency": "EUR",
-      "isin": "FR0013006558"
     },
     {
       "key": "SRPT:USD",
@@ -48637,12 +47509,6 @@
       "name": "Streamex Corp",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "STFP:EUR",
-      "name": "Stef SA",
-      "currency": "EUR",
-      "isin": "FR0000064271"
     },
     {
       "key": "STFS:USD",
@@ -49035,12 +47901,6 @@
       "isin": "CH0038388911"
     },
     {
-      "key": "SUP:EUR",
-      "name": "Schneider Electric SE",
-      "currency": "EUR",
-      "isin": "FR0000121972"
-    },
-    {
       "key": "SUP:GBP",
       "name": "Supreme PLC",
       "currency": "GBP",
@@ -49339,12 +48199,6 @@
       "name": "Sodexo SA",
       "currency": "EUR",
       "isin": "FR0000121220"
-    },
-    {
-      "key": "SWPP:EUR",
-      "name": "Sword Group",
-      "currency": "EUR",
-      "isin": "FR0004180578"
     },
     {
       "key": "SWRD:USD",
@@ -50223,12 +49077,6 @@
       "isin": "GB0008794710"
     },
     {
-      "key": "TEPP:EUR",
-      "name": "Teleperformance SE",
-      "currency": "EUR",
-      "isin": "FR0000051807"
-    },
-    {
       "key": "TEQS:SEK",
       "name": "Teqnion AB",
       "currency": "SEK",
@@ -50323,12 +49171,6 @@
       "name": "Triumph Financial Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "TFIP:EUR",
-      "name": "Television Francaise 1 SA",
-      "currency": "EUR",
-      "isin": "FR0000054900"
     },
     {
       "key": "TFPM:CAD",
@@ -50467,12 +49309,6 @@
       "name": "Theon International PLC",
       "currency": "EUR",
       "isin": "CY0200751713"
-    },
-    {
-      "key": "THEPP:EUR",
-      "name": "Thermador Groupe",
-      "currency": "EUR",
-      "isin": "FR0013333432"
     },
     {
       "key": "THFF:USD",
@@ -50833,12 +49669,6 @@
       "name": "TKO Group Holdings Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "TKOP:EUR",
-      "name": "Tikehau Capital SCA",
-      "currency": "EUR",
-      "isin": "FR0013230612"
     },
     {
       "key": "TKR:USD",
@@ -51595,12 +50425,6 @@
       "name": "Triodos Bank NV",
       "currency": "EUR",
       "isin": "NL0010407946"
-    },
-    {
-      "key": "TRIP:EUR",
-      "name": "Trigano SA",
-      "currency": "EUR",
-      "isin": "FR0005691656"
     },
     {
       "key": "TRIP:USD",
@@ -52533,12 +51357,6 @@
       "isin": null
     },
     {
-      "key": "UBIP:EUR",
-      "name": "Ubisoft Entertainment SA",
-      "currency": "EUR",
-      "isin": "FR0000054470"
-    },
-    {
       "key": "UBLS:USD",
       "name": "United Bank Ltd",
       "currency": "USD",
@@ -53043,12 +51861,6 @@
       "isin": null
     },
     {
-      "key": "URWP:EUR",
-      "name": "Unibail-Rodamco-Westfield",
-      "currency": "EUR",
-      "isin": "FR0013326246"
-    },
-    {
       "key": "USA:CAD",
       "name": "Americas Gold And Silver Corporation",
       "currency": "CAD",
@@ -53499,12 +52311,6 @@
       "isin": "GB0009292243"
     },
     {
-      "key": "VCTP:EUR",
-      "name": "Vicat SACA",
-      "currency": "EUR",
-      "isin": "FR0000031775"
-    },
-    {
       "key": "VCTR:USD",
       "name": "Victory Capital Holdings Inc",
       "currency": "USD",
@@ -53653,12 +52459,6 @@
       "name": "Vetropack Holding AG",
       "currency": "CHF",
       "isin": "CH0530235594"
-    },
-    {
-      "key": "VETOP:EUR",
-      "name": "Vetoquinol SA",
-      "currency": "EUR",
-      "isin": "FR0004186856"
     },
     {
       "key": "VFC:USD",
@@ -53811,12 +52611,6 @@
       "isin": "ES0183746314"
     },
     {
-      "key": "VIEP:EUR",
-      "name": "Veolia Environnement SA",
-      "currency": "EUR",
-      "isin": "FR0000124141"
-    },
-    {
       "key": "VIGV:EUR",
       "name": "Vienna Insurance Group AG Wiener Versicherung Gruppe",
       "currency": "EUR",
@@ -53901,12 +52695,6 @@
       "isin": null
     },
     {
-      "key": "VIRPP:EUR",
-      "name": "Virbac SACA",
-      "currency": "EUR",
-      "isin": "FR0000031577"
-    },
-    {
       "key": "VIRT:USD",
       "name": "Virtu Financial Inc",
       "currency": "USD",
@@ -53973,22 +52761,10 @@
       "isin": "GB00BD3VDH82"
     },
     {
-      "key": "VIVP:EUR",
-      "name": "Vivendi SE",
-      "currency": "EUR",
-      "isin": "FR0000127771"
-    },
-    {
       "key": "VKTX:USD",
       "name": "Viking Therapeutics Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "VLAP:EUR",
-      "name": "Valneva SE",
-      "currency": "EUR",
-      "isin": "FR0004056851"
     },
     {
       "key": "VLC:CAD",
@@ -54067,12 +52843,6 @@
       "name": "Veralto Corp",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "VLTSAP:EUR",
-      "name": "Voltalia SA",
-      "currency": "EUR",
-      "isin": "FR0011995588"
     },
     {
       "key": "VLX:GBP",
@@ -54211,12 +52981,6 @@
       "name": "VNV Global AB",
       "currency": "SEK",
       "isin": "SE0014428835"
-    },
-    {
-      "key": "VO:CAD",
-      "name": "Valore Metals Corp",
-      "currency": "CAD",
-      "isin": null
     },
     {
       "key": "VOC:USD",
@@ -54397,12 +53161,6 @@
       "name": "Varex Imaging Corp",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "VRLAP:EUR",
-      "name": "Verallia SA",
-      "currency": "EUR",
-      "isin": "FR0013447729"
     },
     {
       "key": "VRNS:USD",
@@ -54819,12 +53577,6 @@
       "isin": null
     },
     {
-      "key": "WAGAP:EUR",
-      "name": "Waga Energy SA",
-      "currency": "EUR",
-      "isin": "FR0012532810"
-    },
-    {
       "key": "WAL:USD",
       "name": "Western Alliance Bancorp",
       "currency": "USD",
@@ -54871,12 +53623,6 @@
       "name": "Eco Wave Power Global AB (publ)",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "WAVEP:EUR",
-      "name": "Wavestone",
-      "currency": "EUR",
-      "isin": "FR0013357621"
     },
     {
       "key": "WAWIO:NOK",
@@ -55491,12 +54237,6 @@
       "isin": null
     },
     {
-      "key": "WLNP:EUR",
-      "name": "Worldline SA/France",
-      "currency": "EUR",
-      "isin": "FR00140182K6"
-    },
-    {
       "key": "WLTH:USD",
       "name": "Wealthfront Corp",
       "currency": "USD",
@@ -55793,12 +54533,6 @@
     {
       "key": "WSFS:USD",
       "name": "WSFS Financial Corp",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "WSHP:USD",
-      "name": "WeShop Holdings Ltd",
       "currency": "USD",
       "isin": null
     },
@@ -56131,12 +54865,6 @@
       "name": "Xeris Pharmaceuticals Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "XFABP:EUR",
-      "name": "X-Fab Silicon Foundries SE",
-      "currency": "EUR",
-      "isin": "BE0974310428"
     },
     {
       "key": "XFLH:USD",
@@ -56778,12 +55506,6 @@
       "key": "Z:USD",
       "name": "Zillow Group Inc",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "ZAC:CAD",
-      "name": "Zacatecas Silver Corp",
-      "currency": "CAD",
       "isin": null
     },
     {
