@@ -285,12 +285,6 @@
       "isin": "DE000A0JBPG2"
     },
     {
-      "key": "0L7L:USD",
-      "name": "Softbank Group Corp",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "0LQ0:USD",
       "name": "Vipshop Holdings Ltd",
       "currency": "USD",
@@ -691,12 +685,6 @@
       "name": "Granges AB",
       "currency": "SEK",
       "isin": "SE0006288015"
-    },
-    {
-      "key": "0RA1:EUR",
-      "name": "Ado Properties",
-      "currency": "EUR",
-      "isin": "LU1250154413"
     },
     {
       "key": "0RA8:EUR",
@@ -1590,12 +1578,6 @@
       "key": "1YDD:EUR",
       "name": "Broadcom Inc",
       "currency": "EUR",
-      "isin": null
-    },
-    {
-      "key": "2020O:NOK",
-      "name": "2020 Bulkers Ltd",
-      "currency": "NOK",
       "isin": null
     },
     {
@@ -7173,12 +7155,6 @@
       "isin": null
     },
     {
-      "key": "AYTU:USD",
-      "name": "Aytu BioScience Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "AZ:USD",
       "name": "A2Z Smart Technologies Corp",
       "currency": "USD",
@@ -8088,12 +8064,6 @@
       "key": "BEEM:USD",
       "name": "Beam Global",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "BEEP:CAD",
-      "name": "Geiger Energy Corporation",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -9281,12 +9251,6 @@
     {
       "key": "BNGO:USD",
       "name": "Bionano Genomics Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "BNKK:USD",
-      "name": "Bonk Inc",
       "currency": "USD",
       "isin": null
     },
@@ -11167,12 +11131,6 @@
       "name": "Cascades Inc",
       "currency": "CAD",
       "isin": null
-    },
-    {
-      "key": "CAS:GBP",
-      "name": "Candessa Ai PLC",
-      "currency": "GBP",
-      "isin": "GB00BYV31355"
     },
     {
       "key": "CASH:USD",
@@ -15319,12 +15277,6 @@
       "name": "Cy4gate SPA",
       "currency": "EUR",
       "isin": "IT0005412504"
-    },
-    {
-      "key": "CYADB:EUR",
-      "name": "Celyad Oncology SA",
-      "currency": "EUR",
-      "isin": "BE0974260896"
     },
     {
       "key": "CYB:CAD",
@@ -19821,12 +19773,6 @@
       "isin": "GG00BS874H38"
     },
     {
-      "key": "FAMI:USD",
-      "name": "Farmmi Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "FAN:CAD",
       "name": "First Atlantic Nickel Corp",
       "currency": "CAD",
@@ -20049,12 +19995,6 @@
       "isin": "GB00BS88V647"
     },
     {
-      "key": "FCLI:CAD",
-      "name": "Full Circle Lithium Corp",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "FCN:USD",
       "name": "FTI Consulting Inc",
       "currency": "USD",
@@ -20247,12 +20187,6 @@
       "isin": "GG00B4L0PD47"
     },
     {
-      "key": "FEMY:USD",
-      "name": "Femasys Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "FENC:USD",
       "name": "Fennec Pharmaceuticals Inc",
       "currency": "USD",
@@ -20381,12 +20315,6 @@
     {
       "key": "FFR:USD",
       "name": "FF EAI Robotics Ecosystem Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "FFTT:USD",
-      "name": "Masonglory Ltd",
       "currency": "USD",
       "isin": null
     },
@@ -20923,12 +20851,6 @@
       "name": "FM Mattsson AB",
       "currency": "SEK",
       "isin": "SE0018040883"
-    },
-    {
-      "key": "FMN:CAD",
-      "name": "Fidelity Minerals Corp",
-      "currency": "CAD",
-      "isin": null
     },
     {
       "key": "FMNB:USD",
@@ -25059,12 +24981,6 @@
       "isin": "DK0015202451"
     },
     {
-      "key": "HHFAD:EUR",
-      "name": "Hamburger Hafen und Logistik AG",
-      "currency": "EUR",
-      "isin": "DE000A0S8488"
-    },
-    {
       "key": "HHH:CAD",
       "name": "Helius Minerals Limited",
       "currency": "CAD",
@@ -27033,12 +26949,6 @@
       "isin": "GB0033711010"
     },
     {
-      "key": "IMMNOS:SEK",
-      "name": "Immunovia AB",
-      "currency": "SEK",
-      "isin": "SE0006091997"
-    },
-    {
       "key": "IMMOB:EUR",
       "name": "Immobel SA",
       "currency": "EUR",
@@ -27861,12 +27771,6 @@
       "isin": null
     },
     {
-      "key": "IRDM:USD",
-      "name": "Iridium Communications Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "IREM:EUR",
       "name": "Iren SpA",
       "currency": "EUR",
@@ -28279,12 +28183,6 @@
       "name": "JPMorgan Asia Growth & Income PLC",
       "currency": "GBP",
       "isin": "GB0001320778"
-    },
-    {
-      "key": "JAGU:USD",
-      "name": "Jaguar Uranium Corp",
-      "currency": "USD",
-      "isin": null
     },
     {
       "key": "JAKK:USD",
@@ -33399,12 +33297,6 @@
       "isin": "SE0016074249"
     },
     {
-      "key": "MIM:CAD",
-      "name": "Mimedia Holdings Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "MIND:USD",
       "name": "MIND Technology Inc",
       "currency": "USD",
@@ -33917,12 +33809,6 @@
     {
       "key": "MOD:USD",
       "name": "Modine Manufacturing Co",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "MODD:USD",
-      "name": "Modular Medical Inc",
       "currency": "USD",
       "isin": null
     },
@@ -35703,12 +35589,6 @@
       "isin": null
     },
     {
-      "key": "NEO:GBP",
-      "name": "Neo Energy Metals PLC",
-      "currency": "GBP",
-      "isin": "GB00BYWLRL80"
-    },
-    {
       "key": "NEO:USD",
       "name": "NeoGenomics Inc",
       "currency": "USD",
@@ -36985,12 +36865,6 @@
       "name": "NetScout Systems Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "NTECHS:SEK",
-      "name": "Stockholm Nordtech Group AB",
-      "currency": "SEK",
-      "isin": "SE0028825042"
     },
     {
       "key": "NTEKBS:SEK",
@@ -40773,12 +40647,6 @@
       "isin": null
     },
     {
-      "key": "PLUT:USD",
-      "name": "Plutus Financial Group Ltd",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "PLX:USD",
       "name": "Protalix Biotherapeutics Inc",
       "currency": "USD",
@@ -41004,12 +40872,6 @@
       "key": "PNTG:USD",
       "name": "Pennant Group (The)",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "PNTR:CAD",
-      "name": "Pantera Silver Corp",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -51111,12 +50973,6 @@
       "isin": "GG00BQ0H1P47"
     },
     {
-      "key": "TMO:GBP",
-      "name": "Time Out Group PLC",
-      "currency": "GBP",
-      "isin": "GB00BYYV0629"
-    },
-    {
       "key": "TMO:USD",
       "name": "Thermo Fisher Scientific Inc",
       "currency": "USD",
@@ -51683,12 +51539,6 @@
     {
       "key": "TRIP:USD",
       "name": "TripAdvisor Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "TRLN:USD",
-      "name": "Treeline Biosciences Inc",
       "currency": "USD",
       "isin": null
     },
@@ -54555,12 +54405,6 @@
       "isin": "CH1476899161"
     },
     {
-      "key": "VRY:CAD",
-      "name": "Petro Victory Energy Corp",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "VSA:USD",
       "name": "VisionSys AI Inc",
       "currency": "USD",
@@ -56634,12 +56478,6 @@
       "key": "YDES:USD",
       "name": "YD Bio Ltd",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "YEG:CAD",
-      "name": "Yorkton Equity Group Inc",
-      "currency": "CAD",
       "isin": null
     },
     {
