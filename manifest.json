@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-21T13:25:22+00:00",
-  "as_of": "2026-12-18",
-  "captured_at": "2026-12-21T13:05:00+00:00",
+  "generated_at": "2026-12-21T17:35:26+00:00",
+  "as_of": "2026-12-21",
+  "captured_at": "2026-12-21T17:15:00+00:00",
   "source": "sharescope-web",
-  "instrument_count": 10516
+  "instrument_count": 10517
 }

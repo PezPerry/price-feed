@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-21",
   "instruments": [
     {
       "key": "0A2Z:USD",
@@ -685,6 +685,12 @@
       "name": "Granges AB",
       "currency": "SEK",
       "isin": "SE0006288015"
+    },
+    {
+      "key": "0RA1:EUR",
+      "name": "Ado Properties",
+      "currency": "EUR",
+      "isin": "LU1250154413"
     },
     {
       "key": "0RA8:EUR",
@@ -10185,12 +10191,6 @@
       "isin": null
     },
     {
-      "key": "BTCT:USD",
-      "name": "BTC Digital Ltd",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "BTDR:USD",
       "name": "Bitdeer Technologies Group",
       "currency": "USD",
@@ -11805,6 +11805,12 @@
       "isin": null
     },
     {
+      "key": "CDT:USD",
+      "name": "CDT Equity Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "CDW:USD",
       "name": "CDW Corp",
       "currency": "USD",
@@ -12083,12 +12089,6 @@
     {
       "key": "CFHS:USD",
       "name": "Cathay Financial Holdings Co Ltd",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "CFND:USD",
-      "name": "C1 Fund Inc",
       "currency": "USD",
       "isin": null
     },
@@ -13440,6 +13440,12 @@
       "key": "CNTY:USD",
       "name": "Century Casinos Inc",
       "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "CNVI:CAD",
+      "name": "Conavi Medical Corp",
+      "currency": "CAD",
       "isin": null
     },
     {
@@ -15291,6 +15297,12 @@
       "isin": "IT0005412504"
     },
     {
+      "key": "CYADB:EUR",
+      "name": "Celyad Oncology SA",
+      "currency": "EUR",
+      "isin": "BE0974260896"
+    },
+    {
       "key": "CYB:CAD",
       "name": "Cymbria Corporation CL A",
       "currency": "CAD",
@@ -16561,6 +16573,12 @@
       "name": "DOF Group ASA",
       "currency": "NOK",
       "isin": "NO0012851874"
+    },
+    {
+      "key": "DOGZ:USD",
+      "name": "Dogness (International) Corp",
+      "currency": "USD",
+      "isin": null
     },
     {
       "key": "DOKAZ:CHF",
@@ -19725,6 +19743,12 @@
       "isin": "AT0000785407"
     },
     {
+      "key": "FABC:USD",
+      "name": "Fabric.AI Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "FABGS:SEK",
       "name": "Fabege AB",
       "currency": "SEK",
@@ -20629,12 +20653,6 @@
       "name": "Falcon Energy Materials Plc",
       "currency": "CAD",
       "isin": "AE000A40HL14"
-    },
-    {
-      "key": "FLD:USD",
-      "name": "Fold Holdings Inc",
-      "currency": "USD",
-      "isin": null
     },
     {
       "key": "FLERIS:SEK",
@@ -24053,6 +24071,12 @@
     {
       "key": "GTEN:USD",
       "name": "Gores Holdings X Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "GTERA:USD",
+      "name": "Globa Terra Acquisition Corp",
       "currency": "USD",
       "isin": null
     },
@@ -28197,6 +28221,12 @@
       "isin": "GB0001320778"
     },
     {
+      "key": "JAGU:USD",
+      "name": "Jaguar Uranium Corp",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "JAKK:USD",
       "name": "JAKKS Pacific Inc",
       "currency": "USD",
@@ -30101,12 +30131,6 @@
     {
       "key": "KYMR:USD",
       "name": "Kymera Therapeutics Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "KYNB:USD",
-      "name": "Kyntra Bio Inc",
       "currency": "USD",
       "isin": null
     },
@@ -38061,6 +38085,12 @@
       "isin": "GG00BMFG5F62"
     },
     {
+      "key": "OLB:USD",
+      "name": "OLB Group Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "OLED:USD",
       "name": "Universal Display Corp",
       "currency": "USD",
@@ -40413,6 +40443,12 @@
       "isin": null
     },
     {
+      "key": "PINN:CAD",
+      "name": "Pinnacle Silver And Gold Corp",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "PINS:USD",
       "name": "Pinterest Inc",
       "currency": "USD",
@@ -40677,6 +40713,12 @@
       "isin": null
     },
     {
+      "key": "PLUT:USD",
+      "name": "Plutus Financial Group Ltd",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "PLX:USD",
       "name": "Protalix Biotherapeutics Inc",
       "currency": "USD",
@@ -40902,6 +40944,12 @@
       "key": "PNTG:USD",
       "name": "Pennant Group (The)",
       "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "PNTR:CAD",
+      "name": "Pantera Silver Corp",
+      "currency": "CAD",
       "isin": null
     },
     {
@@ -42234,6 +42282,12 @@
       "key": "QNC:CAD",
       "name": "Quantum Emotion Corp",
       "currency": "CAD",
+      "isin": null
+    },
+    {
+      "key": "QNME:USD",
+      "name": "Quanome Technologies Inc",
+      "currency": "USD",
       "isin": null
     },
     {
@@ -47463,12 +47517,6 @@
       "isin": "GB00B17WCR61"
     },
     {
-      "key": "SNWV:USD",
-      "name": "Sanuwave Health Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "SNX:GBP",
       "name": "Synectics PLC",
       "currency": "GBP",
@@ -50457,6 +50505,12 @@
       "isin": null
     },
     {
+      "key": "THH:USD",
+      "name": "TryHard Holdings Ltd",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "THM:CAD",
       "name": "Thunder Mountain Gold Inc",
       "currency": "CAD",
@@ -51001,6 +51055,12 @@
       "name": "Taylor Maritime Investments Ltd",
       "currency": "USD",
       "isin": "GG00BQ0H1P47"
+    },
+    {
+      "key": "TMO:GBP",
+      "name": "Time Out Group PLC",
+      "currency": "GBP",
+      "isin": "GB00BYYV0629"
     },
     {
       "key": "TMO:USD",
@@ -56514,6 +56574,12 @@
       "key": "YDES:USD",
       "name": "YD Bio Ltd",
       "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "YEG:CAD",
+      "name": "Yorkton Equity Group Inc",
+      "currency": "CAD",
       "isin": null
     },
     {
