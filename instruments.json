@@ -8037,6 +8037,12 @@
       "isin": null
     },
     {
+      "key": "BEA:CAD",
+      "name": "Belmont Resources Inc",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "BEAG:USD",
       "name": "Bold Eagle Acquisition Corp",
       "currency": "USD",
@@ -33855,6 +33861,12 @@
       "isin": null
     },
     {
+      "key": "MODD:USD",
+      "name": "Modular Medical Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "MOG:CAD",
       "name": "Mogotes Metals Inc",
       "currency": "CAD",
@@ -47517,6 +47529,12 @@
       "isin": "GB00B17WCR61"
     },
     {
+      "key": "SNWV:USD",
+      "name": "Sanuwave Health Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "SNX:GBP",
       "name": "Synectics PLC",
       "currency": "GBP",
@@ -49788,6 +49806,12 @@
       "key": "TBI:USD",
       "name": "TrueBlue Inc",
       "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "TBK:CAD",
+      "name": "Trailbreaker Resources Ltd",
+      "currency": "CAD",
       "isin": null
     },
     {
