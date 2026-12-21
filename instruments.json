@@ -4743,6 +4743,12 @@
       "isin": "FR0014004L86"
     },
     {
+      "key": "AMP:GBP",
+      "name": "Ampeak Energy Ltd",
+      "currency": "GBP",
+      "isin": "SG9999011118"
+    },
+    {
       "key": "AMP:USD",
       "name": "Ameriprise Financial Inc",
       "currency": "USD",
@@ -13927,6 +13933,12 @@
       "name": "Cipher Pharmaceuticals Inc",
       "currency": "CAD",
       "isin": null
+    },
+    {
+      "key": "CPH2:GBP",
+      "name": "Clean Power Hydrogen PLC",
+      "currency": "GBP",
+      "isin": "GB00BP371R64"
     },
     {
       "key": "CPHC:USD",
@@ -29859,6 +29871,12 @@
       "isin": null
     },
     {
+      "key": "KRPZ:GBP",
+      "name": "Kropz PLC",
+      "currency": "GBP",
+      "isin": "GB00BZ1HLP69"
+    },
+    {
       "key": "KRRO:USD",
       "name": "Korro Bio Inc",
       "currency": "USD",
@@ -35589,6 +35607,12 @@
       "isin": null
     },
     {
+      "key": "NEO:GBP",
+      "name": "Neo Energy Metals PLC",
+      "currency": "GBP",
+      "isin": "GB00BYWLRL80"
+    },
+    {
       "key": "NEO:USD",
       "name": "NeoGenomics Inc",
       "currency": "USD",
@@ -38665,6 +38689,12 @@
       "name": "L'Oreal SA",
       "currency": "EUR",
       "isin": "FR0000120321"
+    },
+    {
+      "key": "ORR:GBP",
+      "name": "Oriole Resources PLC",
+      "currency": "GBP",
+      "isin": "GB00B0T29327"
     },
     {
       "key": "ORRF:USD",
@@ -51673,6 +51703,12 @@
       "name": "TrustCo Bank Corp NY",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "TRT:GBP",
+      "name": "Transense Technologies PLC",
+      "currency": "GBP",
+      "isin": "GB00BDHDTH21"
     },
     {
       "key": "TRT:USD",
