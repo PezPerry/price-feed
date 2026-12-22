@@ -9657,6 +9657,12 @@
       "isin": null
     },
     {
+      "key": "BPT:GBP",
+      "name": "Bridgepoint Group PLC",
+      "currency": "GBP",
+      "isin": "GB00BND88V85"
+    },
+    {
       "key": "BR:CAD",
       "name": "BIG Rock Brewery Inc.",
       "currency": "CAD",
