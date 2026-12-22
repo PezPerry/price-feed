@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "instruments": [
     {
       "key": "0A2Z:USD",
@@ -4932,12 +4932,6 @@
       "key": "AMX:USD",
       "name": "America Movil SA",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "AMY:CAD",
-      "name": "Recylico Battery Materials Inc",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -12093,6 +12087,12 @@
       "isin": null
     },
     {
+      "key": "CFND:USD",
+      "name": "C1 Fund Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "CFP:CAD",
       "name": "Canfor Corp",
       "currency": "CAD",
@@ -12469,6 +12469,12 @@
       "name": "Chrysalis Investment Ltd",
       "currency": "GBP",
       "isin": "GG00BGJYPP46"
+    },
+    {
+      "key": "CHS:CAD",
+      "name": "Comprehensive Healthcare Systems Inc",
+      "currency": "CAD",
+      "isin": null
     },
     {
       "key": "CHT:USD",
@@ -13957,12 +13963,6 @@
       "name": "CPH Group AG",
       "currency": "CHF",
       "isin": "CH0001624714"
-    },
-    {
-      "key": "CPI:CAD",
-      "name": "Carlton Precious Inc",
-      "currency": "CAD",
-      "isin": null
     },
     {
       "key": "CPI:GBP",
@@ -16561,12 +16561,6 @@
       "name": "DOF Group ASA",
       "currency": "NOK",
       "isin": "NO0012851874"
-    },
-    {
-      "key": "DOGZ:USD",
-      "name": "Dogness (International) Corp",
-      "currency": "USD",
-      "isin": null
     },
     {
       "key": "DOKAZ:CHF",
@@ -19731,12 +19725,6 @@
       "isin": "AT0000785407"
     },
     {
-      "key": "FABC:USD",
-      "name": "Fabric.AI Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "FABGS:SEK",
       "name": "Fabege AB",
       "currency": "SEK",
@@ -20641,6 +20629,12 @@
       "name": "Falcon Energy Materials Plc",
       "currency": "CAD",
       "isin": "AE000A40HL14"
+    },
+    {
+      "key": "FLD:USD",
+      "name": "Fold Holdings Inc",
+      "currency": "USD",
+      "isin": null
     },
     {
       "key": "FLERIS:SEK",
@@ -32679,6 +32673,12 @@
       "isin": null
     },
     {
+      "key": "MDXH:USD",
+      "name": "MDxHealth SA",
+      "currency": "USD",
+      "isin": "BE0974461940"
+    },
+    {
       "key": "MEC:USD",
       "name": "Mayville Engineering Co Inc",
       "currency": "USD",
@@ -36855,6 +36855,12 @@
       "isin": null
     },
     {
+      "key": "NTECHS:SEK",
+      "name": "Stockholm Nordtech Group AB",
+      "currency": "SEK",
+      "isin": "SE0028825042"
+    },
+    {
       "key": "NTEKBS:SEK",
       "name": "Novotek AB",
       "currency": "SEK",
@@ -37290,12 +37296,6 @@
       "key": "NWTD:EUR",
       "name": "Wells Fargo & Co",
       "currency": "EUR",
-      "isin": null
-    },
-    {
-      "key": "NWX:CAD",
-      "name": "Newport Exloration Ltd",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -40377,12 +40377,6 @@
       "isin": null
     },
     {
-      "key": "PINN:CAD",
-      "name": "Pinnacle Silver And Gold Corp",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "PINS:USD",
       "name": "Pinterest Inc",
       "currency": "USD",
@@ -40643,12 +40637,6 @@
     {
       "key": "PLUS:USD",
       "name": "ePlus Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "PLUT:USD",
-      "name": "Plutus Financial Group Ltd",
       "currency": "USD",
       "isin": null
     },
@@ -42699,6 +42687,12 @@
       "isin": null
     },
     {
+      "key": "RBZ:CAD",
+      "name": "Arya Resources Ltd",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "RC:USD",
       "name": "Ready Capital Corp",
       "currency": "USD",
@@ -42918,12 +42912,6 @@
       "key": "RDZN:USD",
       "name": "Roadzen Inc",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "RE:CAD",
-      "name": "RE Royalties Ltd",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -47043,6 +47031,12 @@
       "isin": null
     },
     {
+      "key": "SLTE:USD",
+      "name": "Slate Medicines Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "SLVM:USD",
       "name": "Sylvamo Corp",
       "currency": "USD",
@@ -48555,6 +48549,12 @@
       "isin": "GB00B0KM9T71"
     },
     {
+      "key": "STEM:USD",
+      "name": "Stem Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "STEP:USD",
       "name": "StepStone Group Inc",
       "currency": "USD",
@@ -48691,12 +48691,6 @@
       "name": "Straumann Holding AG",
       "currency": "CHF",
       "isin": "CH1175448666"
-    },
-    {
-      "key": "STMP:CAD",
-      "name": "Stamper Oil And Gas Corp",
-      "currency": "CAD",
-      "isin": null
     },
     {
       "key": "STN:CAD",
@@ -53043,6 +53037,12 @@
       "isin": null
     },
     {
+      "key": "USCU:CAD",
+      "name": "US Copper Corp",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "USDE:USD",
       "name": "Stablecoinx Inc",
       "currency": "USD",
@@ -55059,6 +55059,12 @@
       "isin": null
     },
     {
+      "key": "WETTEH:EUR",
+      "name": "Wetteri Oyj",
+      "currency": "EUR",
+      "isin": "FI0009012793"
+    },
+    {
       "key": "WEWD:EUR",
       "name": "Westwing Group SE",
       "currency": "EUR",
@@ -56103,12 +56109,6 @@
       "isin": null
     },
     {
-      "key": "XHG:USD",
-      "name": "XChange TEC.Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "XHLD:USD",
       "name": "TEN Holdings Inc",
       "currency": "USD",
@@ -56597,12 +56597,6 @@
     {
       "key": "YOU:USD",
       "name": "Clear Secure Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "YOUL:USD",
-      "name": "Youlife Group Inc",
       "currency": "USD",
       "isin": null
     },
