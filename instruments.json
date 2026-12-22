@@ -9435,12 +9435,6 @@
       "isin": null
     },
     {
-      "key": "BOLD:USD",
-      "name": "Boundless Bio",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "BOLP:EUR",
       "name": "Bollore SE",
       "currency": "EUR",
@@ -9661,12 +9655,6 @@
       "name": "Princeton Bancorp Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "BPT:GBP",
-      "name": "Bridgepoint Group PLC",
-      "currency": "GBP",
-      "isin": "GB00BND88V85"
     },
     {
       "key": "BR:CAD",
@@ -12419,12 +12407,6 @@
     {
       "key": "CHMG:USD",
       "name": "Chemung Financial Corp",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "CHMI:USD",
-      "name": "Cherry Hill Mortgage Investment Corp",
       "currency": "USD",
       "isin": null
     },
@@ -16423,12 +16405,6 @@
       "name": "Dermapharm Holding SE",
       "currency": "EUR",
       "isin": "DE000A2GS5D8"
-    },
-    {
-      "key": "DMRA:USD",
-      "name": "Damora Therapeutics Inc",
-      "currency": "USD",
-      "isin": null
     },
     {
       "key": "DMRC:USD",
@@ -20685,12 +20661,6 @@
       "isin": null
     },
     {
-      "key": "FLL:USD",
-      "name": "Full House Resorts Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "FLNA:USD",
       "name": "Filana Therapeutics Inc",
       "currency": "USD",
@@ -23541,12 +23511,6 @@
       "isin": null
     },
     {
-      "key": "GPM:CAD",
-      "name": "GPM Metals Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "GPM:GBP",
       "name": "Golden Prospect Precious Metals Ltd",
       "currency": "GBP",
@@ -24247,12 +24211,6 @@
       "name": "Galway Metals Inc",
       "currency": "CAD",
       "isin": null
-    },
-    {
-      "key": "GWMO:GBP",
-      "name": "Great Western Mining Corp PLC",
-      "currency": "GBP",
-      "isin": "IE000T78CHJ8"
     },
     {
       "key": "GWO:CAD",
@@ -25109,12 +25067,6 @@
     {
       "key": "HIMX:USD",
       "name": "Himax Technologies Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "HIND:USD",
-      "name": "Vyome Holdings Inc",
       "currency": "USD",
       "isin": null
     },
@@ -26835,12 +26787,6 @@
       "isin": null
     },
     {
-      "key": "IHT:USD",
-      "name": "Innsuites Hospitality Trust",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "IIF:USD",
       "name": "Morgan Stanley India Investment Fund",
       "currency": "USD",
@@ -26983,12 +26929,6 @@
       "name": "Ingles Markets Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "IMM:GBP",
-      "name": "ImmuPharma PLC",
-      "currency": "GBP",
-      "isin": "GB0033711010"
     },
     {
       "key": "IMMOB:EUR",
@@ -31923,12 +31863,6 @@
       "isin": null
     },
     {
-      "key": "LXE:CAD",
-      "name": "Latin Explore Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "LXEO:USD",
       "name": "Lexeo Therapeutics Inc",
       "currency": "USD",
@@ -33462,12 +33396,6 @@
       "key": "MKT:CAD",
       "name": "Deepmarkit Corp",
       "currency": "CAD",
-      "isin": null
-    },
-    {
-      "key": "MKTX:USD",
-      "name": "MarketAxess Holdings Inc",
-      "currency": "USD",
       "isin": null
     },
     {
@@ -35641,12 +35569,6 @@
       "name": "NEO Performance Materials Inc",
       "currency": "CAD",
       "isin": null
-    },
-    {
-      "key": "NEO:GBP",
-      "name": "Neo Energy Metals PLC",
-      "currency": "GBP",
-      "isin": "GB00BYWLRL80"
     },
     {
       "key": "NEO:USD",
@@ -38243,12 +38165,6 @@
     {
       "key": "OMSE:USD",
       "name": "OMS Energy Technologies Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "OMSW:USD",
-      "name": "Ohmyswift Ltd",
       "currency": "USD",
       "isin": null
     },
@@ -44319,12 +44235,6 @@
       "isin": null
     },
     {
-      "key": "RSMX:CAD",
-      "name": "Regency Silver Corp",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "RSS:CAD",
       "name": "Resaas Services Inc",
       "currency": "CAD",
@@ -48001,12 +47911,6 @@
       "name": "Saipem SpA",
       "currency": "EUR",
       "isin": "IT0005495657"
-    },
-    {
-      "key": "SPN:CAD",
-      "name": "Snipp Interactive Inc",
-      "currency": "CAD",
-      "isin": null
     },
     {
       "key": "SPNT:USD",
@@ -51789,12 +51693,6 @@
       "isin": null
     },
     {
-      "key": "TRT:GBP",
-      "name": "Transense Technologies PLC",
-      "currency": "GBP",
-      "isin": "GB00BDHDTH21"
-    },
-    {
       "key": "TRT:USD",
       "name": "Trio-Tech International",
       "currency": "USD",
@@ -53139,12 +53037,6 @@
       "isin": null
     },
     {
-      "key": "USCU:CAD",
-      "name": "US Copper Corp",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "USDE:USD",
       "name": "Stablecoinx Inc",
       "currency": "USD",
@@ -53431,12 +53323,6 @@
       "name": "Van de Velde NV",
       "currency": "EUR",
       "isin": "BE0003839561"
-    },
-    {
-      "key": "VAND:CAD",
-      "name": "Largo Physical Vanadium Corp",
-      "currency": "CAD",
-      "isin": null
     },
     {
       "key": "VANI:USD",
@@ -55165,12 +55051,6 @@
       "name": "Wetour Robotics Ltd",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "WETTEH:EUR",
-      "name": "Wetteri Oyj",
-      "currency": "EUR",
-      "isin": "FI0009012793"
     },
     {
       "key": "WEWD:EUR",
