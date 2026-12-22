@@ -20199,6 +20199,12 @@
       "isin": "GG00B4L0PD47"
     },
     {
+      "key": "FEMY:USD",
+      "name": "Femasys Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "FENC:USD",
       "name": "Fennec Pharmaceuticals Inc",
       "currency": "USD",
@@ -24348,6 +24354,12 @@
       "key": "HAI:CAD",
       "name": "Haivision Systems Inc",
       "currency": "CAD",
+      "isin": null
+    },
+    {
+      "key": "HAIN:USD",
+      "name": "The Hain Celestial Group Inc",
+      "currency": "USD",
       "isin": null
     },
     {
@@ -37299,6 +37311,12 @@
       "isin": null
     },
     {
+      "key": "NWX:CAD",
+      "name": "Newport Exloration Ltd",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "NX:USD",
       "name": "Quanex Corp",
       "currency": "USD",
@@ -47913,6 +47931,12 @@
       "isin": "IT0005495657"
     },
     {
+      "key": "SPN:CAD",
+      "name": "Snipp Interactive Inc",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "SPNT:USD",
       "name": "SiriusPoint Ltd",
       "currency": "USD",
@@ -56597,6 +56621,12 @@
     {
       "key": "YOU:USD",
       "name": "Clear Secure Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "YOUL:USD",
+      "name": "Youlife Group Inc",
       "currency": "USD",
       "isin": null
     },
