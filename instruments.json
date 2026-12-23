@@ -4935,6 +4935,12 @@
       "isin": null
     },
     {
+      "key": "AMY:CAD",
+      "name": "Recylico Battery Materials Inc",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "AMZD:EUR",
       "name": "Amazon.com Inc",
       "currency": "EUR",
@@ -13289,6 +13295,12 @@
     {
       "key": "CNEY:USD",
       "name": "CN Energy Group Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "CNF:USD",
+      "name": "CNFinance Holdings Ltd",
       "currency": "USD",
       "isin": null
     },
@@ -22129,6 +22141,12 @@
       "name": "Galiano Gold Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "GAUZ:USD",
+      "name": "Gauzy Ltd",
+      "currency": "USD",
+      "isin": "IL0012050121"
     },
     {
       "key": "GAW:GBP",
@@ -31866,6 +31884,12 @@
       "key": "LX:USD",
       "name": "LexinFintech Holdings Ltd",
       "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "LXE:CAD",
+      "name": "Latin Explore Inc",
+      "currency": "CAD",
       "isin": null
     },
     {
@@ -42525,6 +42549,12 @@
       "isin": null
     },
     {
+      "key": "RAMP:CAD",
+      "name": "Ramp Metals Inc",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "RANDA:EUR",
       "name": "Randstad NV",
       "currency": "EUR",
@@ -47274,6 +47304,12 @@
       "key": "SMXT:USD",
       "name": "SolarMax Technology Inc",
       "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "SMY:CAD",
+      "name": "Search Minerals Inc.",
+      "currency": "CAD",
       "isin": null
     },
     {
@@ -56406,6 +56442,12 @@
       "key": "YARW:USD",
       "name": "Yarrow Bioscience Inc",
       "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "YAY:CAD",
+      "name": "THS Maple Holdings Ltd",
+      "currency": "CAD",
       "isin": null
     },
     {
