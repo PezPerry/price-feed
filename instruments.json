@@ -2691,12 +2691,6 @@
       "isin": null
     },
     {
-      "key": "ADJD:EUR",
-      "name": "ADLER Group SA",
-      "currency": "EUR",
-      "isin": "LU1250154413"
-    },
-    {
       "key": "ADK:CAD",
       "name": "Diagnos Inc.",
       "currency": "CAD",
@@ -8709,12 +8703,6 @@
       "isin": "CH0210362643"
     },
     {
-      "key": "BIOX:USD",
-      "name": "Bioceres Crop Solutions Corp",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "BIP:USD",
       "name": "Brookfield Infrastructure Partners Inc",
       "currency": "USD",
@@ -11799,12 +11787,6 @@
       "isin": null
     },
     {
-      "key": "CDT:USD",
-      "name": "CDT Equity Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "CDW:USD",
       "name": "CDW Corp",
       "currency": "USD",
@@ -13289,12 +13271,6 @@
     {
       "key": "CNEY:USD",
       "name": "CN Energy Group Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "CNF:USD",
-      "name": "CNFinance Holdings Ltd",
       "currency": "USD",
       "isin": null
     },
@@ -19413,12 +19389,6 @@
       "isin": null
     },
     {
-      "key": "EVNI:CAD",
-      "name": "EV Nickel Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "EVNV:EUR",
       "name": "EVN AG",
       "currency": "EUR",
@@ -22131,12 +22101,6 @@
       "isin": null
     },
     {
-      "key": "GAUZ:USD",
-      "name": "Gauzy Ltd",
-      "currency": "USD",
-      "isin": "IL0012050121"
-    },
-    {
       "key": "GAW:GBP",
       "name": "Games Workshop Group PLC",
       "currency": "GBP",
@@ -22704,12 +22668,6 @@
       "key": "GGG:USD",
       "name": "Graco Inc",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "GGI:CAD",
-      "name": "Garibaldi Resources Corp.",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -23569,12 +23527,6 @@
       "name": "Goldquest Mining Corp.",
       "currency": "CAD",
       "isin": null
-    },
-    {
-      "key": "GR1T:GBP",
-      "name": "Grit Real Estate Income Group Ltd",
-      "currency": "GBP",
-      "isin": "GG00BMDHST63"
     },
     {
       "key": "GRA:CAD",
@@ -31593,12 +31545,6 @@
       "isin": "FR0000065484"
     },
     {
-      "key": "LST:GBP",
-      "name": "LSTH PLC",
-      "currency": "GBP",
-      "isin": "GB00BNDQJN14"
-    },
-    {
       "key": "LSTR:USD",
       "name": "Landstar System Inc",
       "currency": "USD",
@@ -33803,12 +33749,6 @@
     {
       "key": "MOD:USD",
       "name": "Modine Manufacturing Co",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "MODD:USD",
-      "name": "Modular Medical Inc",
       "currency": "USD",
       "isin": null
     },
@@ -38043,12 +37983,6 @@
       "isin": "GG00BMFG5F62"
     },
     {
-      "key": "OLB:USD",
-      "name": "OLB Group Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "OLED:USD",
       "name": "Universal Display Corp",
       "currency": "USD",
@@ -42222,12 +42156,6 @@
       "key": "QNC:CAD",
       "name": "Quantum Emotion Corp",
       "currency": "CAD",
-      "isin": null
-    },
-    {
-      "key": "QNME:USD",
-      "name": "Quanome Technologies Inc",
-      "currency": "USD",
       "isin": null
     },
     {
@@ -46419,12 +46347,6 @@
       "isin": "VGG4S09E1053"
     },
     {
-      "key": "SHRX:CAD",
-      "name": "Sharp Therapeutics Corp",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "SHURB:EUR",
       "name": "Shurgard Self Storage Ltd",
       "currency": "EUR",
@@ -47301,12 +47223,6 @@
       "isin": null
     },
     {
-      "key": "SMY:CAD",
-      "name": "Search Minerals Inc.",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "SN:USD",
       "name": "SharkNinja Inc",
       "currency": "USD",
@@ -47341,12 +47257,6 @@
       "name": "Smart Sand Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "SNDA:GBP",
-      "name": "Sunda Energy PLC",
-      "currency": "GBP",
-      "isin": "GB00BSHSGY88"
     },
     {
       "key": "SNDA:USD",
@@ -47455,12 +47365,6 @@
       "name": "Smiths News PLC",
       "currency": "GBP",
       "isin": "GB00B17WCR61"
-    },
-    {
-      "key": "SNWV:USD",
-      "name": "Sanuwave Health Inc",
-      "currency": "USD",
-      "isin": null
     },
     {
       "key": "SNX:GBP",
@@ -49947,12 +49851,6 @@
       "isin": null
     },
     {
-      "key": "TDTH:USD",
-      "name": "Trident Digital Tech Holdings Ltd",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "TDUP:USD",
       "name": "ThredUp Inc",
       "currency": "USD",
@@ -51007,12 +50905,6 @@
       "name": "Taylor Maritime Investments Ltd",
       "currency": "USD",
       "isin": "GG00BQ0H1P47"
-    },
-    {
-      "key": "TMO:GBP",
-      "name": "Time Out Group PLC",
-      "currency": "GBP",
-      "isin": "GB00BYYV0629"
     },
     {
       "key": "TMO:USD",
@@ -53511,12 +53403,6 @@
       "isin": null
     },
     {
-      "key": "VEEA:USD",
-      "name": "Veea Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "VEEV:USD",
       "name": "Veeva Systems Inc",
       "currency": "USD",
@@ -54181,12 +54067,6 @@
       "name": "VNV Global AB",
       "currency": "SEK",
       "isin": "SE0014428835"
-    },
-    {
-      "key": "VO:CAD",
-      "name": "Valore Metals Corp",
-      "currency": "CAD",
-      "isin": null
     },
     {
       "key": "VOC:USD",
@@ -56511,12 +56391,6 @@
       "isin": null
     },
     {
-      "key": "YEG:CAD",
-      "name": "Yorkton Equity Group Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "YELP:USD",
       "name": "Yelp Inc",
       "currency": "USD",
@@ -56859,12 +56733,6 @@
       "isin": null
     },
     {
-      "key": "ZEO:USD",
-      "name": "Zeo Energy Corp",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "ZEPP:USD",
       "name": "Zepp Health Corp",
       "currency": "USD",
@@ -56911,12 +56779,6 @@
       "name": "ZIM Integrated Shipping Services Ltd",
       "currency": "USD",
       "isin": "IL0065100930"
-    },
-    {
-      "key": "ZIN:GBP",
-      "name": "Zinc Media Group PLC",
-      "currency": "GBP",
-      "isin": "GB00BJVLR251"
     },
     {
       "key": "ZIOC:GBP",
