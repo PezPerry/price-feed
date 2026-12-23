@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "instruments": [
     {
       "key": "0A2Z:USD",
@@ -4437,6 +4437,12 @@
       "isin": "PTALT0AE0002"
     },
     {
+      "key": "ALTU:CAD",
+      "name": "Altura Energy Corp",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "ALU:GBP",
       "name": "Alumasc Group PLC",
       "currency": "GBP",
@@ -8703,6 +8709,12 @@
       "isin": "CH0210362643"
     },
     {
+      "key": "BIOX:USD",
+      "name": "Bioceres Crop Solutions Corp",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "BIP:USD",
       "name": "Brookfield Infrastructure Partners Inc",
       "currency": "USD",
@@ -10170,6 +10182,12 @@
       "key": "BTCT:CAD",
       "name": "Bitcoin Treasury Corporation",
       "currency": "CAD",
+      "isin": null
+    },
+    {
+      "key": "BTCT:USD",
+      "name": "BTC Digital Ltd",
+      "currency": "USD",
       "isin": null
     },
     {
@@ -18843,6 +18861,12 @@
       "isin": null
     },
     {
+      "key": "EQLS:SEK",
+      "name": "EQL Pharma AB",
+      "currency": "SEK",
+      "isin": "SE0005497732"
+    },
+    {
       "key": "EQNR:USD",
       "name": "Equinor ASA",
       "currency": "USD",
@@ -19693,6 +19717,12 @@
       "name": "Fabasoft AG",
       "currency": "EUR",
       "isin": "AT0000785407"
+    },
+    {
+      "key": "FABC:USD",
+      "name": "Fabric.AI Inc",
+      "currency": "USD",
+      "isin": null
     },
     {
       "key": "FABGS:SEK",
@@ -24117,12 +24147,6 @@
       "isin": null
     },
     {
-      "key": "GUTS:USD",
-      "name": "Fractyl Health Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "GVA:USD",
       "name": "Granite Construction Inc",
       "currency": "USD",
@@ -24169,6 +24193,12 @@
       "name": "Galway Metals Inc",
       "currency": "CAD",
       "isin": null
+    },
+    {
+      "key": "GWMO:GBP",
+      "name": "Great Western Mining Corp PLC",
+      "currency": "GBP",
+      "isin": "IE000T78CHJ8"
     },
     {
       "key": "GWO:CAD",
@@ -25512,6 +25542,12 @@
       "key": "HPK:USD",
       "name": "HighPeak Energy Inc",
       "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "HPM:CAD",
+      "name": "Halcones Precious Metals Corp",
+      "currency": "CAD",
       "isin": null
     },
     {
@@ -27913,6 +27949,12 @@
       "name": "Italmobiliare SpA",
       "currency": "EUR",
       "isin": "IT0005253205"
+    },
+    {
+      "key": "ITOC:USD",
+      "name": "iTonic Holdings Ltd",
+      "currency": "USD",
+      "isin": null
     },
     {
       "key": "ITPP:EUR",
@@ -31543,6 +31585,12 @@
       "name": "Lectra",
       "currency": "EUR",
       "isin": "FR0000065484"
+    },
+    {
+      "key": "LST:GBP",
+      "name": "LSTH PLC",
+      "currency": "GBP",
+      "isin": "GB00BNDQJN14"
     },
     {
       "key": "LSTR:USD",
@@ -40593,6 +40641,12 @@
       "isin": null
     },
     {
+      "key": "PLUT:USD",
+      "name": "Plutus Financial Group Ltd",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "PLX:USD",
       "name": "Protalix Biotherapeutics Inc",
       "currency": "USD",
@@ -42629,12 +42683,6 @@
     {
       "key": "RBY:CAD",
       "name": "Rubellite Energy Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
-      "key": "RBZ:CAD",
-      "name": "Arya Resources Ltd",
       "currency": "CAD",
       "isin": null
     },
@@ -46031,6 +46079,12 @@
     {
       "key": "SGD:CAD",
       "name": "Snowline Gold Corp",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
+      "key": "SGE:CAD",
+      "name": "Strategem Capital Corp",
       "currency": "CAD",
       "isin": null
     },
@@ -50880,12 +50934,6 @@
       "key": "TME:USD",
       "name": "Tencent Music Entertainment Group",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "TMET:CAD",
-      "name": "Torr Metals Inc",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -55949,6 +55997,12 @@
     {
       "key": "XCH:USD",
       "name": "XCHG Ltd",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "XCUR:USD",
+      "name": "Exicure Inc",
       "currency": "USD",
       "isin": null
     },
