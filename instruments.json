@@ -7929,6 +7929,12 @@
       "isin": null
     },
     {
+      "key": "BDAI:USD",
+      "name": "Biddance AI Systems Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "BDBM:EUR",
       "name": "Banco di Desio e della Brianza SpA",
       "currency": "EUR",
@@ -8679,12 +8685,6 @@
       "isin": "CH0210362643"
     },
     {
-      "key": "BIOX:USD",
-      "name": "Bioceres Crop Solutions Corp",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "BIP:USD",
       "name": "Brookfield Infrastructure Partners Inc",
       "currency": "USD",
@@ -8963,6 +8963,12 @@
     {
       "key": "BLND:USD",
       "name": "Blend Labs Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "BLNE:USD",
+      "name": "Beeline Holdings Inc",
       "currency": "USD",
       "isin": null
     },
@@ -9341,6 +9347,12 @@
     {
       "key": "BOC:USD",
       "name": "Boston Omaha Corp",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "BODI:USD",
+      "name": "The Beachbody Company Inc",
       "currency": "USD",
       "isin": null
     },
@@ -20631,6 +20643,12 @@
       "isin": null
     },
     {
+      "key": "FLL:USD",
+      "name": "Full House Resorts Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "FLNA:USD",
       "name": "Filana Therapeutics Inc",
       "currency": "USD",
@@ -25763,6 +25781,12 @@
     {
       "key": "HTB:USD",
       "name": "HomeTrust Bancshares Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "HTCO:USD",
+      "name": "Caravelle International Group",
       "currency": "USD",
       "isin": null
     },
@@ -55749,12 +55773,6 @@
       "isin": null
     },
     {
-      "key": "WVVI:USD",
-      "name": "Willamette Valley Vineyards Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "WW:USD",
       "name": "WW International Inc",
       "currency": "USD",
@@ -56681,6 +56699,12 @@
     {
       "key": "ZENB:USD",
       "name": "Zenith Bank PLC",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "ZEO:USD",
+      "name": "Zeo Energy Corp",
       "currency": "USD",
       "isin": null
     },
