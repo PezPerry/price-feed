@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "instruments": [
     {
       "key": "0A2Z:USD",
@@ -7053,6 +7053,12 @@
       "isin": null
     },
     {
+      "key": "AXNX:USD",
+      "name": "Axonex AI Group Ltd",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "AXO:CAD",
       "name": "AXO Metals Corp",
       "currency": "CAD",
@@ -8769,6 +8775,12 @@
       "isin": "GB00BP0RGD03"
     },
     {
+      "key": "BKH:GBP",
+      "name": "BK Holding Group PLC",
+      "currency": "GBP",
+      "isin": "GB00C05M4410"
+    },
+    {
       "key": "BKHTD:EUR",
       "name": "Brockhaus Technologies AG",
       "currency": "EUR",
@@ -9609,6 +9621,12 @@
       "isin": null
     },
     {
+      "key": "BPT:GBP",
+      "name": "Bridgepoint Group PLC",
+      "currency": "GBP",
+      "isin": "GB00BND88V85"
+    },
+    {
       "key": "BR:CAD",
       "name": "BIG Rock Brewery Inc.",
       "currency": "CAD",
@@ -10005,6 +10023,12 @@
       "isin": null
     },
     {
+      "key": "BSK:CAD",
+      "name": "Blue Sky Uranium Corp",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "BSKPZ:CHF",
       "name": "Basler Kantonalbank",
       "currency": "CHF",
@@ -10063,6 +10087,12 @@
       "name": "Bastei Luebbe AG",
       "currency": "EUR",
       "isin": "DE000A1X3YY0"
+    },
+    {
+      "key": "BSTE:EUR",
+      "name": "Biotechnology Assets SA",
+      "currency": "EUR",
+      "isin": "ES0184980003"
     },
     {
       "key": "BSTZ:USD",
@@ -12855,6 +12885,12 @@
       "isin": null
     },
     {
+      "key": "CLRB:USD",
+      "name": "Cellectar BioSciences Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "CLRE:EUR",
       "name": "Clerhp Estructuras SA",
       "currency": "EUR",
@@ -14867,6 +14903,12 @@
     {
       "key": "CUP.U:USD",
       "name": "Caribbean Util US",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "CUPR:USD",
+      "name": "Cuprina Holdings (Cayman) Ltd",
       "currency": "USD",
       "isin": null
     },
@@ -18589,6 +18631,12 @@
       "name": "Enwell Energy PLC",
       "currency": "GBP",
       "isin": "GB0031775819"
+    },
+    {
+      "key": "EO.P:GBP",
+      "name": "EPE Special Opportunities Ltd",
+      "currency": "GBP",
+      "isin": null
     },
     {
       "key": "EOAND:EUR",
@@ -30841,6 +30889,12 @@
       "name": "Klepierre SA",
       "currency": "EUR",
       "isin": "FR0000121964"
+    },
+    {
+      "key": "LIQT:USD",
+      "name": "LiqTech International Inc",
+      "currency": "USD",
+      "isin": null
     },
     {
       "key": "LITB:USD",
@@ -44073,6 +44127,12 @@
       "isin": null
     },
     {
+      "key": "RSMX:CAD",
+      "name": "Regency Silver Corp",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "RSS:CAD",
       "name": "Resaas Services Inc",
       "currency": "CAD",
@@ -50778,6 +50838,12 @@
       "key": "TME:USD",
       "name": "Tencent Music Entertainment Group",
       "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "TMET:CAD",
+      "name": "Torr Metals Inc",
+      "currency": "CAD",
       "isin": null
     },
     {
