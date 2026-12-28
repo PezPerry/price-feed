@@ -4917,12 +4917,6 @@
       "isin": null
     },
     {
-      "key": "AMY:CAD",
-      "name": "Recylico Battery Materials Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "AMZD:EUR",
       "name": "Amazon.com Inc",
       "currency": "EUR",
@@ -28995,12 +28989,6 @@
       "isin": "SE0012904803"
     },
     {
-      "key": "KEEK:CAD",
-      "name": "Keek Social Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "KEEL:USD",
       "name": "Keel Infrastructure Corp",
       "currency": "USD",
@@ -31824,12 +31812,6 @@
       "key": "LX:USD",
       "name": "LexinFintech Holdings Ltd",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "LXE:CAD",
-      "name": "Latin Explore Inc",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -42453,12 +42435,6 @@
       "isin": null
     },
     {
-      "key": "RAMP:CAD",
-      "name": "Ramp Metals Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "RANDA:EUR",
       "name": "Randstad NV",
       "currency": "EUR",
@@ -47359,6 +47335,12 @@
       "name": "Smiths News PLC",
       "currency": "GBP",
       "isin": "GB00B17WCR61"
+    },
+    {
+      "key": "SNWV:USD",
+      "name": "Sanuwave Health Inc",
+      "currency": "USD",
+      "isin": null
     },
     {
       "key": "SNX:GBP",
@@ -55617,12 +55599,6 @@
       "isin": null
     },
     {
-      "key": "WSK:CAD",
-      "name": "Wildsky Resources Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "WSM:USD",
       "name": "Williams Sonoma Inc",
       "currency": "USD",
@@ -56322,12 +56298,6 @@
       "key": "YARW:USD",
       "name": "Yarrow Bioscience Inc",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "YAY:CAD",
-      "name": "THS Maple Holdings Ltd",
-      "currency": "CAD",
       "isin": null
     },
     {
