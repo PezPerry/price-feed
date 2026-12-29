@@ -4011,12 +4011,6 @@
       "isin": null
     },
     {
-      "key": "ALGS:USD",
-      "name": "Aligos Therapeutics Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "ALGT:USD",
       "name": "Allegiant Travel Co",
       "currency": "USD",
@@ -7044,12 +7038,6 @@
       "key": "AXL:GBP",
       "name": "Arrow Exploration Corp",
       "currency": "GBP",
-      "isin": null
-    },
-    {
-      "key": "AXNX:USD",
-      "name": "Axonex AI Group Ltd",
-      "currency": "USD",
       "isin": null
     },
     {
@@ -13269,12 +13257,6 @@
       "isin": null
     },
     {
-      "key": "CNF:USD",
-      "name": "CNFinance Holdings Ltd",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "CNH:USD",
       "name": "CNH Industrial NV",
       "currency": "USD",
@@ -13872,12 +13854,6 @@
       "key": "CPAD:EUR",
       "name": "Colgate-Palmolive Co",
       "currency": "EUR",
-      "isin": null
-    },
-    {
-      "key": "CPAU:CAD",
-      "name": "Copaur Minerals Inc",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -15210,12 +15186,6 @@
       "key": "CWT:USD",
       "name": "Watermark Utilities",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "CWV:CAD",
-      "name": "Crown Point Energy Inc",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -20175,12 +20145,6 @@
       "isin": "GG00B4L0PD47"
     },
     {
-      "key": "FEMY:USD",
-      "name": "Femasys Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "FENC:USD",
       "name": "Fennec Pharmaceuticals Inc",
       "currency": "USD",
@@ -22107,12 +22071,6 @@
       "isin": null
     },
     {
-      "key": "GAUZ:USD",
-      "name": "Gauzy Ltd",
-      "currency": "USD",
-      "isin": "IL0012050121"
-    },
-    {
       "key": "GAW:GBP",
       "name": "Games Workshop Group PLC",
       "currency": "GBP",
@@ -23082,12 +23040,6 @@
       "key": "GLW:USD",
       "name": "Corning Inc",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "GLWD:EUR",
-      "name": "Corning Inc",
-      "currency": "EUR",
       "isin": null
     },
     {
@@ -24204,12 +24156,6 @@
       "key": "GWW:USD",
       "name": "WW Grainger Inc",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "GX:CAD",
-      "name": "Guardian Exploration Inc.",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -26957,12 +26903,6 @@
     {
       "key": "IMPP:USD",
       "name": "Imperial Petroleum Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "IMRN:USD",
-      "name": "Immuron Ltd ADR",
       "currency": "USD",
       "isin": null
     },
@@ -30903,12 +30843,6 @@
       "isin": "FR0000121964"
     },
     {
-      "key": "LIQT:USD",
-      "name": "LiqTech International Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "LITB:USD",
       "name": "LightInTheBox Holding Co Ltd",
       "currency": "USD",
@@ -31195,12 +31129,6 @@
       "name": "Solocal Group SA",
       "currency": "EUR",
       "isin": "FR001400SA10"
-    },
-    {
-      "key": "LOCL:USD",
-      "name": "Local Bounti Corp",
-      "currency": "USD",
-      "isin": null
     },
     {
       "key": "LOCO:USD",
@@ -31757,12 +31685,6 @@
     {
       "key": "LVS:USD",
       "name": "Las Vegas Sands Corp",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "LVWR:USD",
-      "name": "LiveWire Group Inc",
       "currency": "USD",
       "isin": null
     },
@@ -33453,12 +33375,6 @@
       "isin": null
     },
     {
-      "key": "MMA:USD",
-      "name": "Mixed Martial Arts Group Ltd",
-      "currency": "USD",
-      "isin": "AU0000319329"
-    },
-    {
       "key": "MMBP:EUR",
       "name": "Lagardere SA",
       "currency": "EUR",
@@ -34977,12 +34893,6 @@
       "isin": "GB00BM7S2W63"
     },
     {
-      "key": "NAIA:CAD",
-      "name": "Naia Relief Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "NAIT:GBP",
       "name": "North American Income Trust PLC",
       "currency": "GBP",
@@ -36207,12 +36117,6 @@
       "isin": null
     },
     {
-      "key": "NNOX:USD",
-      "name": "Nano-X Imaging Ltd",
-      "currency": "USD",
-      "isin": "IL0011681371"
-    },
-    {
       "key": "NNVC:USD",
       "name": "NanoViricides Inc",
       "currency": "USD",
@@ -37230,12 +37134,6 @@
       "key": "NWTD:EUR",
       "name": "Wells Fargo & Co",
       "currency": "EUR",
-      "isin": null
-    },
-    {
-      "key": "NWX:CAD",
-      "name": "Newport Exloration Ltd",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -43875,12 +43773,6 @@
       "isin": null
     },
     {
-      "key": "ROOF:CAD",
-      "name": "Northstar Clean Technologies Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "ROOT:USD",
       "name": "Root Inc",
       "currency": "USD",
@@ -47805,12 +47697,6 @@
       "isin": "IT0005495657"
     },
     {
-      "key": "SPN:CAD",
-      "name": "Snipp Interactive Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "SPNT:USD",
       "name": "SiriusPoint Ltd",
       "currency": "USD",
@@ -48445,12 +48331,6 @@
       "name": "SThree PLC",
       "currency": "GBP",
       "isin": "GB00B0KM9T71"
-    },
-    {
-      "key": "STEM:USD",
-      "name": "Stem Inc",
-      "currency": "USD",
-      "isin": null
     },
     {
       "key": "STEP:USD",
@@ -51741,12 +51621,6 @@
       "isin": null
     },
     {
-      "key": "TSLM:EUR",
-      "name": "Tessellis SpA",
-      "currency": "EUR",
-      "isin": "IT0005496473"
-    },
-    {
       "key": "TSLX:USD",
       "name": "Sixth Street Specialty Lending Inc",
       "currency": "USD",
@@ -54405,12 +54279,6 @@
       "isin": null
     },
     {
-      "key": "VTT:CAD",
-      "name": "Vendetta Mining Corp",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "VTU:GBP",
       "name": "Vertu Motors PLC",
       "currency": "GBP",
@@ -54907,18 +54775,6 @@
       "name": "Wetouch Technology Inc",
       "currency": "USD",
       "isin": null
-    },
-    {
-      "key": "WETO:USD",
-      "name": "Wetour Robotics Ltd",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "WETTEH:EUR",
-      "name": "Wetteri Oyj",
-      "currency": "EUR",
-      "isin": "FI0009012793"
     },
     {
       "key": "WEWD:EUR",
