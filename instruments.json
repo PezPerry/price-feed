@@ -13191,6 +13191,12 @@
       "isin": null
     },
     {
+      "key": "CMX:GBP",
+      "name": "Catalyst Media Group PLC",
+      "currency": "GBP",
+      "isin": "GB00B282R334"
+    },
+    {
       "key": "CN:CAD",
       "name": "Condor Resources Inc.",
       "currency": "CAD",
