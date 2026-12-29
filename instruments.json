@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-29",
   "instruments": [
     {
       "key": "0A2Z:USD",
@@ -2139,6 +2139,12 @@
       "isin": "NL0011540547"
     },
     {
+      "key": "ABNB:USD",
+      "name": "Airbnb Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "ABNXP:EUR",
       "name": "Abionyx Pharma SA",
       "currency": "EUR",
@@ -4011,6 +4017,12 @@
       "isin": null
     },
     {
+      "key": "ALGS:USD",
+      "name": "Aligos Therapeutics Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "ALGT:USD",
       "name": "Allegiant Travel Co",
       "currency": "USD",
@@ -4579,6 +4591,12 @@
       "name": "Ambu A/S",
       "currency": "DKK",
       "isin": "DK0060946788"
+    },
+    {
+      "key": "AMBX:USD",
+      "name": "Ambros Therapeutics Inc",
+      "currency": "USD",
+      "isin": null
     },
     {
       "key": "AMC:CAD",
@@ -5661,6 +5679,12 @@
       "isin": null
     },
     {
+      "key": "ARES:USD",
+      "name": "Ares Management Corp",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "ARG:CAD",
       "name": "Amerigo Resources Ltd.",
       "currency": "CAD",
@@ -6186,6 +6210,12 @@
       "key": "ASTR:CAD",
       "name": "Astra Exploration Inc",
       "currency": "CAD",
+      "isin": null
+    },
+    {
+      "key": "ASTS:USD",
+      "name": "AST SpaceMobile Inc",
+      "currency": "USD",
       "isin": null
     },
     {
@@ -7284,12 +7314,6 @@
       "key": "BACD:EUR",
       "name": "Verizon Communications Inc",
       "currency": "EUR",
-      "isin": null
-    },
-    {
-      "key": "BAER:USD",
-      "name": "Bridger Aerospace Group Holdings Inc",
-      "currency": "USD",
       "isin": null
     },
     {
@@ -8913,6 +8937,12 @@
       "isin": null
     },
     {
+      "key": "BLK:USD",
+      "name": "BlackRock Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "BLKB:USD",
       "name": "Blackbaud Inc",
       "currency": "USD",
@@ -10519,6 +10549,12 @@
       "name": "Bellway PLC",
       "currency": "GBP",
       "isin": "GB0000904986"
+    },
+    {
+      "key": "BX:USD",
+      "name": "Blackstone Group LP",
+      "currency": "USD",
+      "isin": null
     },
     {
       "key": "BXC:USD",
@@ -12443,6 +12479,12 @@
     {
       "key": "CHT:USD",
       "name": "Chunghwa Telecom Co Ltd",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "CHTR:USD",
+      "name": "Charter Communications Inc",
       "currency": "USD",
       "isin": null
     },
@@ -15057,6 +15099,12 @@
       "isin": null
     },
     {
+      "key": "CVNA:USD",
+      "name": "Carvana Co",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "CVO:CAD",
       "name": "Coveo Solutions Inc",
       "currency": "CAD",
@@ -16271,6 +16319,12 @@
     {
       "key": "DLPN:USD",
       "name": "Dolphin Entertainment Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "DLR:USD",
+      "name": "Digital Realty Trust Inc",
       "currency": "USD",
       "isin": null
     },
@@ -17807,6 +17861,12 @@
     {
       "key": "EIG:USD",
       "name": "Employers Holdings Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "EIGQ:USD",
+      "name": "EigenQ Holdings Inc",
       "currency": "USD",
       "isin": null
     },
@@ -19595,6 +19655,12 @@
     {
       "key": "EXPO:USD",
       "name": "Exponent Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "EXR:USD",
+      "name": "Extra Space Storage",
       "currency": "USD",
       "isin": null
     },
@@ -22077,6 +22143,12 @@
       "isin": null
     },
     {
+      "key": "GAUZ:USD",
+      "name": "Gauzy Ltd",
+      "currency": "USD",
+      "isin": "IL0012050121"
+    },
+    {
       "key": "GAW:GBP",
       "name": "Games Workshop Group PLC",
       "currency": "GBP",
@@ -23445,6 +23517,12 @@
       "isin": null
     },
     {
+      "key": "GPM:CAD",
+      "name": "GPM Metals Inc",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "GPM:GBP",
       "name": "Golden Prospect Precious Metals Ltd",
       "currency": "GBP",
@@ -24165,6 +24243,12 @@
       "isin": null
     },
     {
+      "key": "GX:CAD",
+      "name": "Guardian Exploration Inc.",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "GXID:EUR",
       "name": "Gerresheimer AG",
       "currency": "EUR",
@@ -24409,6 +24493,12 @@
       "name": "Hawkeye 360 Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "HAYD:GBP",
+      "name": "Haydale PLC",
+      "currency": "GBP",
+      "isin": "GB00BKWQ1135"
     },
     {
       "key": "HAYPPS:SEK",
@@ -24799,6 +24889,12 @@
       "name": "Hexagon Composites ASA",
       "currency": "NOK",
       "isin": "NO0003067902"
+    },
+    {
+      "key": "HFC:CAD",
+      "name": "Hampton Financial Corporation",
+      "currency": "CAD",
+      "isin": null
     },
     {
       "key": "HFD:GBP",
@@ -26211,6 +26307,12 @@
       "isin": "ES0147561015"
     },
     {
+      "key": "IBKR:USD",
+      "name": "Interactive Brokers Group Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "IBM:USD",
       "name": "International Business Machines Corp",
       "currency": "USD",
@@ -26913,6 +27015,12 @@
       "isin": null
     },
     {
+      "key": "IMRN:USD",
+      "name": "Immuron Ltd ADR",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "IMRX:USD",
       "name": "Immuneering Corp",
       "currency": "USD",
@@ -27605,6 +27713,12 @@
     {
       "key": "IPX:USD",
       "name": "IperionX Ltd",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "IPXX:USD",
+      "name": "Inflection Point Mach X Bleichroeder Corp",
       "currency": "USD",
       "isin": null
     },
@@ -29253,6 +29367,12 @@
       "isin": "SE0028354936"
     },
     {
+      "key": "KKR:USD",
+      "name": "KKR & Co LP",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "KLAC:USD",
       "name": "KLA-Tencor Corp",
       "currency": "USD",
@@ -30849,6 +30969,12 @@
       "isin": "FR0000121964"
     },
     {
+      "key": "LIQT:USD",
+      "name": "LiqTech International Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "LITB:USD",
       "name": "LightInTheBox Holding Co Ltd",
       "currency": "USD",
@@ -31743,6 +31869,12 @@
       "isin": null
     },
     {
+      "key": "LXE:CAD",
+      "name": "Latin Explore Inc",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "LXEO:USD",
       "name": "Lexeo Therapeutics Inc",
       "currency": "USD",
@@ -32487,6 +32619,12 @@
       "isin": null
     },
     {
+      "key": "MDLN:USD",
+      "name": "Medline Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "MDLZ:USD",
       "name": "Mondelez International Inc",
       "currency": "USD",
@@ -32785,6 +32923,12 @@
       "name": "Tortilla Mexican Grill PLC",
       "currency": "GBP",
       "isin": "GB00BNYDGZ21"
+    },
+    {
+      "key": "MF:USD",
+      "name": "MindForge Inc",
+      "currency": "USD",
+      "isin": null
     },
     {
       "key": "MFA:USD",
@@ -34563,6 +34707,12 @@
       "isin": "DE000A0D9PT0"
     },
     {
+      "key": "MTXL:USD",
+      "name": "Eos SENOLYTIX Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "MTY:CAD",
       "name": "MTY Food Group Inc",
       "currency": "CAD",
@@ -34897,6 +35047,12 @@
       "name": "NAHL Group Ltd",
       "currency": "GBP",
       "isin": "GB00BM7S2W63"
+    },
+    {
+      "key": "NAIA:CAD",
+      "name": "Naia Relief Inc",
+      "currency": "CAD",
+      "isin": null
     },
     {
       "key": "NAIT:GBP",
@@ -36123,6 +36279,12 @@
       "isin": null
     },
     {
+      "key": "NNOX:USD",
+      "name": "Nano-X Imaging Ltd",
+      "currency": "USD",
+      "isin": "IL0011681371"
+    },
+    {
       "key": "NNVC:USD",
       "name": "NanoViricides Inc",
       "currency": "USD",
@@ -37335,6 +37497,12 @@
       "isin": null
     },
     {
+      "key": "O:USD",
+      "name": "Realty Income Corp",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "OABI:USD",
       "name": "OmniAb Inc",
       "currency": "USD",
@@ -37343,6 +37511,12 @@
     {
       "key": "OACC:USD",
       "name": "Oaktree Acquisition Corp III Life Sciences",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "OAKH:USD",
+      "name": "Oak Hill Bio Inc",
       "currency": "USD",
       "isin": null
     },
@@ -40341,6 +40515,12 @@
       "isin": null
     },
     {
+      "key": "PLD:USD",
+      "name": "ProLogis Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "PLG:USD",
       "name": "Platinum Group Metals Ltd",
       "currency": "USD",
@@ -41339,6 +41519,12 @@
     {
       "key": "PS:USD",
       "name": "Pershing Square Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "PSA:USD",
+      "name": "Public Storage Inc",
       "currency": "USD",
       "isin": null
     },
@@ -45513,6 +45699,12 @@
       "isin": "AU0000XINAJ0"
     },
     {
+      "key": "SEED:USD",
+      "name": "Origin Agritech Ltd",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "SEER:USD",
       "name": "Seer Inc",
       "currency": "USD",
@@ -47637,6 +47829,12 @@
       "isin": null
     },
     {
+      "key": "SPG:USD",
+      "name": "Simon Property Group Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "SPGC:DKK",
       "name": "SP Group A/S",
       "currency": "DKK",
@@ -48565,6 +48763,12 @@
       "name": "Strabag SE",
       "currency": "EUR",
       "isin": "AT000000STR1"
+    },
+    {
+      "key": "STRW:USD",
+      "name": "Strawberry Fields REIT Inc",
+      "currency": "USD",
+      "isin": null
     },
     {
       "key": "STRZ:USD",
@@ -52791,6 +52995,12 @@
       "isin": null
     },
     {
+      "key": "USCU:CAD",
+      "name": "US Copper Corp",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "USDE:USD",
       "name": "Stablecoinx Inc",
       "currency": "USD",
@@ -54779,6 +54989,12 @@
     {
       "key": "WETH:USD",
       "name": "Wetouch Technology Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "WETO:USD",
+      "name": "Wetour Robotics Ltd",
       "currency": "USD",
       "isin": null
     },
