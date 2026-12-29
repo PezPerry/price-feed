@@ -3441,6 +3441,12 @@
       "isin": null
     },
     {
+      "key": "AHMA:USD",
+      "name": "Ambitions Enterprise Management Co LLC",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "AHR:CAD",
       "name": "Amarc Resources Ltd.",
       "currency": "CAD",
@@ -4926,6 +4932,12 @@
       "key": "AMX:USD",
       "name": "America Movil SA",
       "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "AMY:CAD",
+      "name": "Recylico Battery Materials Inc",
+      "currency": "CAD",
       "isin": null
     },
     {
@@ -22719,6 +22731,12 @@
       "isin": null
     },
     {
+      "key": "GGI:CAD",
+      "name": "Garibaldi Resources Corp.",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "GGO:CAD",
       "name": "Galleon Gold Corp",
       "currency": "CAD",
@@ -25731,6 +25749,12 @@
       "isin": null
     },
     {
+      "key": "HSCS:USD",
+      "name": "Heart Test Laboratories Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "HSD:GBP",
       "name": "Hansard Global PLC",
       "currency": "GBP",
@@ -25859,6 +25883,12 @@
     {
       "key": "HTHT:USD",
       "name": "H World Group Limited",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "HTI:USD",
+      "name": "High-Trend International Group",
       "currency": "USD",
       "isin": null
     },
@@ -29047,6 +29077,12 @@
       "name": "KebNi AB",
       "currency": "SEK",
       "isin": "SE0012904803"
+    },
+    {
+      "key": "KEEK:CAD",
+      "name": "Keek Social Inc",
+      "currency": "CAD",
+      "isin": null
     },
     {
       "key": "KEEL:USD",
@@ -33525,6 +33561,12 @@
       "isin": null
     },
     {
+      "key": "MMA:USD",
+      "name": "Mixed Martial Arts Group Ltd",
+      "currency": "USD",
+      "isin": "AU0000319329"
+    },
+    {
       "key": "MMBP:EUR",
       "name": "Lagardere SA",
       "currency": "EUR",
@@ -34867,6 +34909,12 @@
       "name": "MTI Wireless Edge Ltd",
       "currency": "GBP",
       "isin": "IL0010958762"
+    },
+    {
+      "key": "MWG:USD",
+      "name": "Multi Ways Holdings Ltd",
+      "currency": "USD",
+      "isin": null
     },
     {
       "key": "MWH:USD",
@@ -37771,6 +37819,12 @@
       "name": "Orion Engineered Carbons SA",
       "currency": "USD",
       "isin": "LU1092234845"
+    },
+    {
+      "key": "OEG.H:CAD",
+      "name": "Onenergy Inc",
+      "currency": "CAD",
+      "isin": null
     },
     {
       "key": "OEMBS:SEK",
@@ -54111,6 +54165,12 @@
       "isin": "SE0014428835"
     },
     {
+      "key": "VO:CAD",
+      "name": "Valore Metals Corp",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "VOC:USD",
       "name": "Voc Energy Trust",
       "currency": "USD",
@@ -54492,6 +54552,12 @@
       "key": "VTSI:USD",
       "name": "VirTra Inc",
       "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "VTT:CAD",
+      "name": "Vendetta Mining Corp",
+      "currency": "CAD",
       "isin": null
     },
     {
@@ -55677,6 +55743,12 @@
       "isin": null
     },
     {
+      "key": "WSK:CAD",
+      "name": "Wildsky Resources Inc",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "WSM:USD",
       "name": "Williams Sonoma Inc",
       "currency": "USD",
@@ -56628,6 +56700,12 @@
       "key": "Z:USD",
       "name": "Zillow Group Inc",
       "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "ZAC:CAD",
+      "name": "Zacatecas Silver Corp",
+      "currency": "CAD",
       "isin": null
     },
     {
