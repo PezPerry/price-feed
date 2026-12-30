@@ -8037,6 +8037,12 @@
       "isin": null
     },
     {
+      "key": "BEA:CAD",
+      "name": "Belmont Resources Inc",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "BEAG:USD",
       "name": "Bold Eagle Acquisition Corp",
       "currency": "USD",
@@ -20335,6 +20341,12 @@
       "name": "Firefly Metals Ltd",
       "currency": "CAD",
       "isin": "AU0000313769"
+    },
+    {
+      "key": "FFM:USD",
+      "name": "Fairmount Biotech Opportunities Corp",
+      "currency": "USD",
+      "isin": null
     },
     {
       "key": "FFOX:CAD",
@@ -35151,6 +35163,12 @@
       "isin": null
     },
     {
+      "key": "NAR:CAD",
+      "name": "North Arrow Minerals Inc.",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "NARA:USD",
       "name": "Narragansett Bancorp Inc",
       "currency": "USD",
@@ -37320,6 +37338,12 @@
       "key": "NWTD:EUR",
       "name": "Wells Fargo & Co",
       "currency": "EUR",
+      "isin": null
+    },
+    {
+      "key": "NWX:CAD",
+      "name": "Newport Exloration Ltd",
+      "currency": "CAD",
       "isin": null
     },
     {
@@ -54507,6 +54531,12 @@
       "isin": "FR0010282822"
     },
     {
+      "key": "VUX:CAD",
+      "name": "Vital Energy Inc",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "VUZI:USD",
       "name": "Vuzix Corp",
       "currency": "USD",
@@ -55638,12 +55668,6 @@
       "key": "WSFS:USD",
       "name": "WSFS Financial Corp",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "WSK:CAD",
-      "name": "Wildsky Resources Inc",
-      "currency": "CAD",
       "isin": null
     },
     {
