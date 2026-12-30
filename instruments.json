@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "instruments": [
     {
       "key": "0A2Z:USD",
@@ -5427,6 +5427,12 @@
       "isin": null
     },
     {
+      "key": "APOTES:SEK",
+      "name": "Apotea AB",
+      "currency": "SEK",
+      "isin": "SE0023313762"
+    },
+    {
       "key": "APP:USD",
       "name": "Applovin Corp",
       "currency": "USD",
@@ -7333,6 +7339,12 @@
       "name": "Verizon Communications Inc",
       "currency": "EUR",
       "isin": null
+    },
+    {
+      "key": "BACTBS:SEK",
+      "name": "Bactiguard Holding AB",
+      "currency": "SEK",
+      "isin": "SE0005878741"
     },
     {
       "key": "BAERZ:CHF",
@@ -9891,6 +9903,12 @@
       "isin": null
     },
     {
+      "key": "BRN:USD",
+      "name": "Barnwell Industries Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "BRNLA:EUR",
       "name": "Brunel International NV",
       "currency": "EUR",
@@ -10170,12 +10188,6 @@
       "key": "BTCT:CAD",
       "name": "Bitcoin Treasury Corporation",
       "currency": "CAD",
-      "isin": null
-    },
-    {
-      "key": "BTCT:USD",
-      "name": "BTC Digital Ltd",
-      "currency": "USD",
       "isin": null
     },
     {
@@ -12451,6 +12463,12 @@
       "name": "Chrysalis Investment Ltd",
       "currency": "GBP",
       "isin": "GG00BGJYPP46"
+    },
+    {
+      "key": "CHS:CAD",
+      "name": "Comprehensive Healthcare Systems Inc",
+      "currency": "CAD",
+      "isin": null
     },
     {
       "key": "CHT:USD",
@@ -15057,6 +15075,12 @@
       "isin": null
     },
     {
+      "key": "CVKD:USD",
+      "name": "Cadrenal Therapeutics Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "CVLG:USD",
       "name": "Covenant Logistics Group Inc",
       "currency": "USD",
@@ -17065,6 +17089,12 @@
       "name": "Deutsche Wohnen SE",
       "currency": "EUR",
       "isin": "DE000A0HN5C6"
+    },
+    {
+      "key": "DWS:CAD",
+      "name": "Diamond Estates Wines And Spirits Inc",
+      "currency": "CAD",
+      "isin": null
     },
     {
       "key": "DWSD:EUR",
@@ -20181,6 +20211,12 @@
       "isin": "GG00B4L0PD47"
     },
     {
+      "key": "FEMY:USD",
+      "name": "Femasys Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "FENC:USD",
       "name": "Fennec Pharmaceuticals Inc",
       "currency": "USD",
@@ -20633,6 +20669,12 @@
     {
       "key": "FLGT:USD",
       "name": "Fulgent Genetics Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "FLL:USD",
+      "name": "Full House Resorts Inc",
       "currency": "USD",
       "isin": null
     },
@@ -22101,12 +22143,6 @@
       "isin": null
     },
     {
-      "key": "GAUZ:USD",
-      "name": "Gauzy Ltd",
-      "currency": "USD",
-      "isin": "IL0012050121"
-    },
-    {
       "key": "GAW:GBP",
       "name": "Games Workshop Group PLC",
       "currency": "GBP",
@@ -23193,6 +23229,12 @@
       "isin": "GB00BJVWTM27"
     },
     {
+      "key": "GMTL:USD",
+      "name": "Guardian Metal Resources PLC",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "GMV:CAD",
       "name": "GMV Minerals Inc.",
       "currency": "CAD",
@@ -23481,12 +23523,6 @@
       "isin": null
     },
     {
-      "key": "GPM:CAD",
-      "name": "GPM Metals Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "GPM:GBP",
       "name": "Golden Prospect Precious Metals Ltd",
       "currency": "GBP",
@@ -23574,12 +23610,6 @@
       "key": "GRBK:USD",
       "name": "Green Brick Partners Inc",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "GRC:CAD",
-      "name": "Gold Springs Resource Corp",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -24853,12 +24883,6 @@
       "name": "Hexagon Composites ASA",
       "currency": "NOK",
       "isin": "NO0003067902"
-    },
-    {
-      "key": "HFC:CAD",
-      "name": "Hampton Financial Corporation",
-      "currency": "CAD",
-      "isin": null
     },
     {
       "key": "HFD:GBP",
@@ -26817,6 +26841,12 @@
       "isin": null
     },
     {
+      "key": "ILAG:USD",
+      "name": "Intelligent Living Application Group Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "ILLM:CAD",
       "name": "Illumin Holdings Inc",
       "currency": "CAD",
@@ -26923,6 +26953,12 @@
       "name": "Immersion Corp",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "IMMUS:SEK",
+      "name": "Mendus AB",
+      "currency": "SEK",
+      "isin": "SE0022239950"
     },
     {
       "key": "IMMX:USD",
@@ -27883,6 +27919,12 @@
       "name": "ITAB Group AB",
       "currency": "SEK",
       "isin": "SE0015962097"
+    },
+    {
+      "key": "ITDM:EUR",
+      "name": "Intred SpA",
+      "currency": "EUR",
+      "isin": "IT0005337818"
     },
     {
       "key": "ITERAO:NOK",
@@ -33267,6 +33309,12 @@
       "isin": "SE0016074249"
     },
     {
+      "key": "MIM:CAD",
+      "name": "Mimedia Holdings Inc",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "MIND:USD",
       "name": "MIND Technology Inc",
       "currency": "USD",
@@ -36249,12 +36297,6 @@
       "isin": null
     },
     {
-      "key": "NNOX:USD",
-      "name": "Nano-X Imaging Ltd",
-      "currency": "USD",
-      "isin": "IL0011681371"
-    },
-    {
       "key": "NNVC:USD",
       "name": "NanoViricides Inc",
       "currency": "USD",
@@ -36870,6 +36912,12 @@
       "key": "NTH:CAD",
       "name": "Nord Precious Metals Mining Inc",
       "currency": "CAD",
+      "isin": null
+    },
+    {
+      "key": "NTH:USD",
+      "name": "Nth Cycle Holdings Inc",
+      "currency": "USD",
       "isin": null
     },
     {
@@ -39945,6 +39993,12 @@
       "isin": null
     },
     {
+      "key": "PFAI:USD",
+      "name": "Pinnacle Food Group Ltd",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "PFBC:USD",
       "name": "Pref Bank",
       "currency": "USD",
@@ -41646,12 +41700,6 @@
       "key": "PTCT:USD",
       "name": "PTC Therapeutics Inc",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "PTEC:CAD",
-      "name": "Principal Technolgies Inc",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -44159,12 +44207,6 @@
     {
       "key": "RSM:CAD",
       "name": "Resouro Strategic Metals Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
-      "key": "RSMX:CAD",
-      "name": "Regency Silver Corp",
       "currency": "CAD",
       "isin": null
     },
@@ -47217,12 +47259,6 @@
       "isin": null
     },
     {
-      "key": "SMY:CAD",
-      "name": "Search Minerals Inc.",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "SN:USD",
       "name": "SharkNinja Inc",
       "currency": "USD",
@@ -48744,12 +48780,6 @@
       "key": "STUB:USD",
       "name": "Stubhub Holdings Inc",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "STUD:CAD",
-      "name": "Stallion Gold Corp",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -51037,6 +51067,12 @@
       "name": "Tenaz Energy Corp",
       "currency": "CAD",
       "isin": null
+    },
+    {
+      "key": "TOBIIS:SEK",
+      "name": "Tobii AB",
+      "currency": "SEK",
+      "isin": "SE0002591420"
     },
     {
       "key": "TOI:CAD",
