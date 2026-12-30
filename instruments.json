@@ -7797,12 +7797,6 @@
       "isin": null
     },
     {
-      "key": "BCCQ:USD",
-      "name": "Bleichroeder Acquisition Corp III",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "BCE:CAD",
       "name": "BCE Inc.",
       "currency": "CAD",
@@ -8022,12 +8016,6 @@
       "key": "BE:USD",
       "name": "Bloom Energy Corp",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "BEA:CAD",
-      "name": "Belmont Resources Inc",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -9663,12 +9651,6 @@
       "isin": "GB00BND88V85"
     },
     {
-      "key": "BR:CAD",
-      "name": "BIG Rock Brewery Inc.",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "BR:USD",
       "name": "Broadridge Financial Solutions Inc",
       "currency": "USD",
@@ -9678,12 +9660,6 @@
       "key": "BRAG:CAD",
       "name": "Bragg Gaming Group Inc",
       "currency": "CAD",
-      "isin": null
-    },
-    {
-      "key": "BRAG:USD",
-      "name": "Bragg Gaming Group Inc",
-      "currency": "USD",
       "isin": null
     },
     {
@@ -9906,12 +9882,6 @@
       "key": "BRMD:EUR",
       "name": "Bristol-Myers Squibb Co",
       "currency": "EUR",
-      "isin": null
-    },
-    {
-      "key": "BRN:USD",
-      "name": "Barnwell Industries Inc",
-      "currency": "USD",
       "isin": null
     },
     {
@@ -10759,12 +10729,6 @@
       "name": "CaixaBank SA",
       "currency": "EUR",
       "isin": "ES0140609019"
-    },
-    {
-      "key": "CABO:USD",
-      "name": "Cable One Inc",
-      "currency": "USD",
-      "isin": null
     },
     {
       "key": "CABP:GBP",
@@ -12099,12 +12063,6 @@
       "isin": null
     },
     {
-      "key": "CFND:USD",
-      "name": "C1 Fund Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "CFP:CAD",
       "name": "Canfor Corp",
       "currency": "CAD",
@@ -12481,12 +12439,6 @@
       "name": "Chrysalis Investment Ltd",
       "currency": "GBP",
       "isin": "GG00BGJYPP46"
-    },
-    {
-      "key": "CHS:CAD",
-      "name": "Comprehensive Healthcare Systems Inc",
-      "currency": "CAD",
-      "isin": null
     },
     {
       "key": "CHT:USD",
@@ -15303,12 +15255,6 @@
       "isin": "IT0005412504"
     },
     {
-      "key": "CYADB:EUR",
-      "name": "Celyad Oncology SA",
-      "currency": "EUR",
-      "isin": "BE0974260896"
-    },
-    {
       "key": "CYB:CAD",
       "name": "Cymbria Corporation CL A",
       "currency": "CAD",
@@ -17190,12 +17136,6 @@
       "key": "DYA:CAD",
       "name": "Dynacert Inc",
       "currency": "CAD",
-      "isin": null
-    },
-    {
-      "key": "DYAI:USD",
-      "name": "Dyadic International In",
-      "currency": "USD",
       "isin": null
     },
     {
@@ -20681,12 +20621,6 @@
     {
       "key": "FLGT:USD",
       "name": "Fulgent Genetics Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "FLL:USD",
-      "name": "Full House Resorts Inc",
       "currency": "USD",
       "isin": null
     },
@@ -25545,12 +25479,6 @@
       "isin": null
     },
     {
-      "key": "HOWL:USD",
-      "name": "Werewolf Therapeutics Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "HP:USD",
       "name": "Helmerich & Payne Inc",
       "currency": "USD",
@@ -25847,12 +25775,6 @@
     {
       "key": "HTB:USD",
       "name": "HomeTrust Bancshares Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "HTCO:USD",
-      "name": "Caravelle International Group",
       "currency": "USD",
       "isin": null
     },
@@ -26658,12 +26580,6 @@
       "key": "IFA:CAD",
       "name": "Ifabric Corp",
       "currency": "CAD",
-      "isin": null
-    },
-    {
-      "key": "IFBD:USD",
-      "name": "Infobird Co Ltd",
-      "currency": "USD",
       "isin": null
     },
     {
@@ -33387,12 +33303,6 @@
       "isin": null
     },
     {
-      "key": "MIVO:CAD",
-      "name": "Miivo AI Inc",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "MJS:CAD",
       "name": "Majestic Gold Corp.",
       "currency": "CAD",
@@ -35172,12 +35082,6 @@
       "key": "NAQD:EUR",
       "name": "Nasdaq Inc",
       "currency": "EUR",
-      "isin": null
-    },
-    {
-      "key": "NAR:CAD",
-      "name": "North Arrow Minerals Inc.",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -38403,12 +38307,6 @@
       "isin": null
     },
     {
-      "key": "OOR:CAD",
-      "name": "Opus One Gold Corporation",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "OPAL:USD",
       "name": "OPAL Fuels Inc",
       "currency": "USD",
@@ -39555,12 +39453,6 @@
       "isin": null
     },
     {
-      "key": "PBM:USD",
-      "name": "Psyence Biomedical Ltd",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "PBR:USD",
       "name": "Petroleo Brasileiro SA Petro",
       "currency": "USD",
@@ -40011,12 +39903,6 @@
       "isin": null
     },
     {
-      "key": "PETZ:USD",
-      "name": "TDH Holdings Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "PEUGP:EUR",
       "name": "Peugeot Invest",
       "currency": "EUR",
@@ -40038,12 +39924,6 @@
       "key": "PEY:CAD",
       "name": "Peyto Exploration And Dvlpmnt Corp.",
       "currency": "CAD",
-      "isin": null
-    },
-    {
-      "key": "PFAI:USD",
-      "name": "Pinnacle Food Group Ltd",
-      "currency": "USD",
       "isin": null
     },
     {
@@ -42503,12 +42383,6 @@
     {
       "key": "RAC:USD",
       "name": "Rithm Acquisition Corp",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "RACC:USD",
-      "name": "Research Alliance Corp III",
       "currency": "USD",
       "isin": null
     },
@@ -46137,12 +46011,6 @@
       "isin": null
     },
     {
-      "key": "SGE:CAD",
-      "name": "Strategem Capital Corp",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "SGE:GBP",
       "name": "Sage Group (The) PLC",
       "currency": "GBP",
@@ -47303,12 +47171,6 @@
     {
       "key": "SMTC:USD",
       "name": "Semtech Corp",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "SMTI:USD",
-      "name": "Sanara MedTech",
       "currency": "USD",
       "isin": null
     },
@@ -49074,12 +48936,6 @@
       "key": "SVA:CAD",
       "name": "Sernova Corp",
       "currency": "CAD",
-      "isin": null
-    },
-    {
-      "key": "SVAQ:USD",
-      "name": "Silicon Valley Acquisition Corp",
-      "currency": "USD",
       "isin": null
     },
     {
@@ -50988,12 +50844,6 @@
       "key": "TME:USD",
       "name": "Tencent Music Entertainment Group",
       "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "TMET:CAD",
-      "name": "Torr Metals Inc",
-      "currency": "CAD",
       "isin": null
     },
     {
@@ -54363,12 +54213,6 @@
       "isin": "FR0013447729"
     },
     {
-      "key": "VRNS:USD",
-      "name": "Varonis Systems Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "VRR:CAD",
       "name": "VR Resources Ltd",
       "currency": "CAD",
@@ -54499,12 +54343,6 @@
       "name": "Volta Finance Ltd",
       "currency": "GBP",
       "isin": "GG00B1GHHH78"
-    },
-    {
-      "key": "VTEN:CAD",
-      "name": "V Ten Metals Corp",
-      "currency": "CAD",
-      "isin": null
     },
     {
       "key": "VTEX:USD",
