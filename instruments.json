@@ -687,6 +687,12 @@
       "isin": "SE0006288015"
     },
     {
+      "key": "0RA1:EUR",
+      "name": "Ado Properties",
+      "currency": "EUR",
+      "isin": "LU1250154413"
+    },
+    {
       "key": "0RA8:EUR",
       "name": "Elis Services SA",
       "currency": "EUR",
@@ -10645,6 +10651,12 @@
       "name": "BeyondSpring Inc",
       "currency": "USD",
       "isin": null
+    },
+    {
+      "key": "BYW6D:EUR",
+      "name": "BayWa AG",
+      "currency": "EUR",
+      "isin": "DE0005194062"
     },
     {
       "key": "BZ:CAD",
@@ -31107,6 +31119,12 @@
       "isin": null
     },
     {
+      "key": "LMS:GBP",
+      "name": "LMS Capital PLC",
+      "currency": "GBP",
+      "isin": "GB00B12MHD28"
+    },
+    {
       "key": "LMT:USD",
       "name": "Lockheed Martin Corp",
       "currency": "USD",
@@ -43087,6 +43105,12 @@
       "name": "Retail Estates NV",
       "currency": "EUR",
       "isin": "BE0003720340"
+    },
+    {
+      "key": "REV:GBP",
+      "name": "Reveille Resources PLC",
+      "currency": "GBP",
+      "isin": "GB00BXFJC848"
     },
     {
       "key": "REVB:GBP",
