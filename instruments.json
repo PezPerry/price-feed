@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "instruments": [
     {
       "key": "0A2Z:USD",
@@ -9873,12 +9873,6 @@
       "isin": null
     },
     {
-      "key": "BRN:USD",
-      "name": "Barnwell Industries Inc",
-      "currency": "USD",
-      "isin": null
-    },
-    {
       "key": "BRNLA:EUR",
       "name": "Brunel International NV",
       "currency": "EUR",
@@ -17841,6 +17835,12 @@
       "isin": "JE00BF0D1M25"
     },
     {
+      "key": "EJH:USD",
+      "name": "E-Home Household Service Holdings Ltd",
+      "currency": "USD",
+      "isin": null
+    },
+    {
       "key": "EK:CAD",
       "name": "Everkind Wellness Inc",
       "currency": "CAD",
@@ -19368,6 +19368,12 @@
       "key": "EVMN:USD",
       "name": "Evommune Inc",
       "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "EVNI:CAD",
+      "name": "EV Nickel Inc",
+      "currency": "CAD",
       "isin": null
     },
     {
@@ -23463,6 +23469,12 @@
       "isin": null
     },
     {
+      "key": "GPM:CAD",
+      "name": "GPM Metals Inc",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "GPM:GBP",
       "name": "Golden Prospect Precious Metals Ltd",
       "currency": "GBP",
@@ -24102,6 +24114,12 @@
       "key": "GURU:CAD",
       "name": "Guru Organic Energy Corp",
       "currency": "CAD",
+      "isin": null
+    },
+    {
+      "key": "GUTS:USD",
+      "name": "Fractyl Health Inc",
+      "currency": "USD",
       "isin": null
     },
     {
@@ -25787,12 +25805,6 @@
     {
       "key": "HTHT:USD",
       "name": "H World Group Limited",
-      "currency": "USD",
-      "isin": null
-    },
-    {
-      "key": "HTI:USD",
-      "name": "High-Trend International Group",
       "currency": "USD",
       "isin": null
     },
@@ -42621,6 +42633,12 @@
       "isin": null
     },
     {
+      "key": "RBZ:CAD",
+      "name": "Arya Resources Ltd",
+      "currency": "CAD",
+      "isin": null
+    },
+    {
       "key": "RC:USD",
       "name": "Ready Capital Corp",
       "currency": "USD",
@@ -51483,12 +51501,6 @@
       "isin": null
     },
     {
-      "key": "TRO:CAD",
-      "name": "Taranis Resources Inc.",
-      "currency": "CAD",
-      "isin": null
-    },
-    {
       "key": "TROAXS:SEK",
       "name": "Troax Group AB",
       "currency": "SEK",
@@ -56513,6 +56525,12 @@
     {
       "key": "YUMC:USD",
       "name": "Yum China Holdings Inc",
+      "currency": "USD",
+      "isin": null
+    },
+    {
+      "key": "YXT:USD",
+      "name": "Yxt.Com Group Holding Ltd",
       "currency": "USD",
       "isin": null
     },
